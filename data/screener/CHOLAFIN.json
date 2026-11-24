@@ -932,6 +932,11 @@
  ],
  "filings": [
   {
+   "title": "Announcement under Regulation 30 (LODR)-Demise",
+   "ts": "2026-11-24T12:57:33+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ecf2ce34-af5b-4cd9-84ef-5b683cb970b5.pdf"
+  },
+  {
    "title": "Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS",
    "ts": "2026-11-19T17:24:20+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=c24c553c-3bcb-4b69-ac1d-04da559356e7.pdf"
@@ -950,14 +955,9 @@
    "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
    "ts": "2026-11-04T18:41:46+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=fac6e26a-3d87-457c-9832-84a2228e0a01.pdf"
-  },
-  {
-   "title": "Intimation Of Change In Corporate Office Address Of The RTA Of The Company",
-   "ts": "2026-11-03T21:48:42+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=272509dd-ec5c-497b-bfc0-2e5e45d9994e.pdf"
   }
  ],
  "variant": "consolidated",
  "url": "https://www.screener.in/company/CHOLAFIN/consolidated/",
- "fetched_at": "2026-11-24T06:39:08+05:30"
+ "fetched_at": "2026-11-25T04:43:16+05:30"
 }

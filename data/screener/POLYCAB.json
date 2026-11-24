@@ -1010,6 +1010,11 @@
  ],
  "filings": [
   {
+   "title": "Announcement Under Regulation 30 (LODR) - Analyst(S) / Investor(S) Meet - Intimation",
+   "ts": "2026-11-24T10:46:31+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=1dc4b1bc-18f7-4aad-a61a-6fc2bf9dc0ec.pdf"
+  },
+  {
    "title": "Announcement Under Regulation 30 (LODR) - Analyst(S) / Investor(S) Meet - Intimation 16 Nov",
    "ts": "2026-11-16T17:52:59+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f81a8e9b-2133-4827-9a7e-7e82fa7ee92b.pdf"
@@ -1028,14 +1033,9 @@
    "title": "Announcement Under Regulation 30 (LODR)-Allotment Of ESOP / ESPS",
    "ts": "2026-11-03T15:55:35+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=6c644005-9bd2-42f5-b61b-556e8c885e2d.pdf"
-  },
-  {
-   "title": "Corporate Insolvency Resolution Process (CIRP)-Updates - Corporate Insolvency Resolution Process  (CIRP)",
-   "ts": "2026-10-30T12:17:22+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=c3d1ba29-6132-47b7-9f3b-79a294e53189.pdf"
   }
  ],
  "variant": "consolidated",
  "url": "https://www.screener.in/company/POLYCAB/consolidated/",
- "fetched_at": "2026-11-24T06:38:46+05:30"
+ "fetched_at": "2026-11-25T04:42:54+05:30"
 }

@@ -999,6 +999,11 @@
  "filings": [
   {
    "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
+   "ts": "2026-11-24T14:21:48+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=30135d23-cbb4-4e12-8dd7-5334957b09d1.pdf"
+  },
+  {
+   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
    "ts": "2026-11-23T17:41:39+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f08028ba-34c7-421f-b1a6-d861d4bd9700.pdf"
   },
@@ -1016,14 +1021,9 @@
    "title": "Shareholder Meeting / Postal Ballot-Outcome of Postal_Ballot 6 Nov",
    "ts": "2026-11-06T21:41:36+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=dd885c0b-f490-4da2-9fcc-a0ef6cfb76a3.pdf"
-  },
-  {
-   "title": "Announcement under Regulation 30 (LODR)-Change in Directorate",
-   "ts": "2026-11-06T21:58:36+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=c6c189db-e010-4c6e-a997-b50d6d33767a.pdf"
   }
  ],
  "variant": "consolidated",
  "url": "https://www.screener.in/company/ASIANPAINT/consolidated/",
- "fetched_at": "2026-11-24T06:38:39+05:30"
+ "fetched_at": "2026-11-25T04:42:47+05:30"
 }

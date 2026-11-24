@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-24T06:39:27+05:30",
- "data_as_of": "2026-11-24T06:39:27+05:30",
+ "generated_at": "2026-11-25T04:43:35+05:30",
+ "data_as_of": "2026-11-25T04:43:35+05:30",
  "latest_trading_day": "2026-11-23",
  "fetch": {
   "RELIANCE": {
@@ -127,9 +127,9 @@
     "pat_yoy": 33.8
    },
    "metrics_quarter": "Sep 2026",
-   "close": NaN,
+   "close": 1351.0,
    "date": "2026-11-23",
-   "day_pct": NaN,
+   "day_pct": -1.92,
    "screener_variant": "consolidated"
   },
   {
@@ -155,9 +155,9 @@
     "pat_yoy": 5.8
    },
    "metrics_quarter": "Sep 2026",
-   "close": NaN,
+   "close": 817.8,
    "date": "2026-11-23",
-   "day_pct": NaN,
+   "day_pct": -3.33,
    "screener_variant": "consolidated"
   },
   {
@@ -183,9 +183,9 @@
     "pat_yoy": 14.9
    },
    "metrics_quarter": "Sep 2026",
-   "close": NaN,
+   "close": 2460.0,
    "date": "2026-11-23",
-   "day_pct": NaN,
+   "day_pct": 3.53,
    "screener_variant": "consolidated"
   },
   {
@@ -211,9 +211,9 @@
     "pat_yoy": -36.2
    },
    "metrics_quarter": "Sep 2026",
-   "close": NaN,
+   "close": 1860.0,
    "date": "2026-11-23",
-   "day_pct": NaN,
+   "day_pct": -1.32,
    "screener_variant": "consolidated"
   },
   {
@@ -239,9 +239,9 @@
     "pat_yoy": 6.6
    },
    "metrics_quarter": "Sep 2026",
-   "close": NaN,
+   "close": 2580.4,
    "date": "2026-11-23",
-   "day_pct": NaN,
+   "day_pct": -1.07,
    "screener_variant": "consolidated"
   },
   {
@@ -267,9 +267,9 @@
     "pat_yoy": -44.9
    },
    "metrics_quarter": "Sep 2026",
-   "close": NaN,
+   "close": 13390.0,
    "date": "2026-11-23",
-   "day_pct": NaN,
+   "day_pct": 2.06,
    "screener_variant": "consolidated"
   },
   {
@@ -295,9 +295,9 @@
     "pat_yoy": 42.9
    },
    "metrics_quarter": "Sep 2026",
-   "close": NaN,
+   "close": 7430.0,
    "date": "2026-11-23",
-   "day_pct": NaN,
+   "day_pct": -1.85,
    "screener_variant": "consolidated"
   },
   {
@@ -323,9 +323,9 @@
     "pat_yoy": -25.3
    },
    "metrics_quarter": "Sep 2026",
-   "close": NaN,
+   "close": 6282.5,
    "date": "2026-11-23",
-   "day_pct": NaN,
+   "day_pct": 2.59,
    "screener_variant": "consolidated"
   },
   {
@@ -351,9 +351,9 @@
     "pat_yoy": 234.5
    },
    "metrics_quarter": "Sep 2026",
-   "close": NaN,
+   "close": 1520.9,
    "date": "2026-11-23",
-   "day_pct": NaN,
+   "day_pct": -0.67,
    "screener_variant": "consolidated"
   },
   {
@@ -379,9 +379,9 @@
     "pat_yoy": 20.0
    },
    "metrics_quarter": "Sep 2026",
-   "close": NaN,
+   "close": 190.35,
    "date": "2026-11-23",
-   "day_pct": NaN,
+   "day_pct": -1.36,
    "screener_variant": "standalone"
   },
   {
@@ -407,9 +407,9 @@
     "pat_yoy": 19.7
    },
    "metrics_quarter": "Sep 2026",
-   "close": NaN,
+   "close": 395.8,
    "date": "2026-11-23",
-   "day_pct": NaN,
+   "day_pct": -1.54,
    "screener_variant": "consolidated"
   },
   {
@@ -435,9 +435,9 @@
     "pat_yoy": -22.2
    },
    "metrics_quarter": "Sep 2026",
-   "close": NaN,
+   "close": 1975.6,
    "date": "2026-11-23",
-   "day_pct": NaN,
+   "day_pct": -1.91,
    "screener_variant": "consolidated"
   },
   {
@@ -463,9 +463,9 @@
     "pat_yoy": 40.5
    },
    "metrics_quarter": "Sep 2026",
-   "close": NaN,
+   "close": 1831.0,
    "date": "2026-11-23",
-   "day_pct": NaN,
+   "day_pct": -2.33,
    "screener_variant": "consolidated"
   },
   {
@@ -491,9 +491,9 @@
     "pat_yoy": -26.4
    },
    "metrics_quarter": "Sep 2026",
-   "close": NaN,
+   "close": 14010.0,
    "date": "2026-11-23",
-   "day_pct": NaN,
+   "day_pct": -0.01,
    "screener_variant": "consolidated"
   },
   {
@@ -519,9 +519,9 @@
     "pat_yoy": 25.5
    },
    "metrics_quarter": "Sep 2026",
-   "close": NaN,
+   "close": 3208.0,
    "date": "2026-11-23",
-   "day_pct": NaN,
+   "day_pct": -1.48,
    "screener_variant": "consolidated"
   },
   {
@@ -547,9 +547,9 @@
     "pat_yoy": 6.3
    },
    "metrics_quarter": "Sep 2026",
-   "close": NaN,
+   "close": 5439.0,
    "date": "2026-11-23",
-   "day_pct": NaN,
+   "day_pct": 0.01,
    "screener_variant": "consolidated"
   },
   {
@@ -575,9 +575,9 @@
     "pat_yoy": -21.3
    },
    "metrics_quarter": "Sep 2026",
-   "close": NaN,
+   "close": 1480.7,
    "date": "2026-11-23",
-   "day_pct": NaN,
+   "day_pct": 3.13,
    "screener_variant": "consolidated"
   },
   {
@@ -603,13 +603,96 @@
     "pat_yoy": 6.2
    },
    "metrics_quarter": "Sep 2026",
-   "close": NaN,
+   "close": 1470.3,
    "date": "2026-11-23",
-   "day_pct": NaN,
+   "day_pct": -0.79,
    "screener_variant": "consolidated"
   }
  ],
  "filings": [
+  {
+   "id": "335bc2f67856",
+   "symbol": "DIXON",
+   "ts": "2026-11-24T15:04:39+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Change in Management",
+   "headline": "",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b67aeb99-3c59-4400-afb3-6fa878acaef4.pdf",
+   "source": "screener_bse",
+   "category": "management_change",
+   "tier": "Note",
+   "rule": "mgmt_other",
+   "basis": "title",
+   "card": {
+    "type": "management",
+    "people": [
+     {
+      "name": "Ms. Aruna Jayanthi",
+      "role": "Additional Director in the capacity of Non -Executive & Independent Director",
+      "change": "joined",
+      "effective_date": "24th November, 2026",
+      "evidence": "approved the appointment of Ms. Aruna Jayanthi (DIN: 00817860) as an Additional Director in the capacity of Non -Executive & Independent Director of the Company for a period of 5  (five) consecutive years with effect from 24 th November, 2026, subject to approval of the shareholders of the Company.",
+      "tenure": "Term of Appointment: 5 (five) consecutive years with effect from 24th November, 2026.",
+      "bio": "Ms. Aruna Jayanthi holds a Master’s degree in Management Studies in Finance from the Narsee Monjee Institute of Management Studies in Mumbai."
+     }
+    ],
+    "dropped": 0
+   }
+  },
+  {
+   "id": "2501acf0247c",
+   "symbol": "ASIANPAINT",
+   "ts": "2026-11-24T14:21:48+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
+   "headline": "",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=30135d23-cbb4-4e12-8dd7-5334957b09d1.pdf",
+   "source": "screener_bse",
+   "category": "investor_meetings",
+   "tier": "Routine",
+   "rule": "investor_meet",
+   "basis": "title"
+  },
+  {
+   "id": "2bdce755bbcf",
+   "symbol": "CHOLAFIN",
+   "ts": "2026-11-24T12:57:33+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Demise",
+   "headline": "",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ecf2ce34-af5b-4cd9-84ef-5b683cb970b5.pdf",
+   "source": "screener_bse",
+   "category": "management_change",
+   "tier": "Note",
+   "rule": "mgmt_reappoint",
+   "basis": "pdf",
+   "card": {
+    "type": "management",
+    "people": [
+     {
+      "name": "Ms. Bhama Krishnamurthy",
+      "role": "Non-Executive Independent Director",
+      "change": "left",
+      "effective_date": "November 24, 2026",
+      "evidence": "Consequent to her demise, she has ceased to be a Director of the Company with effect from November 24, 2026.",
+      "tenure": "Ms. Bhama Krishnamurthy had been associated wi th the Company as a Non-Executive Independent Director since July 31, 2019, and was serving her se cond consecutive term as an Independent Director.",
+      "bio": null,
+      "tenure_years": null
+     }
+    ],
+    "dropped": 0
+   }
+  },
+  {
+   "id": "17fcb8e7a373",
+   "symbol": "POLYCAB",
+   "ts": "2026-11-24T10:46:31+05:30",
+   "title": "Announcement Under Regulation 30 (LODR) - Analyst(S) / Investor(S) Meet - Intimation",
+   "headline": "",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=1dc4b1bc-18f7-4aad-a61a-6fc2bf9dc0ec.pdf",
+   "source": "screener_bse",
+   "category": "investor_meetings",
+   "tier": "Routine",
+   "rule": "investor_meet",
+   "basis": "title"
+  },
   {
    "id": "580d5b77cc5c",
    "symbol": "LUPIN",
@@ -5753,8 +5836,8 @@
     "filing_url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/c1a6b710-ad35-4ea0-a9d0-bf27ec1a724e.pdf",
     "screener_url": "https://www.screener.in/company/JKCEMENT/consolidated/",
     "filing_check": {
-     "status": "fallback",
-     "reason": "the filing's text couldn't be read reliably (units not found)"
+     "status": "screener_only",
+     "reason": "older than 30 days: not checked against the filing"
     },
     "why_act": []
    }
@@ -24982,8 +25065,8 @@
    },
    {
     "date": "2026-11-23",
-    "close": NaN,
-    "pct": NaN,
+    "close": 1351.0,
+    "pct": -1.92,
     "volx": 0.73,
     "filings": [],
     "explained": false
@@ -25880,8 +25963,8 @@
    },
    {
     "date": "2026-11-23",
-    "close": NaN,
-    "pct": NaN,
+    "close": 817.8,
+    "pct": -3.33,
     "volx": 1.43,
     "filings": [
      "2190ad6f008c"
@@ -26784,8 +26867,8 @@
    },
    {
     "date": "2026-11-23",
-    "close": NaN,
-    "pct": NaN,
+    "close": 2460.0,
+    "pct": 3.53,
     "volx": 2.12,
     "filings": [],
     "explained": false
@@ -27674,8 +27757,8 @@
    },
    {
     "date": "2026-11-23",
-    "close": NaN,
-    "pct": NaN,
+    "close": 1860.0,
+    "pct": -1.32,
     "volx": 0.67,
     "filings": [
      "282feed7559d",
@@ -28579,8 +28662,8 @@
    },
    {
     "date": "2026-11-23",
-    "close": NaN,
-    "pct": NaN,
+    "close": 2580.4,
+    "pct": -1.07,
     "volx": 0.46,
     "filings": [
      "5b4dfd83734d",
@@ -29506,8 +29589,8 @@
    },
    {
     "date": "2026-11-23",
-    "close": NaN,
-    "pct": NaN,
+    "close": 13390.0,
+    "pct": 2.06,
     "volx": 1.29,
     "filings": [
      "ae47eb45e30c",
@@ -30410,8 +30493,8 @@
    },
    {
     "date": "2026-11-23",
-    "close": NaN,
-    "pct": NaN,
+    "close": 7430.0,
+    "pct": -1.85,
     "volx": 1.28,
     "filings": [],
     "explained": false
@@ -31373,8 +31456,8 @@
    },
    {
     "date": "2026-11-23",
-    "close": NaN,
-    "pct": NaN,
+    "close": 6282.5,
+    "pct": 2.59,
     "volx": 2.1,
     "filings": [
      "2f2addce0772"
@@ -32190,8 +32273,8 @@
    },
    {
     "date": "2026-11-23",
-    "close": NaN,
-    "pct": NaN,
+    "close": 1520.9,
+    "pct": -0.67,
     "volx": 0.23,
     "filings": [
      "88084b3f892f"
@@ -33054,8 +33137,8 @@
    },
    {
     "date": "2026-11-23",
-    "close": NaN,
-    "pct": NaN,
+    "close": 190.35,
+    "pct": -1.36,
     "volx": 0.77,
     "filings": [
      "93897f1c46b9"
@@ -33901,8 +33984,8 @@
    },
    {
     "date": "2026-11-23",
-    "close": NaN,
-    "pct": NaN,
+    "close": 395.8,
+    "pct": -1.54,
     "volx": 0.62,
     "filings": [],
     "explained": false
@@ -34796,8 +34879,8 @@
    },
    {
     "date": "2026-11-23",
-    "close": NaN,
-    "pct": NaN,
+    "close": 1975.6,
+    "pct": -1.91,
     "volx": 1.2,
     "filings": [
      "580d5b77cc5c"
@@ -35646,8 +35729,8 @@
    },
    {
     "date": "2026-11-23",
-    "close": NaN,
-    "pct": NaN,
+    "close": 1831.0,
+    "pct": -2.33,
     "volx": 0.96,
     "filings": [],
     "explained": false
@@ -36547,8 +36630,8 @@
    },
    {
     "date": "2026-11-23",
-    "close": NaN,
-    "pct": NaN,
+    "close": 14010.0,
+    "pct": -0.01,
     "volx": 1.83,
     "filings": [
      "769b5ed0fefa",
@@ -37385,8 +37468,8 @@
    },
    {
     "date": "2026-11-23",
-    "close": NaN,
-    "pct": NaN,
+    "close": 3208.0,
+    "pct": -1.48,
     "volx": 0.43,
     "filings": [
      "b701b9553419"
@@ -38221,8 +38304,8 @@
    },
    {
     "date": "2026-11-23",
-    "close": NaN,
-    "pct": NaN,
+    "close": 5439.0,
+    "pct": 0.01,
     "volx": 0.6,
     "filings": [
      "29a03812bc36",
@@ -39029,8 +39112,8 @@
    },
    {
     "date": "2026-11-23",
-    "close": NaN,
-    "pct": NaN,
+    "close": 1480.7,
+    "pct": 3.13,
     "volx": 0.65,
     "filings": [],
     "explained": false
@@ -39988,8 +40071,8 @@
    },
    {
     "date": "2026-11-23",
-    "close": NaN,
-    "pct": NaN,
+    "close": 1470.3,
+    "pct": -0.79,
     "volx": 0.56,
     "filings": [
      "91a2e927e540",
@@ -40098,11 +40181,13 @@
   }
  ],
  "llm_usage": {
-  "calls": 0,
-  "cached": 61,
-  "prompt_tokens": 0,
-  "completion_tokens": 0,
-  "by_model": {},
+  "calls": 2,
+  "cached": 60,
+  "prompt_tokens": 2921,
+  "completion_tokens": 475,
+  "by_model": {
+   "gemini-3.5-flash-lite": 2
+  },
   "paused": null
  }
 }
