@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-11-21T02:57:27+05:30",
- "data_as_of": "2026-11-21T02:57:27+05:30",
- "latest_trading_day": "2026-11-20",
+ "generated_at": "2026-11-24T06:39:27+05:30",
+ "data_as_of": "2026-11-24T06:39:27+05:30",
+ "latest_trading_day": "2026-11-23",
  "fetch": {
   "RELIANCE": {
    "announcements": "screener_bse",
@@ -49,7 +49,7 @@
    "screener": true
   },
   "CAMPUS": {
-   "announcements": "screener_bse",
+   "announcements": "bse_api",
    "prices": true,
    "screener": true
   },
@@ -128,7 +128,7 @@
    },
    "metrics_quarter": "Sep 2026",
    "close": NaN,
-   "date": "2026-11-20",
+   "date": "2026-11-23",
    "day_pct": NaN,
    "screener_variant": "consolidated"
   },
@@ -156,7 +156,7 @@
    },
    "metrics_quarter": "Sep 2026",
    "close": NaN,
-   "date": "2026-11-20",
+   "date": "2026-11-23",
    "day_pct": NaN,
    "screener_variant": "consolidated"
   },
@@ -184,7 +184,7 @@
    },
    "metrics_quarter": "Sep 2026",
    "close": NaN,
-   "date": "2026-11-20",
+   "date": "2026-11-23",
    "day_pct": NaN,
    "screener_variant": "consolidated"
   },
@@ -212,7 +212,7 @@
    },
    "metrics_quarter": "Sep 2026",
    "close": NaN,
-   "date": "2026-11-20",
+   "date": "2026-11-23",
    "day_pct": NaN,
    "screener_variant": "consolidated"
   },
@@ -240,7 +240,7 @@
    },
    "metrics_quarter": "Sep 2026",
    "close": NaN,
-   "date": "2026-11-20",
+   "date": "2026-11-23",
    "day_pct": NaN,
    "screener_variant": "consolidated"
   },
@@ -268,7 +268,7 @@
    },
    "metrics_quarter": "Sep 2026",
    "close": NaN,
-   "date": "2026-11-20",
+   "date": "2026-11-23",
    "day_pct": NaN,
    "screener_variant": "consolidated"
   },
@@ -296,7 +296,7 @@
    },
    "metrics_quarter": "Sep 2026",
    "close": NaN,
-   "date": "2026-11-20",
+   "date": "2026-11-23",
    "day_pct": NaN,
    "screener_variant": "consolidated"
   },
@@ -324,7 +324,7 @@
    },
    "metrics_quarter": "Sep 2026",
    "close": NaN,
-   "date": "2026-11-20",
+   "date": "2026-11-23",
    "day_pct": NaN,
    "screener_variant": "consolidated"
   },
@@ -352,7 +352,7 @@
    },
    "metrics_quarter": "Sep 2026",
    "close": NaN,
-   "date": "2026-11-20",
+   "date": "2026-11-23",
    "day_pct": NaN,
    "screener_variant": "consolidated"
   },
@@ -380,7 +380,7 @@
    },
    "metrics_quarter": "Sep 2026",
    "close": NaN,
-   "date": "2026-11-20",
+   "date": "2026-11-23",
    "day_pct": NaN,
    "screener_variant": "standalone"
   },
@@ -408,7 +408,7 @@
    },
    "metrics_quarter": "Sep 2026",
    "close": NaN,
-   "date": "2026-11-20",
+   "date": "2026-11-23",
    "day_pct": NaN,
    "screener_variant": "consolidated"
   },
@@ -436,7 +436,7 @@
    },
    "metrics_quarter": "Sep 2026",
    "close": NaN,
-   "date": "2026-11-20",
+   "date": "2026-11-23",
    "day_pct": NaN,
    "screener_variant": "consolidated"
   },
@@ -464,7 +464,7 @@
    },
    "metrics_quarter": "Sep 2026",
    "close": NaN,
-   "date": "2026-11-20",
+   "date": "2026-11-23",
    "day_pct": NaN,
    "screener_variant": "consolidated"
   },
@@ -492,7 +492,7 @@
    },
    "metrics_quarter": "Sep 2026",
    "close": NaN,
-   "date": "2026-11-20",
+   "date": "2026-11-23",
    "day_pct": NaN,
    "screener_variant": "consolidated"
   },
@@ -520,7 +520,7 @@
    },
    "metrics_quarter": "Sep 2026",
    "close": NaN,
-   "date": "2026-11-20",
+   "date": "2026-11-23",
    "day_pct": NaN,
    "screener_variant": "consolidated"
   },
@@ -548,7 +548,7 @@
    },
    "metrics_quarter": "Sep 2026",
    "close": NaN,
-   "date": "2026-11-20",
+   "date": "2026-11-23",
    "day_pct": NaN,
    "screener_variant": "consolidated"
   },
@@ -576,7 +576,7 @@
    },
    "metrics_quarter": "Sep 2026",
    "close": NaN,
-   "date": "2026-11-20",
+   "date": "2026-11-23",
    "day_pct": NaN,
    "screener_variant": "consolidated"
   },
@@ -604,12 +604,155 @@
    },
    "metrics_quarter": "Sep 2026",
    "close": NaN,
-   "date": "2026-11-20",
+   "date": "2026-11-23",
    "day_pct": NaN,
    "screener_variant": "consolidated"
   }
  ],
  "filings": [
+  {
+   "id": "580d5b77cc5c",
+   "symbol": "LUPIN",
+   "ts": "2026-11-23T21:34:03+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Press Release / Media Release",
+   "headline": "",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=3bfcb3dc-6695-4c49-989f-a7aff4ccbab9.pdf",
+   "source": "screener_bse",
+   "category": "press_release",
+   "tier": "Routine",
+   "rule": "press_release",
+   "basis": "title"
+  },
+  {
+   "id": "6b5480f3f657",
+   "symbol": "SUNPHARMA",
+   "ts": "2026-11-23T20:35:26+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Credit Rating",
+   "headline": "",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=56eb8f42-7196-433c-af67-ea52b2a7bd97.pdf",
+   "source": "screener_bse",
+   "category": "credit_rating",
+   "tier": "Routine",
+   "rule": "rating_other",
+   "basis": "title"
+  },
+  {
+   "id": "93897f1c46b9",
+   "symbol": "CAMPUS",
+   "ts": "2026-11-23T18:38:54+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
+   "headline": "Intimation of investor meet as per the attached letter.",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/5fc54cd7-6219-4b00-9170-ee7cd224c08b.pdf",
+   "source": "bse_api",
+   "category": "investor_meetings",
+   "tier": "Routine",
+   "rule": "investor_meet",
+   "basis": "title"
+  },
+  {
+   "id": "77ad15831ed2",
+   "symbol": "GRAVITA",
+   "ts": "2026-11-23T18:30:43+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
+   "headline": "",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=cac9eb46-3b78-4965-9470-7ed5ba5cf3cd.pdf",
+   "source": "screener_bse",
+   "category": "investor_meetings",
+   "tier": "Routine",
+   "rule": "investor_meet",
+   "basis": "title"
+  },
+  {
+   "id": "6226b12d1f05",
+   "symbol": "DIXON",
+   "ts": "2026-11-23T17:56:31+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
+   "headline": "",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=a7322e4c-db56-440d-b959-598efb0d2ad4.pdf",
+   "source": "screener_bse",
+   "category": "investor_meetings",
+   "tier": "Routine",
+   "rule": "investor_meet",
+   "basis": "title"
+  },
+  {
+   "id": "94b3bc71d107",
+   "symbol": "ASIANPAINT",
+   "ts": "2026-11-23T17:41:39+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
+   "headline": "",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f08028ba-34c7-421f-b1a6-d861d4bd9700.pdf",
+   "source": "screener_bse",
+   "category": "investor_meetings",
+   "tier": "Routine",
+   "rule": "investor_meet",
+   "basis": "title"
+  },
+  {
+   "id": "07fbe4de86d8",
+   "symbol": "JKCEMENT",
+   "ts": "2026-11-23T16:00:45+05:30",
+   "title": "Disclosures under Reg. 29(2) of SEBI (SAST) Regulations, 2011 23 Nov",
+   "headline": "",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=F94C42C1_F5D9_46E2_9E45_9F7F22609B61_160041.pdf",
+   "source": "screener_bse",
+   "category": "insider_trading",
+   "tier": "Note",
+   "rule": "sast_insider",
+   "basis": "title"
+  },
+  {
+   "id": "2f2addce0772",
+   "symbol": "PERSISTENT",
+   "ts": "2026-11-23T07:45:59+05:30",
+   "title": "Company Statement",
+   "headline": "",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=0be22638-c6d1-4e15-bd51-01e7be54ddcb.pdf",
+   "source": "screener_bse",
+   "category": "unclassified",
+   "tier": "Routine",
+   "rule": "no_material_keyword",
+   "basis": "none"
+  },
+  {
+   "id": "c5bc054ce90e",
+   "symbol": "MARUTI",
+   "ts": "2026-11-22T00:07:49+05:30",
+   "title": "Price Increase",
+   "headline": "",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5a6ae83d-a595-41a3-98db-f9270111f00b.pdf",
+   "source": "screener_bse",
+   "category": "unclassified",
+   "tier": "Routine",
+   "rule": "no_material_keyword",
+   "basis": "none"
+  },
+  {
+   "id": "ae47eb45e30c",
+   "symbol": "DIXON",
+   "ts": "2026-11-21T20:29:50+05:30",
+   "title": "Announcement Under Regulation 30 Of SEBI LODR-Update",
+   "headline": "",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=20a44726-e8b7-4a23-b0e8-ab8638aff9f7.pdf",
+   "source": "screener_bse",
+   "category": "M&A",
+   "tier": "Act",
+   "rule": "mna",
+   "basis": "pdf"
+  },
+  {
+   "id": "282feed7559d",
+   "symbol": "SUNPHARMA",
+   "ts": "2026-11-21T12:46:52+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
+   "headline": "",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=1fd338f2-022f-47dc-b7a6-504d659ec203.pdf",
+   "source": "screener_bse",
+   "category": "unclassified",
+   "tier": "Routine",
+   "rule": "newspaper",
+   "basis": "title"
+  },
   {
    "id": "2190ad6f008c",
    "symbol": "HDFCBANK",
@@ -1597,19 +1740,6 @@
    "folded_into": "504a85149523"
   },
   {
-   "id": "328ff8ebce02",
-   "symbol": "CAMPUS",
-   "ts": "2026-11-12T15:23:10+05:30",
-   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation 12 Nov",
-   "headline": "",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f56814c9-cda7-4b6a-a67b-0267dc218331.pdf",
-   "source": "screener_bse",
-   "category": "investor_meetings",
-   "tier": "Routine",
-   "rule": "investor_meet",
-   "basis": "title"
-  },
-  {
    "id": "24ff5d91cbec",
    "symbol": "CAMPUS",
    "ts": "2026-11-12T15:23:10+05:30",
@@ -1623,16 +1753,16 @@
    "basis": "title"
   },
   {
-   "id": "fcec52d3a133",
+   "id": "328ff8ebce02",
    "symbol": "CAMPUS",
-   "ts": "2026-11-12T15:08:01+05:30",
-   "title": "Announcement under Regulation 30 (LODR)-Earnings Call Transcript 12 Nov",
+   "ts": "2026-11-12T15:23:10+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation 12 Nov",
    "headline": "",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=8670bf5d-f3fc-4b9d-98b6-0845d76bf139.pdf",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f56814c9-cda7-4b6a-a67b-0267dc218331.pdf",
    "source": "screener_bse",
-   "category": "earnings_call",
-   "tier": "Note",
-   "rule": "transcript_first",
+   "category": "investor_meetings",
+   "tier": "Routine",
+   "rule": "investor_meet",
    "basis": "title"
   },
   {
@@ -1643,6 +1773,19 @@
    "headline": "Earnings Call Transcript",
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/8670bf5d-f3fc-4b9d-98b6-0845d76bf139.pdf",
    "source": "bse_api",
+   "category": "earnings_call",
+   "tier": "Note",
+   "rule": "transcript_first",
+   "basis": "title"
+  },
+  {
+   "id": "fcec52d3a133",
+   "symbol": "CAMPUS",
+   "ts": "2026-11-12T15:08:01+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Earnings Call Transcript 12 Nov",
+   "headline": "",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=8670bf5d-f3fc-4b9d-98b6-0845d76bf139.pdf",
+   "source": "screener_bse",
    "category": "earnings_call",
    "tier": "Note",
    "rule": "transcript_first",
@@ -2096,19 +2239,6 @@
    "basis": "title"
   },
   {
-   "id": "2692ea500bb9",
-   "symbol": "CAMPUS",
-   "ts": "2026-11-06T13:18:07+05:30",
-   "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication 6 Nov",
-   "headline": "",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=1579236a-c22f-4dc8-b23d-33c14eba1965.pdf",
-   "source": "screener_bse",
-   "category": "unclassified",
-   "tier": "Routine",
-   "rule": "newspaper",
-   "basis": "title"
-  },
-  {
    "id": "35ad33527dc6",
    "symbol": "CAMPUS",
    "ts": "2026-11-06T13:18:07+05:30",
@@ -2116,6 +2246,19 @@
    "headline": "Copy of Newspaper Publication",
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/1579236a-c22f-4dc8-b23d-33c14eba1965.pdf",
    "source": "bse_api",
+   "category": "unclassified",
+   "tier": "Routine",
+   "rule": "newspaper",
+   "basis": "title"
+  },
+  {
+   "id": "2692ea500bb9",
+   "symbol": "CAMPUS",
+   "ts": "2026-11-06T13:18:07+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication 6 Nov",
+   "headline": "",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=1579236a-c22f-4dc8-b23d-33c14eba1965.pdf",
+   "source": "screener_bse",
    "category": "unclassified",
    "tier": "Routine",
    "rule": "newspaper",
@@ -2257,19 +2400,6 @@
    "basis": "title"
   },
   {
-   "id": "63a5a4d83b7c",
-   "symbol": "CAMPUS",
-   "ts": "2026-11-05T16:14:52+05:30",
-   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
-   "headline": "",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=3dad4b82-3e31-47c6-9647-7c25c452c894.pdf",
-   "source": "screener_bse",
-   "category": "investor_meetings",
-   "tier": "Routine",
-   "rule": "investor_meet",
-   "basis": "title"
-  },
-  {
    "id": "29d661468c11",
    "symbol": "CAMPUS",
    "ts": "2026-11-05T16:14:52+05:30",
@@ -2280,6 +2410,19 @@
    "category": "earnings_call",
    "tier": "Routine",
    "rule": "call_recording",
+   "basis": "title"
+  },
+  {
+   "id": "63a5a4d83b7c",
+   "symbol": "CAMPUS",
+   "ts": "2026-11-05T16:14:52+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
+   "headline": "",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=3dad4b82-3e31-47c6-9647-7c25c452c894.pdf",
+   "source": "screener_bse",
+   "category": "investor_meetings",
+   "tier": "Routine",
+   "rule": "investor_meet",
    "basis": "title"
   },
   {
@@ -2519,20 +2662,6 @@
    "basis": "title"
   },
   {
-   "id": "5465392a961d",
-   "symbol": "CAMPUS",
-   "ts": "2026-11-05T13:40:44+05:30",
-   "title": "Announcement under Regulation 30 (LODR)-Investor Presentation 5 Nov",
-   "headline": "",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=3f6656fa-0a47-44c2-823b-ee65b2b185ad.pdf",
-   "source": "screener_bse",
-   "category": "results",
-   "tier": "Routine",
-   "rule": "results_presentation+folded",
-   "basis": "title",
-   "folded_into": "406892faad6e"
-  },
-  {
    "id": "45cc81f55a95",
    "symbol": "CAMPUS",
    "ts": "2026-11-05T13:40:44+05:30",
@@ -2540,6 +2669,20 @@
    "headline": "Investor Presentation",
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/3f6656fa-0a47-44c2-823b-ee65b2b185ad.pdf",
    "source": "bse_api",
+   "category": "results",
+   "tier": "Routine",
+   "rule": "results_presentation+folded",
+   "basis": "title",
+   "folded_into": "406892faad6e"
+  },
+  {
+   "id": "5465392a961d",
+   "symbol": "CAMPUS",
+   "ts": "2026-11-05T13:40:44+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Investor Presentation 5 Nov",
+   "headline": "",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=3f6656fa-0a47-44c2-823b-ee65b2b185ad.pdf",
+   "source": "screener_bse",
    "category": "results",
    "tier": "Routine",
    "rule": "results_presentation+folded",
@@ -23935,14 +24078,6 @@
  "moves": {
   "RELIANCE": [
    {
-    "date": "2026-07-14",
-    "close": 1293.0,
-    "pct": -0.3,
-    "volx": 0.98,
-    "filings": [],
-    "explained": false
-   },
-   {
     "date": "2026-07-15",
     "close": 1295.5,
     "pct": 0.19,
@@ -24836,25 +24971,25 @@
    },
    {
     "date": "2026-11-20",
-    "close": NaN,
-    "pct": NaN,
+    "close": 1377.5,
+    "pct": 0.14,
     "volx": 0.63,
     "filings": [
      "e82483d9cc0d",
      "0f4e44df78ba"
     ],
     "explained": false
+   },
+   {
+    "date": "2026-11-23",
+    "close": NaN,
+    "pct": NaN,
+    "volx": 0.73,
+    "filings": [],
+    "explained": false
    }
   ],
   "HDFCBANK": [
-   {
-    "date": "2026-07-14",
-    "close": 809.4,
-    "pct": -1.05,
-    "volx": 0.7,
-    "filings": [],
-    "explained": false
-   },
    {
     "date": "2026-07-15",
     "close": 815.45,
@@ -25735,9 +25870,19 @@
    },
    {
     "date": "2026-11-20",
+    "close": 846.0,
+    "pct": 2.94,
+    "volx": 1.82,
+    "filings": [
+     "2190ad6f008c"
+    ],
+    "explained": false
+   },
+   {
+    "date": "2026-11-23",
     "close": NaN,
     "pct": NaN,
-    "volx": 1.82,
+    "volx": 1.43,
     "filings": [
      "2190ad6f008c"
     ],
@@ -25745,18 +25890,6 @@
    }
   ],
   "TCS": [
-   {
-    "date": "2026-07-14",
-    "close": 2200.6,
-    "pct": 0.88,
-    "volx": 1.81,
-    "filings": [
-     "e1b0fdbdfdc0",
-     "5cf7d38255fd",
-     "a62a5de7f4a2"
-    ],
-    "explained": true
-   },
    {
     "date": "2026-07-15",
     "close": 2189.2,
@@ -26638,8 +26771,8 @@
    },
    {
     "date": "2026-11-20",
-    "close": NaN,
-    "pct": NaN,
+    "close": 2376.2,
+    "pct": 1.43,
     "volx": 0.84,
     "filings": [
      "c2c4580c1132",
@@ -26648,19 +26781,17 @@
      "05faa3bd5fdf"
     ],
     "explained": false
+   },
+   {
+    "date": "2026-11-23",
+    "close": NaN,
+    "pct": NaN,
+    "volx": 2.12,
+    "filings": [],
+    "explained": false
    }
   ],
   "SUNPHARMA": [
-   {
-    "date": "2026-07-14",
-    "close": 1942.6,
-    "pct": 1.1,
-    "volx": 1.43,
-    "filings": [
-     "80d090d7e039"
-    ],
-    "explained": false
-   },
    {
     "date": "2026-07-15",
     "close": 1951.5,
@@ -27535,24 +27666,25 @@
    },
    {
     "date": "2026-11-20",
-    "close": NaN,
-    "pct": NaN,
+    "close": 1884.9,
+    "pct": -0.79,
     "volx": 0.82,
     "filings": [],
+    "explained": false
+   },
+   {
+    "date": "2026-11-23",
+    "close": NaN,
+    "pct": NaN,
+    "volx": 0.67,
+    "filings": [
+     "282feed7559d",
+     "6b5480f3f657"
+    ],
     "explained": false
    }
   ],
   "ASIANPAINT": [
-   {
-    "date": "2026-07-14",
-    "close": 2641.0,
-    "pct": -0.42,
-    "volx": 0.74,
-    "filings": [
-     "e1b0a262b664"
-    ],
-    "explained": false
-   },
    {
     "date": "2026-07-15",
     "close": 2670.0,
@@ -28437,24 +28569,27 @@
    },
    {
     "date": "2026-11-20",
-    "close": NaN,
-    "pct": NaN,
+    "close": 2608.3,
+    "pct": 0.51,
     "volx": 0.41,
     "filings": [
      "5b4dfd83734d"
     ],
     "explained": false
+   },
+   {
+    "date": "2026-11-23",
+    "close": NaN,
+    "pct": NaN,
+    "volx": 0.46,
+    "filings": [
+     "5b4dfd83734d",
+     "94b3bc71d107"
+    ],
+    "explained": false
    }
   ],
   "DIXON": [
-   {
-    "date": "2026-07-14",
-    "close": 13365.0,
-    "pct": -0.93,
-    "volx": 0.55,
-    "filings": [],
-    "explained": false
-   },
    {
     "date": "2026-07-15",
     "close": 13651.0,
@@ -29361,24 +29496,28 @@
    },
    {
     "date": "2026-11-20",
-    "close": NaN,
-    "pct": NaN,
+    "close": 13120.0,
+    "pct": 0.51,
     "volx": 0.59,
     "filings": [
      "c2f7ac52e8a2"
     ],
     "explained": false
+   },
+   {
+    "date": "2026-11-23",
+    "close": NaN,
+    "pct": NaN,
+    "volx": 1.29,
+    "filings": [
+     "ae47eb45e30c",
+     "c2f7ac52e8a2",
+     "6226b12d1f05"
+    ],
+    "explained": true
    }
   ],
   "POLYCAB": [
-   {
-    "date": "2026-07-14",
-    "close": 9532.5,
-    "pct": 2.43,
-    "volx": 1.23,
-    "filings": [],
-    "explained": false
-   },
    {
     "date": "2026-07-15",
     "close": 9324.5,
@@ -30263,24 +30402,22 @@
    },
    {
     "date": "2026-11-20",
+    "close": 7570.0,
+    "pct": 0.26,
+    "volx": 1.65,
+    "filings": [],
+    "explained": false
+   },
+   {
+    "date": "2026-11-23",
     "close": NaN,
     "pct": NaN,
-    "volx": 1.65,
+    "volx": 1.28,
     "filings": [],
     "explained": false
    }
   ],
   "PERSISTENT": [
-   {
-    "date": "2026-07-14",
-    "close": 5129.1,
-    "pct": -1.22,
-    "volx": 0.5,
-    "filings": [
-     "07ea249e1546"
-    ],
-    "explained": false
-   },
    {
     "date": "2026-07-15",
     "close": 5075.8,
@@ -31228,24 +31365,24 @@
    },
    {
     "date": "2026-11-20",
-    "close": NaN,
-    "pct": NaN,
+    "close": 6124.0,
+    "pct": 4.15,
     "volx": 3.25,
     "filings": [],
+    "explained": false
+   },
+   {
+    "date": "2026-11-23",
+    "close": NaN,
+    "pct": NaN,
+    "volx": 2.1,
+    "filings": [
+     "2f2addce0772"
+    ],
     "explained": false
    }
   ],
   "DEEPAKNTR": [
-   {
-    "date": "2026-07-14",
-    "close": 1669.3,
-    "pct": 0.13,
-    "volx": 1.8,
-    "filings": [
-     "e8238b23edc7"
-    ],
-    "explained": true
-   },
    {
     "date": "2026-07-15",
     "close": 1697.0,
@@ -32043,9 +32180,19 @@
    },
    {
     "date": "2026-11-20",
+    "close": 1531.2,
+    "pct": -1.36,
+    "volx": 0.52,
+    "filings": [
+     "88084b3f892f"
+    ],
+    "explained": true
+   },
+   {
+    "date": "2026-11-23",
     "close": NaN,
     "pct": NaN,
-    "volx": 0.52,
+    "volx": 0.23,
     "filings": [
      "88084b3f892f"
     ],
@@ -32053,14 +32200,6 @@
    }
   ],
   "CAMPUS": [
-   {
-    "date": "2026-07-14",
-    "close": 227.68,
-    "pct": -0.75,
-    "volx": 0.65,
-    "filings": [],
-    "explained": false
-   },
    {
     "date": "2026-07-15",
     "close": 225.22,
@@ -32803,10 +32942,10 @@
      "02577a6b8e10",
      "f025e8cffee3",
      "7cbbdda64f70",
-     "5465392a961d",
      "45cc81f55a95",
-     "63a5a4d83b7c",
-     "29d661468c11"
+     "5465392a961d",
+     "29d661468c11",
+     "63a5a4d83b7c"
     ],
     "explained": true
    },
@@ -32819,12 +32958,12 @@
      "406892faad6e",
      "f025e8cffee3",
      "7cbbdda64f70",
-     "5465392a961d",
      "45cc81f55a95",
-     "63a5a4d83b7c",
+     "5465392a961d",
      "29d661468c11",
-     "2692ea500bb9",
-     "35ad33527dc6"
+     "63a5a4d83b7c",
+     "35ad33527dc6",
+     "2692ea500bb9"
     ],
     "explained": true
    },
@@ -32834,8 +32973,8 @@
     "pct": 0.07,
     "volx": 0.42,
     "filings": [
-     "2692ea500bb9",
-     "35ad33527dc6"
+     "35ad33527dc6",
+     "2692ea500bb9"
     ],
     "explained": false
    },
@@ -32853,10 +32992,10 @@
     "pct": -0.76,
     "volx": 0.55,
     "filings": [
-     "fcec52d3a133",
      "a92eccbd3898",
-     "328ff8ebce02",
-     "24ff5d91cbec"
+     "fcec52d3a133",
+     "24ff5d91cbec",
+     "328ff8ebce02"
     ],
     "explained": true
    },
@@ -32866,10 +33005,10 @@
     "pct": -1.1,
     "volx": 0.29,
     "filings": [
-     "fcec52d3a133",
      "a92eccbd3898",
-     "328ff8ebce02",
-     "24ff5d91cbec"
+     "fcec52d3a133",
+     "24ff5d91cbec",
+     "328ff8ebce02"
     ],
     "explained": true
    },
@@ -32907,25 +33046,24 @@
    },
    {
     "date": "2026-11-20",
-    "close": NaN,
-    "pct": NaN,
+    "close": 192.97,
+    "pct": -2.18,
     "volx": 1.12,
     "filings": [],
+    "explained": false
+   },
+   {
+    "date": "2026-11-23",
+    "close": NaN,
+    "pct": NaN,
+    "volx": 0.77,
+    "filings": [
+     "93897f1c46b9"
+    ],
     "explained": false
    }
   ],
   "BEL": [
-   {
-    "date": "2026-07-14",
-    "close": 410.1,
-    "pct": -0.17,
-    "volx": 0.78,
-    "filings": [
-     "67e9d22af3af",
-     "c69913540966"
-    ],
-    "explained": true
-   },
    {
     "date": "2026-07-15",
     "close": 410.95,
@@ -33755,28 +33893,22 @@
    },
    {
     "date": "2026-11-20",
+    "close": 402.0,
+    "pct": -0.54,
+    "volx": 0.42,
+    "filings": [],
+    "explained": false
+   },
+   {
+    "date": "2026-11-23",
     "close": NaN,
     "pct": NaN,
-    "volx": 0.42,
+    "volx": 0.62,
     "filings": [],
     "explained": false
    }
   ],
   "LUPIN": [
-   {
-    "date": "2026-07-14",
-    "close": 2469.2,
-    "pct": -0.94,
-    "volx": 1.01,
-    "filings": [
-     "c38261456acf",
-     "9a3d288af4c4",
-     "48738f2891c8",
-     "d86f8da7ce2d",
-     "5c3a6983afb3"
-    ],
-    "explained": true
-   },
    {
     "date": "2026-07-15",
     "close": 2493.0,
@@ -34656,22 +34788,24 @@
    },
    {
     "date": "2026-11-20",
-    "close": NaN,
-    "pct": NaN,
+    "close": 2014.0,
+    "pct": 0.76,
     "volx": 0.89,
     "filings": [],
+    "explained": false
+   },
+   {
+    "date": "2026-11-23",
+    "close": NaN,
+    "pct": NaN,
+    "volx": 1.2,
+    "filings": [
+     "580d5b77cc5c"
+    ],
     "explained": false
    }
   ],
   "CHOLAFIN": [
-   {
-    "date": "2026-07-14",
-    "close": 1771.5,
-    "pct": -2.18,
-    "volx": 0.68,
-    "filings": [],
-    "explained": false
-   },
    {
     "date": "2026-07-15",
     "close": 1803.9,
@@ -35501,27 +35635,25 @@
    },
    {
     "date": "2026-11-20",
-    "close": NaN,
-    "pct": NaN,
+    "close": 1874.6,
+    "pct": -0.02,
     "volx": 0.77,
     "filings": [
      "748949547c02",
      "149f9ba46bf2"
     ],
     "explained": false
+   },
+   {
+    "date": "2026-11-23",
+    "close": NaN,
+    "pct": NaN,
+    "volx": 0.96,
+    "filings": [],
+    "explained": false
    }
   ],
   "MARUTI": [
-   {
-    "date": "2026-07-14",
-    "close": 13489.0,
-    "pct": -1.5,
-    "volx": 0.62,
-    "filings": [
-     "eba81de177a8"
-    ],
-    "explained": false
-   },
    {
     "date": "2026-07-15",
     "close": 13583.0,
@@ -36404,25 +36536,28 @@
    },
    {
     "date": "2026-11-20",
-    "close": NaN,
-    "pct": NaN,
+    "close": 14011.0,
+    "pct": 3.11,
     "volx": 2.64,
     "filings": [
      "24d04a9ef293",
      "769b5ed0fefa"
     ],
     "explained": true
+   },
+   {
+    "date": "2026-11-23",
+    "close": NaN,
+    "pct": NaN,
+    "volx": 1.83,
+    "filings": [
+     "769b5ed0fefa",
+     "c5bc054ce90e"
+    ],
+    "explained": false
    }
   ],
   "TRENT": [
-   {
-    "date": "2026-07-14",
-    "close": 2869.1,
-    "pct": -1.07,
-    "volx": 0.34,
-    "filings": [],
-    "explained": false
-   },
    {
     "date": "2026-07-15",
     "close": 2867.7,
@@ -37240,9 +37375,19 @@
    },
    {
     "date": "2026-11-20",
+    "close": 3256.1,
+    "pct": 0.96,
+    "volx": 1.22,
+    "filings": [
+     "b701b9553419"
+    ],
+    "explained": false
+   },
+   {
+    "date": "2026-11-23",
     "close": NaN,
     "pct": NaN,
-    "volx": 1.22,
+    "volx": 0.43,
     "filings": [
      "b701b9553419"
     ],
@@ -37250,14 +37395,6 @@
    }
   ],
   "JKCEMENT": [
-   {
-    "date": "2026-07-14",
-    "close": 5353.0,
-    "pct": -0.16,
-    "volx": 0.19,
-    "filings": [],
-    "explained": false
-   },
    {
     "date": "2026-07-15",
     "close": 5424.5,
@@ -38072,8 +38209,8 @@
    },
    {
     "date": "2026-11-20",
-    "close": NaN,
-    "pct": NaN,
+    "close": 5438.7,
+    "pct": 2.22,
     "volx": 2.59,
     "filings": [
      "8879c6d8479d",
@@ -38081,17 +38218,20 @@
      "29a03812bc36"
     ],
     "explained": true
+   },
+   {
+    "date": "2026-11-23",
+    "close": NaN,
+    "pct": NaN,
+    "volx": 0.6,
+    "filings": [
+     "29a03812bc36",
+     "07fbe4de86d8"
+    ],
+    "explained": true
    }
   ],
   "SAFARI": [
-   {
-    "date": "2026-07-14",
-    "close": 1665.8,
-    "pct": -1.05,
-    "volx": 0.31,
-    "filings": [],
-    "explained": false
-   },
    {
     "date": "2026-07-15",
     "close": 1642.2,
@@ -38881,22 +39021,22 @@
    },
    {
     "date": "2026-11-20",
+    "close": 1435.8,
+    "pct": 2.19,
+    "volx": 2.61,
+    "filings": [],
+    "explained": false
+   },
+   {
+    "date": "2026-11-23",
     "close": NaN,
     "pct": NaN,
-    "volx": 2.61,
+    "volx": 0.65,
     "filings": [],
     "explained": false
    }
   ],
   "GRAVITA": [
-   {
-    "date": "2026-07-14",
-    "close": 1811.9,
-    "pct": -1.85,
-    "volx": 0.64,
-    "filings": [],
-    "explained": false
-   },
    {
     "date": "2026-07-15",
     "close": 1840.2,
@@ -39838,11 +39978,22 @@
    },
    {
     "date": "2026-11-20",
-    "close": NaN,
-    "pct": NaN,
+    "close": 1482.0,
+    "pct": 1.64,
     "volx": 0.66,
     "filings": [
      "91a2e927e540"
+    ],
+    "explained": false
+   },
+   {
+    "date": "2026-11-23",
+    "close": NaN,
+    "pct": NaN,
+    "volx": 0.56,
+    "filings": [
+     "91a2e927e540",
+     "77ad15831ed2"
     ],
     "explained": false
    }
@@ -39947,13 +40098,11 @@
   }
  ],
  "llm_usage": {
-  "calls": 3,
-  "cached": 58,
-  "prompt_tokens": 5027,
-  "completion_tokens": 23,
-  "by_model": {
-   "gemini-3.5-flash-lite": 3
-  },
+  "calls": 0,
+  "cached": 61,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "by_model": {},
   "paused": null
  }
 }

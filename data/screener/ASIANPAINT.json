@@ -3,12 +3,12 @@
  "name": "Asian Paints Ltd",
  "about": "Asian Paints is the largest home decor company in India. The 80+yr old company has major brands like Asian Paints, Apco, etc under its umbrella. The co. is into wall paints, wall coverings, waterproofing, texture painting, wall stickers, mechanized tools, adhesives, modular kitchens, sanitaryware, lightings, soft furnishings, and uPVC windows.",
  "ratios": {
-  "Market Cap": "₹ 2,50,188 Cr.",
-  "Current Price": "₹ 2,608",
+  "Market Cap": "₹ 2,47,511 Cr.",
+  "Current Price": "₹ 2,580",
   "High / Low": "₹ 2,986 / 2,115",
-  "Stock P/E": "50.5",
+  "Stock P/E": "50.0",
   "Book Value": "₹ 227",
-  "Dividend Yield": "1.05 %",
+  "Dividend Yield": "1.07 %",
   "ROCE": "26.3 %",
   "ROE": "21.8 %",
   "Face Value": "₹ 1.00"
@@ -998,6 +998,11 @@
  ],
  "filings": [
   {
+   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
+   "ts": "2026-11-23T17:41:39+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f08028ba-34c7-421f-b1a6-d861d4bd9700.pdf"
+  },
+  {
    "title": "Announcement under Regulation 30 (LODR)-Trading Plan under SEBI (PIT) Regulations, 2015",
    "ts": "2026-11-20T11:18:40+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b95cae6b-fb93-4750-b9d7-d9189b64a54b.pdf"
@@ -1016,14 +1021,9 @@
    "title": "Announcement under Regulation 30 (LODR)-Change in Directorate",
    "ts": "2026-11-06T21:58:36+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=c6c189db-e010-4c6e-a997-b50d6d33767a.pdf"
-  },
-  {
-   "title": "Shareholder Meeting / Postal Ballot-Scrutinizer\"s Report 6 Nov",
-   "ts": "2026-11-06T21:37:13+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ddc90afe-51c7-4e86-984c-dbb5d641c44e.pdf"
   }
  ],
  "variant": "consolidated",
  "url": "https://www.screener.in/company/ASIANPAINT/consolidated/",
- "fetched_at": "2026-11-21T02:56:41+05:30"
+ "fetched_at": "2026-11-24T06:38:39+05:30"
 }

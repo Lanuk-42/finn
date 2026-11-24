@@ -3,8 +3,8 @@
  "name": "Maruti Suzuki India Ltd",
  "about": "The Company was established in 1981. A joint venture agreement was signed between the Government of India and Suzuki Motor Corporation (SMC), Japan in 1982. The Company became a subsidiary of SMC in 2002.It is the market leader in passenger vehicle segment in India. In terms of production volume and sales, the Company is now SMC’s largest subsidiary. SMC currently holds 56.28% of its equity stake. The principal activities of the Company are manufacturing, purchase and sale of motor vehicles, components and spare parts.",
  "ratios": {
-  "Market Cap": "₹ 4,40,509 Cr.",
-  "Current Price": "₹ 14,011",
+  "Market Cap": "₹ 4,40,478 Cr.",
+  "Current Price": "₹ 14,010",
   "High / Low": "₹ 17,372 / 10,984",
   "Stock P/E": "32.8",
   "Book Value": "₹ 3,467",
@@ -994,6 +994,11 @@
  ],
  "filings": [
   {
+   "title": "Price Increase",
+   "ts": "2026-11-22T00:07:49+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5a6ae83d-a595-41a3-98db-f9270111f00b.pdf"
+  },
+  {
    "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
    "ts": "2026-11-20T14:07:49+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=9dd6543f-f49a-43e9-8302-d6c77668ae74.pdf"
@@ -1012,14 +1017,9 @@
    "title": "Reference To The Financial Results Issued By Suzuki Motor Corporation",
    "ts": "2026-11-10T11:55:47+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=2b74a7fe-194c-4a61-8cf6-dbba26573f57.pdf"
-  },
-  {
-   "title": "Announcement under Regulation 30 (LODR)-Earnings Call Transcript 2 Nov",
-   "ts": "2026-11-02T21:06:59+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=4a189744-1646-4de4-809b-e936a67b6fe4.pdf"
   }
  ],
  "variant": "consolidated",
  "url": "https://www.screener.in/company/MARUTI/consolidated/",
- "fetched_at": "2026-11-21T02:57:12+05:30"
+ "fetched_at": "2026-11-24T06:39:11+05:30"
 }

@@ -2617,6 +2617,18 @@
  ],
  "SUNPHARMA": [
   {
+   "title": "Announcement under Regulation 30 (LODR)-Credit Rating",
+   "ts": "2026-11-23T20:35:26+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=56eb8f42-7196-433c-af67-ea52b2a7bd97.pdf",
+   "source": "screener_bse"
+  },
+  {
+   "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
+   "ts": "2026-11-21T12:46:52+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=1fd338f2-022f-47dc-b7a6-504d659ec203.pdf",
+   "source": "screener_bse"
+  },
+  {
    "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation 5 Nov",
    "ts": "2026-11-05T15:57:15+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=50d58706-f181-4522-8799-b05f65780ce8.pdf",
@@ -3383,6 +3395,12 @@
   }
  ],
  "ASIANPAINT": [
+  {
+   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
+   "ts": "2026-11-23T17:41:39+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f08028ba-34c7-421f-b1a6-d861d4bd9700.pdf",
+   "source": "screener_bse"
+  },
   {
    "title": "Announcement under Regulation 30 (LODR)-Trading Plan under SEBI (PIT) Regulations, 2015",
    "ts": "2026-11-20T11:18:40+05:30",
@@ -4324,6 +4342,18 @@
   }
  ],
  "DIXON": [
+  {
+   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
+   "ts": "2026-11-23T17:56:31+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=a7322e4c-db56-440d-b959-598efb0d2ad4.pdf",
+   "source": "screener_bse"
+  },
+  {
+   "title": "Announcement Under Regulation 30 Of SEBI LODR-Update",
+   "ts": "2026-11-21T20:29:50+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=20a44726-e8b7-4a23-b0e8-ab8638aff9f7.pdf",
+   "source": "screener_bse"
+  },
   {
    "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
    "ts": "2026-11-20T12:13:54+05:30",
@@ -5963,6 +5993,12 @@
   }
  ],
  "PERSISTENT": [
+  {
+   "title": "Company Statement",
+   "ts": "2026-11-23T07:45:59+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=0be22638-c6d1-4e15-bd51-01e7be54ddcb.pdf",
+   "source": "screener_bse"
+  },
   {
    "title": "Announcement under Regulation 30 (LODR)-Allotment",
    "ts": "2026-11-05T23:21:51+05:30",
@@ -7726,10 +7762,13 @@
  ],
  "CAMPUS": [
   {
-   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation 12 Nov",
-   "ts": "2026-11-12T15:23:10+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f56814c9-cda7-4b6a-a67b-0267dc218331.pdf",
-   "source": "screener_bse"
+   "ts": "2026-11-23T18:38:54+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
+   "headline": "Intimation of investor meet as per the attached letter.",
+   "category": "Company Update",
+   "subcategory": "Analyst / Investor Meet",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/5fc54cd7-6219-4b00-9170-ee7cd224c08b.pdf",
+   "source": "bse_api"
   },
   {
    "ts": "2026-11-12T15:23:10+05:30",
@@ -7741,9 +7780,9 @@
    "source": "bse_api"
   },
   {
-   "title": "Announcement under Regulation 30 (LODR)-Earnings Call Transcript 12 Nov",
-   "ts": "2026-11-12T15:08:01+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=8670bf5d-f3fc-4b9d-98b6-0845d76bf139.pdf",
+   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation 12 Nov",
+   "ts": "2026-11-12T15:23:10+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f56814c9-cda7-4b6a-a67b-0267dc218331.pdf",
    "source": "screener_bse"
   },
   {
@@ -7756,9 +7795,9 @@
    "source": "bse_api"
   },
   {
-   "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication 6 Nov",
-   "ts": "2026-11-06T13:18:07+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=1579236a-c22f-4dc8-b23d-33c14eba1965.pdf",
+   "title": "Announcement under Regulation 30 (LODR)-Earnings Call Transcript 12 Nov",
+   "ts": "2026-11-12T15:08:01+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=8670bf5d-f3fc-4b9d-98b6-0845d76bf139.pdf",
    "source": "screener_bse"
   },
   {
@@ -7771,9 +7810,9 @@
    "source": "bse_api"
   },
   {
-   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
-   "ts": "2026-11-05T16:14:52+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=3dad4b82-3e31-47c6-9647-7c25c452c894.pdf",
+   "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication 6 Nov",
+   "ts": "2026-11-06T13:18:07+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=1579236a-c22f-4dc8-b23d-33c14eba1965.pdf",
    "source": "screener_bse"
   },
   {
@@ -7786,9 +7825,9 @@
    "source": "bse_api"
   },
   {
-   "title": "Announcement under Regulation 30 (LODR)-Investor Presentation 5 Nov",
-   "ts": "2026-11-05T13:40:44+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=3f6656fa-0a47-44c2-823b-ee65b2b185ad.pdf",
+   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
+   "ts": "2026-11-05T16:14:52+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=3dad4b82-3e31-47c6-9647-7c25c452c894.pdf",
    "source": "screener_bse"
   },
   {
@@ -7799,6 +7838,12 @@
    "subcategory": "Investor Presentation",
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/3f6656fa-0a47-44c2-823b-ee65b2b185ad.pdf",
    "source": "bse_api"
+  },
+  {
+   "title": "Announcement under Regulation 30 (LODR)-Investor Presentation 5 Nov",
+   "ts": "2026-11-05T13:40:44+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=3f6656fa-0a47-44c2-823b-ee65b2b185ad.pdf",
+   "source": "screener_bse"
   },
   {
    "ts": "2026-11-05T13:13:11+05:30",
@@ -8803,6 +8848,12 @@
   }
  ],
  "LUPIN": [
+  {
+   "title": "Announcement under Regulation 30 (LODR)-Press Release / Media Release",
+   "ts": "2026-11-23T21:34:03+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=3bfcb3dc-6695-4c49-989f-a7aff4ccbab9.pdf",
+   "source": "screener_bse"
+  },
   {
    "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
    "ts": "2026-11-17T14:26:14+05:30",
@@ -10164,6 +10215,12 @@
  ],
  "MARUTI": [
   {
+   "title": "Price Increase",
+   "ts": "2026-11-22T00:07:49+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5a6ae83d-a595-41a3-98db-f9270111f00b.pdf",
+   "source": "screener_bse"
+  },
+  {
    "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
    "ts": "2026-11-20T14:07:49+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=9dd6543f-f49a-43e9-8302-d6c77668ae74.pdf",
@@ -11512,6 +11569,12 @@
  ],
  "JKCEMENT": [
   {
+   "title": "Disclosures under Reg. 29(2) of SEBI (SAST) Regulations, 2011 23 Nov",
+   "ts": "2026-11-23T16:00:45+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=F94C42C1_F5D9_46E2_9E45_9F7F22609B61_160041.pdf",
+   "source": "screener_bse"
+  },
+  {
    "title": "Disclosures under Reg. 29(2) of SEBI (SAST) Regulations, 2011 20 Nov",
    "ts": "2026-11-20T17:03:11+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=EEFB7AAB_44EF_4B44_BF28_FD49F07BA1E8_170307.pdf",
@@ -12562,6 +12625,12 @@
   }
  ],
  "GRAVITA": [
+  {
+   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
+   "ts": "2026-11-23T18:30:43+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=cac9eb46-3b78-4965-9470-7ed5ba5cf3cd.pdf",
+   "source": "screener_bse"
+  },
   {
    "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
    "ts": "2026-11-20T17:07:51+05:30",
