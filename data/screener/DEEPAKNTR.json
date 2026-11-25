@@ -3,12 +3,12 @@
  "name": "Deepak Nitrite Ltd",
  "about": "Incorporated in 1970, Deepak Nitrite Ltd manufactures Basic Intermediates, Fine & Speciality Chemicals, Performance Products, and Phenolics [1]",
  "ratios": {
-  "Market Cap": "₹ 20,744 Cr.",
-  "Current Price": "₹ 1,521",
+  "Market Cap": "₹ 20,383 Cr.",
+  "Current Price": "₹ 1,494",
   "High / Low": "₹ 1,898 / 1,280",
-  "Stock P/E": "19.4",
+  "Stock P/E": "19.0",
   "Book Value": "₹ 475",
-  "Dividend Yield": "0.49 %",
+  "Dividend Yield": "0.50 %",
   "ROCE": "11.4 %",
   "ROE": "9.82 %",
   "Face Value": "₹ 2.00"
@@ -1013,5 +1013,5 @@
  ],
  "variant": "consolidated",
  "url": "https://www.screener.in/company/DEEPAKNTR/consolidated/",
- "fetched_at": "2026-11-25T04:43:01+05:30"
+ "fetched_at": "2026-11-26T04:11:22+05:30"
 }

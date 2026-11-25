@@ -3,12 +3,12 @@
  "name": "Campus Activewear Ltd",
  "about": "Campus Activewear Limited (“Campus”) was incorporated on September 24, 2008, and is one of India’s largest sports and athleisure footwear brands in terms of value and volume. The company manufactures and distributes a variety of footwear like Running Shoes, Walking Shoes, Casual Shoes, Floaters, Slippers, Flip Flops, and Sandals, available in multiple colors, styles, and at affordable prices. [1]",
  "ratios": {
-  "Market Cap": "₹ 5,819 Cr.",
-  "Current Price": "₹ 190",
+  "Market Cap": "₹ 5,914 Cr.",
+  "Current Price": "₹ 193",
   "High / Low": "₹ 285 / 182",
-  "Stock P/E": "36.8",
+  "Stock P/E": "37.4",
   "Book Value": "₹ 29.9",
-  "Dividend Yield": "0.79 %",
+  "Dividend Yield": "0.78 %",
   "ROCE": "21.2 %",
   "ROE": "18.0 %",
   "Face Value": "₹ 5.00"
@@ -789,6 +789,16 @@
  ],
  "filings": [
   {
+   "title": "Intimation Of Grant Of Esops",
+   "ts": "2026-11-25T16:42:20+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=2b302c81-2b11-449d-8403-c6741dbe2a12.pdf"
+  },
+  {
+   "title": "Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS",
+   "ts": "2026-11-25T16:38:01+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=76b538f5-bf49-4624-bd45-d73fa3ee8a21.pdf"
+  },
+  {
    "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
    "ts": "2026-11-23T18:38:54+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5fc54cd7-6219-4b00-9170-ee7cd224c08b.pdf"
@@ -802,19 +812,9 @@
    "title": "Announcement under Regulation 30 (LODR)-Earnings Call Transcript 12 Nov",
    "ts": "2026-11-12T15:08:01+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=8670bf5d-f3fc-4b9d-98b6-0845d76bf139.pdf"
-  },
-  {
-   "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication 6 Nov",
-   "ts": "2026-11-06T13:18:07+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=1579236a-c22f-4dc8-b23d-33c14eba1965.pdf"
-  },
-  {
-   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
-   "ts": "2026-11-05T16:14:52+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=3dad4b82-3e31-47c6-9647-7c25c452c894.pdf"
   }
  ],
  "variant": "standalone",
  "url": "https://www.screener.in/company/CAMPUS/",
- "fetched_at": "2026-11-25T04:43:06+05:30"
+ "fetched_at": "2026-11-26T04:11:27+05:30"
 }

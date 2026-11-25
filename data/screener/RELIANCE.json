@@ -3,10 +3,10 @@
  "name": "Reliance Industries Ltd",
  "about": "Reliance was founded by Dhirubhai Ambani and is now promoted and managed by his elder son, Mukesh Dhirubhai Ambani. Ambani's family has about 50% shareholding in the conglomerate.",
  "ratios": {
-  "Market Cap": "₹ 18,28,245 Cr.",
-  "Current Price": "₹ 1,351",
+  "Market Cap": "₹ 18,59,235 Cr.",
+  "Current Price": "₹ 1,374",
   "High / Low": "₹ 1,612 / 1,152",
-  "Stock P/E": "22.3",
+  "Stock P/E": "22.6",
   "Book Value": "₹ 698",
   "Dividend Yield": "0.44 %",
   "ROCE": "10.3 %",
@@ -1041,5 +1041,5 @@
  ],
  "variant": "consolidated",
  "url": "https://www.screener.in/company/RELIANCE/consolidated/",
- "fetched_at": "2026-11-25T04:42:33+05:30"
+ "fetched_at": "2026-11-26T04:10:55+05:30"
 }

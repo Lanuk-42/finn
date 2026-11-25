@@ -3,12 +3,12 @@
  "name": "Dixon Technologies (India) Ltd",
  "about": "Dixon Technologies (India) Limited,  incorporated  in  1993 ,  is  a  Electronic  Manufacturing  Services  (EMS)  company  with operations in the electronic products vertical such as consumer electronics, lighting, home appliance, closed-circuit television cameras  (CCTVs), and mobile  phones. It also  undertakes reverse logistics operations.  Besides, it manufactures security surveillance equipment, wearables & audibles, AC-PCBs. Recently, it has entered a JV with Imagine Marketing Private Limited for designing and manufacturing wireless audio solutions in India. [1]",
  "ratios": {
-  "Market Cap": "₹ 81,958 Cr.",
-  "Current Price": "₹ 13,390",
+  "Market Cap": "₹ 79,436 Cr.",
+  "Current Price": "₹ 12,978",
   "High / Low": "₹ 15,098 / 9,600",
-  "Stock P/E": "52.8",
+  "Stock P/E": "51.2",
   "Book Value": "₹ 961",
-  "Dividend Yield": "0.07 %",
+  "Dividend Yield": "0.08 %",
   "ROCE": "29.2 %",
   "ROE": "25.2 %",
   "Face Value": "₹ 2.00"
@@ -982,6 +982,11 @@
  ],
  "filings": [
   {
+   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
+   "ts": "2026-11-25T16:39:12+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=fbd3b5bc-27f4-4acb-bca2-3b1ea57f0d9b.pdf"
+  },
+  {
    "title": "Announcement under Regulation 30 (LODR)-Change in Management",
    "ts": "2026-11-24T15:04:39+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b67aeb99-3c59-4400-afb3-6fa878acaef4.pdf"
@@ -1000,14 +1005,9 @@
    "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
    "ts": "2026-11-20T12:13:54+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=68d52f83-69e0-4d96-9cc5-c772d7503218.pdf"
-  },
-  {
-   "title": "Announcement under Regulation 30 (LODR)-Memorandum of Understanding /Agreements",
-   "ts": "2026-11-16T20:11:55+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=7c441734-0d84-47ac-8fef-831908ec674d.pdf"
   }
  ],
  "variant": "consolidated",
  "url": "https://www.screener.in/company/DIXON/consolidated/",
- "fetched_at": "2026-11-25T04:42:51+05:30"
+ "fetched_at": "2026-11-26T04:11:12+05:30"
 }
