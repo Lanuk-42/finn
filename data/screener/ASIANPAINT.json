@@ -3,12 +3,12 @@
  "name": "Asian Paints Ltd",
  "about": "Asian Paints is the largest home decor company in India. The 80+yr old company has major brands like Asian Paints, Apco, etc under its umbrella. The co. is into wall paints, wall coverings, waterproofing, texture painting, wall stickers, mechanized tools, adhesives, modular kitchens, sanitaryware, lightings, soft furnishings, and uPVC windows.",
  "ratios": {
-  "Market Cap": "₹ 2,51,425 Cr.",
-  "Current Price": "₹ 2,621",
+  "Market Cap": "₹ 2,43,924 Cr.",
+  "Current Price": "₹ 2,543",
   "High / Low": "₹ 2,986 / 2,115",
-  "Stock P/E": "50.8",
+  "Stock P/E": "49.3",
   "Book Value": "₹ 227",
-  "Dividend Yield": "1.05 %",
+  "Dividend Yield": "1.08 %",
   "ROCE": "26.3 %",
   "ROE": "21.8 %",
   "Face Value": "₹ 1.00"
@@ -828,6 +828,10 @@
    "transcript_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ee7e6efe-1f9b-4b5e-bff7-1da18902ffeb.pdf"
   },
   {
+   "period": "Oct 2026",
+   "transcript_url": null
+  },
+  {
    "period": "Aug 2026",
    "transcript_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=6e0d5627-2b8b-4bf1-a7ce-9d0160833a0f.pdf"
   },
@@ -998,6 +1002,11 @@
  ],
  "filings": [
   {
+   "title": "Announcement under Regulation 30 (LODR)-Investor Presentation",
+   "ts": "2026-11-26T20:18:44+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f5876333-cc21-4ae5-9c33-cc08d62aa1f5.pdf"
+  },
+  {
    "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
    "ts": "2026-11-25T17:10:08+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=59854c76-de00-4260-845d-4dec60857bab.pdf"
@@ -1016,14 +1025,9 @@
    "title": "Announcement under Regulation 30 (LODR)-Trading Plan under SEBI (PIT) Regulations, 2015",
    "ts": "2026-11-20T11:18:40+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b95cae6b-fb93-4750-b9d7-d9189b64a54b.pdf"
-  },
-  {
-   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
-   "ts": "2026-11-09T18:04:50+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=8a988798-8c55-42be-a6ce-6cb97abd6d5c.pdf"
   }
  ],
  "variant": "consolidated",
  "url": "https://www.screener.in/company/ASIANPAINT/consolidated/",
- "fetched_at": "2026-11-26T04:11:09+05:30"
+ "fetched_at": "2026-11-27T04:00:40+05:30"
 }

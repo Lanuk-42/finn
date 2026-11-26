@@ -1,12 +1,12 @@
 {
- "run_at": "2026-11-26T04:10:54+05:30",
+ "run_at": "2026-11-27T04:00:25+05:30",
  "stocks": {
   "RELIANCE": {
    "prices": {
     "ok": true,
     "source": "yfinance",
     "n": 126,
-    "last": "2026-11-25"
+    "last": "2026-11-26"
    },
    "screener": {
     "ok": true,
@@ -45,7 +45,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 126,
-    "last": "2026-11-25"
+    "last": "2026-11-26"
    },
    "screener": {
     "ok": true,
@@ -84,7 +84,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 126,
-    "last": "2026-11-25"
+    "last": "2026-11-26"
    },
    "screener": {
     "ok": true,
@@ -123,7 +123,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 126,
-    "last": "2026-11-25"
+    "last": "2026-11-26"
    },
    "screener": {
     "ok": true,
@@ -154,7 +154,7 @@
       "n": 5
      }
     ],
-    "stored_total": 89
+    "stored_total": 90
    }
   },
   "ASIANPAINT": {
@@ -162,7 +162,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 126,
-    "last": "2026-11-25"
+    "last": "2026-11-26"
    },
    "screener": {
     "ok": true,
@@ -193,7 +193,7 @@
       "n": 5
      }
     ],
-    "stored_total": 109
+    "stored_total": 110
    }
   },
   "DIXON": {
@@ -201,7 +201,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 126,
-    "last": "2026-11-25"
+    "last": "2026-11-26"
    },
    "screener": {
     "ok": true,
@@ -232,7 +232,7 @@
       "n": 5
      }
     ],
-    "stored_total": 97
+    "stored_total": 98
    }
   },
   "POLYCAB": {
@@ -240,7 +240,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 126,
-    "last": "2026-11-25"
+    "last": "2026-11-26"
    },
    "screener": {
     "ok": true,
@@ -279,7 +279,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 126,
-    "last": "2026-11-25"
+    "last": "2026-11-26"
    },
    "screener": {
     "ok": true,
@@ -318,7 +318,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 126,
-    "last": "2026-11-25"
+    "last": "2026-11-26"
    },
    "screener": {
     "ok": true,
@@ -336,7 +336,7 @@
      {
       "source": "bse_api",
       "ok": true,
-      "n": 35
+      "n": 34
      }
     ],
     "stored_total": 37
@@ -347,7 +347,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 126,
-    "last": "2026-11-25"
+    "last": "2026-11-26"
    },
    "screener": {
     "ok": true,
@@ -376,7 +376,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 126,
-    "last": "2026-11-25"
+    "last": "2026-11-26"
    },
    "screener": {
     "ok": true,
@@ -405,7 +405,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 126,
-    "last": "2026-11-25"
+    "last": "2026-11-26"
    },
    "screener": {
     "ok": true,
@@ -444,7 +444,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 126,
-    "last": "2026-11-25"
+    "last": "2026-11-26"
    },
    "screener": {
     "ok": true,
@@ -483,7 +483,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 126,
-    "last": "2026-11-25"
+    "last": "2026-11-26"
    },
    "screener": {
     "ok": true,
@@ -522,7 +522,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 126,
-    "last": "2026-11-25"
+    "last": "2026-11-26"
    },
    "screener": {
     "ok": true,
@@ -540,10 +540,10 @@
      {
       "source": "bse_api",
       "ok": true,
-      "n": 50
+      "n": 48
      }
     ],
-    "stored_total": 60
+    "stored_total": 62
    }
   },
   "JKCEMENT": {
@@ -551,7 +551,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 126,
-    "last": "2026-11-25"
+    "last": "2026-11-26"
    },
    "screener": {
     "ok": true,
@@ -582,7 +582,7 @@
       "n": 5
      }
     ],
-    "stored_total": 76
+    "stored_total": 77
    }
   },
   "SAFARI": {
@@ -590,7 +590,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 126,
-    "last": "2026-11-25"
+    "last": "2026-11-26"
    },
    "screener": {
     "ok": true,
@@ -619,7 +619,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 126,
-    "last": "2026-11-25"
+    "last": "2026-11-26"
    },
    "screener": {
     "ok": true,
@@ -654,5 +654,5 @@
    }
   }
  },
- "finished_at": "2026-11-26T04:11:54+05:30"
+ "finished_at": "2026-11-27T04:01:24+05:30"
 }

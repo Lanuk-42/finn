@@ -2623,6 +2623,12 @@
  ],
  "SUNPHARMA": [
   {
+   "title": "Announcement under Regulation 30 (LODR)-Investor Presentation",
+   "ts": "2026-11-26T20:05:24+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5a9fbc5b-1ebb-4bf3-ad1b-7fd86c520564.pdf",
+   "source": "screener_bse"
+  },
+  {
    "title": "Announcement under Regulation 30 (LODR)-Credit Rating",
    "ts": "2026-11-23T20:35:26+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=56eb8f42-7196-433c-af67-ea52b2a7bd97.pdf",
@@ -3401,6 +3407,12 @@
   }
  ],
  "ASIANPAINT": [
+  {
+   "title": "Announcement under Regulation 30 (LODR)-Investor Presentation",
+   "ts": "2026-11-26T20:18:44+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f5876333-cc21-4ae5-9c33-cc08d62aa1f5.pdf",
+   "source": "screener_bse"
+  },
   {
    "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
    "ts": "2026-11-25T17:10:08+05:30",
@@ -4360,6 +4372,12 @@
   }
  ],
  "DIXON": [
+  {
+   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
+   "ts": "2026-11-26T11:22:42+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=52ed09c6-75e8-4cfb-a12f-8e9aa7dcaded.pdf",
+   "source": "screener_bse"
+  },
   {
    "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
    "ts": "2026-11-25T16:39:12+05:30",
@@ -11129,6 +11147,24 @@
  ],
  "TRENT": [
   {
+   "ts": "2026-11-26T14:50:46+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
+   "headline": "Intimation of schedule of Analyst / Institutional Investors Meeting",
+   "category": "Company Update",
+   "subcategory": "Analyst / Investor Meet",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/f08bb53a-9d0a-45fd-8b22-4229350d4720.pdf",
+   "source": "bse_api"
+  },
+  {
+   "ts": "2026-11-26T10:58:50+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
+   "headline": "Intimation of schedule of Analyst / Institutional Investors Meetings",
+   "category": "Company Update",
+   "subcategory": "Analyst / Investor Meet",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/29a62fe4-3921-46e1-a81e-5d9129f76c94.pdf",
+   "source": "bse_api"
+  },
+  {
    "ts": "2026-11-20T18:03:16+05:30",
    "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
    "headline": "Intimation of schedule of Analyst / Institutional Investors Meetings",
@@ -11655,6 +11691,12 @@
   }
  ],
  "JKCEMENT": [
+  {
+   "title": "Disclosures under Reg. 29(2) of SEBI (SAST) Regulations, 2011 26 Nov",
+   "ts": "2026-11-26T10:39:07+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=B3D4295F_D8C6_4844_80F6_1EBA01628A3C_103855.pdf",
+   "source": "screener_bse"
+  },
   {
    "title": "Disclosures under Reg. 29(2) of SEBI (SAST) Regulations, 2011 23 Nov",
    "ts": "2026-11-23T16:00:45+05:30",

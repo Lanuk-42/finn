@@ -3,10 +3,10 @@
  "name": "Trent Ltd",
  "about": "Trent Ltd is engaged in retailing of apparels, footwear, accessories, toys, games, food, grocery & non food products through various of its retail formats/ concepts. [1]",
  "ratios": {
-  "Market Cap": "₹ 1,77,012 Cr.",
-  "Current Price": "₹ 3,320",
+  "Market Cap": "₹ 1,73,972 Cr.",
+  "Current Price": "₹ 3,263",
   "High / Low": "₹ 3,400 / 2,184",
-  "Stock P/E": "92.4",
+  "Stock P/E": "90.8",
   "Book Value": "₹ 146",
   "Dividend Yield": "0.12 %",
   "ROCE": "28.3 %",
@@ -883,6 +883,16 @@
  "filings": [
   {
    "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
+   "ts": "2026-11-26T14:50:46+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f08bb53a-9d0a-45fd-8b22-4229350d4720.pdf"
+  },
+  {
+   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
+   "ts": "2026-11-26T10:58:50+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=29a62fe4-3921-46e1-a81e-5d9129f76c94.pdf"
+  },
+  {
+   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
    "ts": "2026-11-20T18:03:16+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=095a423a-3e97-4ac3-a292-08f80bdbf1f5.pdf"
   },
@@ -895,19 +905,9 @@
    "title": "Announcement under Regulation 30 (LODR)-Credit Rating",
    "ts": "2026-11-16T16:58:41+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=4c31e194-fe41-4e54-9862-fdda5efccb7b.pdf"
-  },
-  {
-   "title": "Reminder Letter To Shareholders To Dematerialise The Shares",
-   "ts": "2026-11-13T11:25:01+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ce3cb1dd-0d97-4fd3-8c15-78b958145ad4.pdf"
-  },
-  {
-   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
-   "ts": "2026-11-09T13:01:18+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=bca602f2-cf50-4964-8641-a88186d2b914.pdf"
   }
  ],
  "variant": "consolidated",
  "url": "https://www.screener.in/company/TRENT/consolidated/",
- "fetched_at": "2026-11-26T04:11:43+05:30"
+ "fetched_at": "2026-11-27T04:01:13+05:30"
 }

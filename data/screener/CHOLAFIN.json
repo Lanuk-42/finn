@@ -3,10 +3,10 @@
  "name": "Cholamandalam Investment & Finance Company Ltd",
  "about": "Cholamandalam Investment & Finance Company is one of the premier diversified non-banking finance companies in India, engaged in providing vehicle finance, home loans and Loan against property. [1]",
  "ratios": {
-  "Market Cap": "₹ 1,60,213 Cr.",
-  "Current Price": "₹ 1,868",
+  "Market Cap": "₹ 1,58,060 Cr.",
+  "Current Price": "₹ 1,843",
   "High / Low": "₹ 1,952 / 1,299",
-  "Stock P/E": "25.8",
+  "Stock P/E": "25.4",
   "Book Value": "₹ 403",
   "Dividend Yield": "0.11 %",
   "ROCE": "9.71 %",
@@ -959,5 +959,5 @@
  ],
  "variant": "consolidated",
  "url": "https://www.screener.in/company/CHOLAFIN/consolidated/",
- "fetched_at": "2026-11-26T04:11:36+05:30"
+ "fetched_at": "2026-11-27T04:01:07+05:30"
 }

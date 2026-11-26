@@ -3,10 +3,10 @@
  "name": "Persistent Systems Ltd",
  "about": "Persistent Systems provides software engineering and strategy services to help companies implement and modernize their businesses. It has its own software and frameworks with pre-built integration and acceleration [1] . It also has partnership with providers such as Salesforce and AWS [2] .",
  "ratios": {
-  "Market Cap": "₹ 1,01,490 Cr.",
-  "Current Price": "₹ 6,120",
+  "Market Cap": "₹ 1,02,817 Cr.",
+  "Current Price": "₹ 6,200",
   "High / Low": "₹ 6,599 / 4,243",
-  "Stock P/E": "54.3",
+  "Stock P/E": "55.0",
   "Book Value": "₹ 544",
   "Dividend Yield": "0.65 %",
   "ROCE": "34.4 %",
@@ -1033,5 +1033,5 @@
  ],
  "variant": "consolidated",
  "url": "https://www.screener.in/company/PERSISTENT/consolidated/",
- "fetched_at": "2026-11-26T04:11:19+05:30"
+ "fetched_at": "2026-11-27T04:00:49+05:30"
 }

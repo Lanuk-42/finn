@@ -3,12 +3,12 @@
  "name": "J K Cements Ltd",
  "about": "The Company is engaged in the manufacturing and selling of Cement and Cement related products with over 4 decades of experience in cement manufacturing. It is an affiliate of the multi-disciplinary industrial conglomerate JK Organisation. [1]",
  "ratios": {
-  "Market Cap": "₹ 42,959 Cr.",
-  "Current Price": "₹ 5,560",
+  "Market Cap": "₹ 42,218 Cr.",
+  "Current Price": "₹ 5,464",
   "High / Low": "₹ 6,105 / 4,670",
-  "Stock P/E": "43.4",
+  "Stock P/E": "42.7",
   "Book Value": "₹ 951",
-  "Dividend Yield": "0.36 %",
+  "Dividend Yield": "0.37 %",
   "ROCE": "15.1 %",
   "ROE": "15.6 %",
   "Face Value": "₹ 10.0"
@@ -926,6 +926,11 @@
  ],
  "filings": [
   {
+   "title": "Disclosures under Reg. 29(2) of SEBI (SAST) Regulations, 2011 26 Nov",
+   "ts": "2026-11-26T10:39:07+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=B3D4295F_D8C6_4844_80F6_1EBA01628A3C_103855.pdf"
+  },
+  {
    "title": "Disclosures under Reg. 29(2) of SEBI (SAST) Regulations, 2011 23 Nov",
    "ts": "2026-11-23T16:00:45+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=F94C42C1_F5D9_46E2_9E45_9F7F22609B61_160041.pdf"
@@ -944,14 +949,9 @@
    "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
    "ts": "2026-11-12T17:43:14+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=aba8ec7f-9640-4837-8d41-b739be9565da.pdf"
-  },
-  {
-   "title": "Disclosures under Reg. 29(2) of SEBI (SAST) Regulations, 2011 6 Nov",
-   "ts": "2026-11-06T15:07:41+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=A2B92DD9_A050_459D_A6C8_45B86FF3FB06_150737.pdf"
   }
  ],
  "variant": "consolidated",
  "url": "https://www.screener.in/company/JKCEMENT/consolidated/",
- "fetched_at": "2026-11-26T04:11:46+05:30"
+ "fetched_at": "2026-11-27T04:01:16+05:30"
 }
