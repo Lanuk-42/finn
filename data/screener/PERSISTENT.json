@@ -3,12 +3,12 @@
  "name": "Persistent Systems Ltd",
  "about": "Persistent Systems provides software engineering and strategy services to help companies implement and modernize their businesses. It has its own software and frameworks with pre-built integration and acceleration [1] . It also has partnership with providers such as Salesforce and AWS [2] .",
  "ratios": {
-  "Market Cap": "₹ 1,02,817 Cr.",
-  "Current Price": "₹ 6,200",
+  "Market Cap": "₹ 1,04,807 Cr.",
+  "Current Price": "₹ 6,320",
   "High / Low": "₹ 6,599 / 4,243",
-  "Stock P/E": "55.0",
+  "Stock P/E": "56.0",
   "Book Value": "₹ 544",
-  "Dividend Yield": "0.65 %",
+  "Dividend Yield": "0.63 %",
   "ROCE": "34.4 %",
   "ROE": "27.2 %",
   "Face Value": "₹ 5.00"
@@ -1006,6 +1006,11 @@
  ],
  "filings": [
   {
+   "title": "Intimation Of Proposed Secondary Market Purchase Of Persistent Shares By ESOP Trust Of The Company In A Scheduled Manner",
+   "ts": "2026-11-27T14:45:49+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=0a988239-92e5-4001-b603-0ec1001b7add.pdf"
+  },
+  {
    "title": "Company Statement",
    "ts": "2026-11-23T07:45:59+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=0be22638-c6d1-4e15-bd51-01e7be54ddcb.pdf"
@@ -1024,14 +1029,9 @@
    "title": "Announcement under Regulation 30 (LODR)-Meeting Updates",
    "ts": "2026-11-04T15:00:41+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=8e05f8c9-956c-4fbc-9e8e-3f6aa4694621.pdf"
-  },
-  {
-   "title": "Announcement under Regulation 30 (LODR)-Meeting Updates",
-   "ts": "2026-10-26T23:23:43+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=4491cbf4-b27c-45f2-a905-1220b80dec9c.pdf"
   }
  ],
  "variant": "consolidated",
  "url": "https://www.screener.in/company/PERSISTENT/consolidated/",
- "fetched_at": "2026-11-27T04:00:49+05:30"
+ "fetched_at": "2026-11-28T03:45:19+05:30"
 }
