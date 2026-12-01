@@ -3,10 +3,10 @@
  "name": "Trent Ltd",
  "about": "Trent Ltd is engaged in retailing of apparels, footwear, accessories, toys, games, food, grocery & non food products through various of its retail formats/ concepts. [1]",
  "ratios": {
-  "Market Cap": "₹ 1,74,527 Cr.",
-  "Current Price": "₹ 3,273",
+  "Market Cap": "₹ 1,78,366 Cr.",
+  "Current Price": "₹ 3,345",
   "High / Low": "₹ 3,400 / 2,184",
-  "Stock P/E": "91.1",
+  "Stock P/E": "93.1",
   "Book Value": "₹ 146",
   "Dividend Yield": "0.12 %",
   "ROCE": "28.3 %",
@@ -883,6 +883,11 @@
  "filings": [
   {
    "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
+   "ts": "2026-11-30T17:36:42+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=bd9d674f-9ed9-4ae2-926b-2b1ea3f8d072.pdf"
+  },
+  {
+   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
    "ts": "2026-11-26T14:50:46+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f08bb53a-9d0a-45fd-8b22-4229350d4720.pdf"
   },
@@ -900,14 +905,9 @@
    "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
    "ts": "2026-11-17T14:06:38+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=68f10113-f839-4891-994e-312e5df5ebf0.pdf"
-  },
-  {
-   "title": "Announcement under Regulation 30 (LODR)-Credit Rating",
-   "ts": "2026-11-16T16:58:41+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=4c31e194-fe41-4e54-9862-fdda5efccb7b.pdf"
   }
  ],
  "variant": "consolidated",
  "url": "https://www.screener.in/company/TRENT/consolidated/",
- "fetched_at": "2026-11-28T03:45:46+05:30"
+ "fetched_at": "2026-12-01T09:35:26+05:30"
 }

@@ -1,12 +1,12 @@
 {
- "run_at": "2026-11-28T03:44:54+05:30",
+ "run_at": "2026-12-01T09:34:51+05:30",
  "stocks": {
   "RELIANCE": {
    "prices": {
     "ok": true,
     "source": "yfinance",
     "n": 126,
-    "last": "2026-11-27"
+    "last": "2026-12-01"
    },
    "screener": {
     "ok": true,
@@ -37,7 +37,7 @@
       "n": 5
      }
     ],
-    "stored_total": 107
+    "stored_total": 108
    }
   },
   "HDFCBANK": {
@@ -45,7 +45,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 126,
-    "last": "2026-11-27"
+    "last": "2026-12-01"
    },
    "screener": {
     "ok": true,
@@ -76,7 +76,7 @@
       "n": 5
      }
     ],
-    "stored_total": 91
+    "stored_total": 93
    }
   },
   "TCS": {
@@ -84,7 +84,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 126,
-    "last": "2026-11-27"
+    "last": "2026-12-01"
    },
    "screener": {
     "ok": true,
@@ -115,7 +115,7 @@
       "n": 5
      }
     ],
-    "stored_total": 99
+    "stored_total": 100
    }
   },
   "SUNPHARMA": {
@@ -123,7 +123,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 126,
-    "last": "2026-11-27"
+    "last": "2026-12-01"
    },
    "screener": {
     "ok": true,
@@ -162,7 +162,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 126,
-    "last": "2026-11-27"
+    "last": "2026-12-01"
    },
    "screener": {
     "ok": true,
@@ -201,7 +201,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 126,
-    "last": "2026-11-27"
+    "last": "2026-12-01"
    },
    "screener": {
     "ok": true,
@@ -232,7 +232,7 @@
       "n": 5
      }
     ],
-    "stored_total": 99
+    "stored_total": 100
    }
   },
   "POLYCAB": {
@@ -240,7 +240,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 126,
-    "last": "2026-11-27"
+    "last": "2026-12-01"
    },
    "screener": {
     "ok": true,
@@ -278,8 +278,8 @@
    "prices": {
     "ok": true,
     "source": "yfinance",
-    "n": 126,
-    "last": "2026-11-27"
+    "n": 125,
+    "last": "2026-12-01"
    },
    "screener": {
     "ok": true,
@@ -318,7 +318,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 126,
-    "last": "2026-11-27"
+    "last": "2026-12-01"
    },
    "screener": {
     "ok": true,
@@ -335,11 +335,21 @@
      },
      {
       "source": "bse_api",
+      "ok": false,
+      "error": "BSE API HTTP 403"
+     },
+     {
+      "source": "nse_rss",
       "ok": true,
-      "n": 34
+      "n": 0
+     },
+     {
+      "source": "screener_bse",
+      "ok": true,
+      "n": 5
      }
     ],
-    "stored_total": 37
+    "stored_total": 42
    }
   },
   "CAMPUS": {
@@ -347,7 +357,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 126,
-    "last": "2026-11-27"
+    "last": "2026-12-01"
    },
    "screener": {
     "ok": true,
@@ -364,11 +374,21 @@
      },
      {
       "source": "bse_api",
+      "ok": false,
+      "error": "BSE API HTTP 403"
+     },
+     {
+      "source": "nse_rss",
       "ok": true,
-      "n": 49
+      "n": 0
+     },
+     {
+      "source": "screener_bse",
+      "ok": true,
+      "n": 5
      }
     ],
-    "stored_total": 69
+    "stored_total": 72
    }
   },
   "BEL": {
@@ -376,7 +396,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 126,
-    "last": "2026-11-27"
+    "last": "2026-12-01"
    },
    "screener": {
     "ok": true,
@@ -393,11 +413,21 @@
      },
      {
       "source": "bse_api",
+      "ok": false,
+      "error": "BSE API HTTP 403"
+     },
+     {
+      "source": "nse_rss",
       "ok": true,
-      "n": 48
+      "n": 0
+     },
+     {
+      "source": "screener_bse",
+      "ok": true,
+      "n": 5
      }
     ],
-    "stored_total": 55
+    "stored_total": 60
    }
   },
   "LUPIN": {
@@ -405,7 +435,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 126,
-    "last": "2026-11-27"
+    "last": "2026-12-01"
    },
    "screener": {
     "ok": true,
@@ -443,8 +473,8 @@
    "prices": {
     "ok": true,
     "source": "yfinance",
-    "n": 126,
-    "last": "2026-11-27"
+    "n": 125,
+    "last": "2026-12-01"
    },
    "screener": {
     "ok": true,
@@ -482,8 +512,8 @@
    "prices": {
     "ok": true,
     "source": "yfinance",
-    "n": 126,
-    "last": "2026-11-27"
+    "n": 125,
+    "last": "2026-12-01"
    },
    "screener": {
     "ok": true,
@@ -522,7 +552,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 126,
-    "last": "2026-11-27"
+    "last": "2026-12-01"
    },
    "screener": {
     "ok": true,
@@ -539,11 +569,21 @@
      },
      {
       "source": "bse_api",
+      "ok": false,
+      "error": "BSE API HTTP 403"
+     },
+     {
+      "source": "nse_rss",
       "ok": true,
-      "n": 48
+      "n": 0
+     },
+     {
+      "source": "screener_bse",
+      "ok": true,
+      "n": 5
      }
     ],
-    "stored_total": 62
+    "stored_total": 65
    }
   },
   "JKCEMENT": {
@@ -551,7 +591,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 126,
-    "last": "2026-11-27"
+    "last": "2026-12-01"
    },
    "screener": {
     "ok": true,
@@ -589,8 +629,8 @@
    "prices": {
     "ok": true,
     "source": "yfinance",
-    "n": 126,
-    "last": "2026-11-27"
+    "n": 125,
+    "last": "2026-12-01"
    },
    "screener": {
     "ok": true,
@@ -607,19 +647,29 @@
      },
      {
       "source": "bse_api",
+      "ok": false,
+      "error": "BSE API HTTP 403"
+     },
+     {
+      "source": "nse_rss",
       "ok": true,
-      "n": 36
+      "n": 0
+     },
+     {
+      "source": "screener_bse",
+      "ok": true,
+      "n": 5
      }
     ],
-    "stored_total": 43
+    "stored_total": 48
    }
   },
   "GRAVITA": {
    "prices": {
     "ok": true,
     "source": "yfinance",
-    "n": 126,
-    "last": "2026-11-27"
+    "n": 125,
+    "last": "2026-12-01"
    },
    "screener": {
     "ok": true,
@@ -654,5 +704,5 @@
    }
   }
  },
- "finished_at": "2026-11-28T03:45:58+05:30"
+ "finished_at": "2026-12-01T09:35:34+05:30"
 }

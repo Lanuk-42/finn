@@ -3,12 +3,12 @@
  "name": "HDFC Bank Ltd",
  "about": "HDFC Bank Limited (also known as HDFC) is an Indian banking and financial services company headquartered in Mumbai. It is India's largest private sector bank by assets and the world's tenth-largest bank by market capitalization as of May 2024. As of April 2024, HDFC Bank has a market capitalization of $145 billion, making it the third-largest company on the Indian stock exchanges. [1]",
  "ratios": {
-  "Market Cap": "₹ 13,23,065 Cr.",
-  "Current Price": "₹ 857",
-  "High / Low": "₹ 1,018 / 669",
-  "Stock P/E": "16.5",
+  "Market Cap": "₹ 13,36,569 Cr.",
+  "Current Price": "₹ 866",
+  "High / Low": "₹ 1,008 / 669",
+  "Stock P/E": "16.7",
   "Book Value": "₹ 391",
-  "Dividend Yield": "1.52 %",
+  "Dividend Yield": "1.51 %",
   "ROCE": "7.02 %",
   "ROE": "13.6 %",
   "Face Value": "₹ 1.00"
@@ -899,6 +899,16 @@
  ],
  "filings": [
   {
+   "title": "Announcement under Regulation 30 (LODR)-Change in Management",
+   "ts": "2026-11-30T20:31:49+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=8e7b8326-b1a4-4195-bc42-788b891b4f00.pdf"
+  },
+  {
+   "title": "Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS",
+   "ts": "2026-11-30T12:29:35+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5dbcde80-76ca-425c-bb59-3ea8ce8fa629.pdf"
+  },
+  {
    "title": "Newspaper Publication Regarding Special Window For Transfer And Dematerialisation Of Physical Shares Of HDFC Bank Limited 27 Nov",
    "ts": "2026-11-27T16:13:06+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f2309ded-112f-4e57-9d7b-b4634d79834a.pdf"
@@ -912,19 +922,9 @@
    "title": "Shareholder Meeting / Postal Ballot-Outcome of Postal_Ballot",
    "ts": "2026-11-20T20:40:29+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=8359e2b1-9d38-4a6a-861f-81104a158350.pdf"
-  },
-  {
-   "title": "Grant Of Stock Options And Restricted Stock Units Under ESOP/RSU Scheme",
-   "ts": "2026-11-17T15:47:31+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5f857401-ae59-416d-9fa3-95705fa2e4d0.pdf"
-  },
-  {
-   "title": "Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS",
-   "ts": "2026-11-17T13:54:37+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=3c252309-6a76-41db-b704-e8c0e51c8d14.pdf"
   }
  ],
  "variant": "consolidated",
  "url": "https://www.screener.in/company/HDFCBANK/consolidated/",
- "fetched_at": "2026-11-28T03:44:59+05:30"
+ "fetched_at": "2026-12-01T09:34:54+05:30"
 }
