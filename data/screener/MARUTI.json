@@ -3,12 +3,12 @@
  "name": "Maruti Suzuki India Ltd",
  "about": "The Company was established in 1981. A joint venture agreement was signed between the Government of India and Suzuki Motor Corporation (SMC), Japan in 1982. The Company became a subsidiary of SMC in 2002.It is the market leader in passenger vehicle segment in India. In terms of production volume and sales, the Company is now SMC’s largest subsidiary. SMC currently holds 56.28% of its equity stake. The principal activities of the Company are manufacturing, purchase and sale of motor vehicles, components and spare parts.",
  "ratios": {
-  "Market Cap": "₹ 4,37,648 Cr.",
-  "Current Price": "₹ 13,920",
+  "Market Cap": "₹ 4,28,058 Cr.",
+  "Current Price": "₹ 13,640",
   "High / Low": "₹ 17,372 / 10,984",
-  "Stock P/E": "32.5",
+  "Stock P/E": "31.8",
   "Book Value": "₹ 3,467",
-  "Dividend Yield": "1.01 %",
+  "Dividend Yield": "1.03 %",
   "ROCE": "18.9 %",
   "ROE": "14.3 %",
   "Face Value": "₹ 5.00"
@@ -994,6 +994,16 @@
  ],
  "filings": [
   {
+   "title": "Maruti Suzuki Production Volume: November 2026",
+   "ts": "2026-12-01T12:43:08+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=cc4b310d-f239-442c-a600-b2a9538afb50.pdf"
+  },
+  {
+   "title": "Announcement under Regulation 30 (LODR)-Press Release / Media Release",
+   "ts": "2026-12-01T12:28:58+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=7f724413-9bc0-4344-9a56-d96f213ea42e.pdf"
+  },
+  {
    "title": "Shifting Of Corporate Office Of Registrar And Transfer Agent (RTA) Of The Company 25 Nov",
    "ts": "2026-11-25T12:41:53+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=d1b269ef-0a37-47bc-854a-aff99e44b066.pdf"
@@ -1007,19 +1017,9 @@
    "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
    "ts": "2026-11-20T14:07:49+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=9dd6543f-f49a-43e9-8302-d6c77668ae74.pdf"
-  },
-  {
-   "title": "Disclosures under Reg. 29(2) of SEBI (SAST) Regulations, 2011 19 Nov",
-   "ts": "2026-11-19T10:46:36+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5032B2DC_353F_4F45_BDF4_0641BBF3C146_104632.pdf"
-  },
-  {
-   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation 12 Nov",
-   "ts": "2026-11-12T11:57:08+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=19833a7e-2123-409e-990d-b9c1bfd1a543.pdf"
   }
  ],
  "variant": "consolidated",
  "url": "https://www.screener.in/company/MARUTI/consolidated/",
- "fetched_at": "2026-12-01T09:35:23+05:30"
+ "fetched_at": "2026-12-02T17:28:26+05:30"
 }

@@ -3,12 +3,12 @@
  "name": "Sun Pharmaceutical Industries Ltd",
  "about": "Sun Pharmaceutical Industries Ltd is engaged in the business of manufacturing, developing and marketing a wide range of branded and generic formulations and Active Pharma Ingredients (APIs). The company and its subsidiaries has various manufacturing facilities spread across the world with trading and other incidental and related activities extending to global market. [1] It is the largest pharmaceutical company in India. [2]",
  "ratios": {
-  "Market Cap": "₹ 4,63,192 Cr.",
-  "Current Price": "₹ 1,930",
+  "Market Cap": "₹ 4,54,414 Cr.",
+  "Current Price": "₹ 1,896",
   "High / Low": "₹ 2,048 / 1,584",
-  "Stock P/E": "37.6",
+  "Stock P/E": "36.9",
   "Book Value": "₹ 372",
-  "Dividend Yield": "0.83 %",
+  "Dividend Yield": "0.84 %",
   "ROCE": "20.5 %",
   "ROE": "16.0 %",
   "Face Value": "₹ 1.00"
@@ -982,6 +982,16 @@
  ],
  "filings": [
   {
+   "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
+   "ts": "2026-12-02T17:17:14+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=89154307-fc56-4cc0-9b5f-5f66b7f3bf09.pdf"
+  },
+  {
+   "title": "Announcement under Regulation 30 (LODR)-Change in Management",
+   "ts": "2026-12-01T15:46:26+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f5900fdd-9989-4787-8dd0-b612aaa1dd6d.pdf"
+  },
+  {
    "title": "Announcement under Regulation 30 (LODR)-Investor Presentation",
    "ts": "2026-11-26T20:05:24+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5a9fbc5b-1ebb-4bf3-ad1b-7fd86c520564.pdf"
@@ -995,19 +1005,9 @@
    "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
    "ts": "2026-11-21T12:46:52+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=1fd338f2-022f-47dc-b7a6-504d659ec203.pdf"
-  },
-  {
-   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation 5 Nov",
-   "ts": "2026-11-05T15:57:15+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=50d58706-f181-4522-8799-b05f65780ce8.pdf"
-  },
-  {
-   "title": "Announcement under Regulation 30 (LODR)-Earnings Call Transcript 4 Nov",
-   "ts": "2026-11-04T19:19:52+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=fe431adc-0e1a-48ee-9c2b-b6e39cba04e4.pdf"
   }
  ],
  "variant": "consolidated",
  "url": "https://www.screener.in/company/SUNPHARMA/consolidated/",
- "fetched_at": "2026-12-01T09:34:59+05:30"
+ "fetched_at": "2026-12-02T17:27:47+05:30"
 }

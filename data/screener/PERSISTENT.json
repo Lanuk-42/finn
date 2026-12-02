@@ -3,12 +3,12 @@
  "name": "Persistent Systems Ltd",
  "about": "Persistent Systems provides software engineering and strategy services to help companies implement and modernize their businesses. It has its own software and frameworks with pre-built integration and acceleration [1] . It also has partnership with providers such as Salesforce and AWS [2] .",
  "ratios": {
-  "Market Cap": "₹ 1,04,077 Cr.",
-  "Current Price": "₹ 6,276",
+  "Market Cap": "₹ 1,02,535 Cr.",
+  "Current Price": "₹ 6,183",
   "High / Low": "₹ 6,599 / 4,243",
-  "Stock P/E": "55.7",
+  "Stock P/E": "54.8",
   "Book Value": "₹ 544",
-  "Dividend Yield": "0.64 %",
+  "Dividend Yield": "0.65 %",
   "ROCE": "34.4 %",
   "ROE": "27.2 %",
   "Face Value": "₹ 5.00"
@@ -1006,6 +1006,16 @@
  ],
  "filings": [
   {
+   "title": "Receipt Of ESG Rating That Has Been Voluntarily Issued By M/S. NSE Sustainability Ratings & Analytics Ltd.",
+   "ts": "2026-12-02T16:45:23+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=20ee1ef5-4d9e-47cc-addf-f637d3b028a2.pdf"
+  },
+  {
+   "title": "Announcement under Regulation 30 (LODR)-Press Release / Media Release",
+   "ts": "2026-12-01T13:36:26+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=04c6cdaa-986b-4ace-82b4-d14fd59cf011.pdf"
+  },
+  {
    "title": "Intimation Of Proposed Secondary Market Purchase Of Persistent Shares By ESOP Trust Of The Company In A Scheduled Manner",
    "ts": "2026-11-27T14:45:49+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=0a988239-92e5-4001-b603-0ec1001b7add.pdf"
@@ -1019,19 +1029,9 @@
    "title": "Announcement under Regulation 30 (LODR)-Allotment",
    "ts": "2026-11-05T23:21:51+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=73a8c540-4229-4137-8e2b-5aae04fa0a35.pdf"
-  },
-  {
-   "title": "Announcement under Regulation 30 (LODR)-Allotment",
-   "ts": "2026-11-04T15:07:07+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=258dfe1d-7ec3-4563-863f-330be44338eb.pdf"
-  },
-  {
-   "title": "Announcement under Regulation 30 (LODR)-Meeting Updates",
-   "ts": "2026-11-04T15:00:41+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=8e05f8c9-956c-4fbc-9e8e-3f6aa4694621.pdf"
   }
  ],
  "variant": "consolidated",
  "url": "https://www.screener.in/company/PERSISTENT/consolidated/",
- "fetched_at": "2026-12-01T09:35:08+05:30"
+ "fetched_at": "2026-12-02T17:28:03+05:30"
 }
