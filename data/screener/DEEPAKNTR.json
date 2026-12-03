@@ -3,12 +3,12 @@
  "name": "Deepak Nitrite Ltd",
  "about": "Incorporated in 1970, Deepak Nitrite Ltd manufactures Basic Intermediates, Fine & Speciality Chemicals, Performance Products, and Phenolics [1]",
  "ratios": {
-  "Market Cap": "₹ 21,305 Cr.",
-  "Current Price": "₹ 1,562",
+  "Market Cap": "₹ 21,754 Cr.",
+  "Current Price": "₹ 1,594",
   "High / Low": "₹ 1,898 / 1,280",
-  "Stock P/E": "19.9",
+  "Stock P/E": "20.3",
   "Book Value": "₹ 475",
-  "Dividend Yield": "0.48 %",
+  "Dividend Yield": "0.47 %",
   "ROCE": "11.4 %",
   "ROE": "9.82 %",
   "Face Value": "₹ 2.00"
@@ -824,8 +824,12 @@
  },
  "concalls": [
   {
-   "period": "Nov 2026",
+   "period": "Dec 2026",
    "transcript_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5dfbdab4-d040-4a99-b694-bbe26f015f14.pdf"
+  },
+  {
+   "period": "Oct 2026",
+   "transcript_url": null
   },
   {
    "period": "Aug 2026",
@@ -986,6 +990,16 @@
  ],
  "filings": [
   {
+   "title": "Disclosure Under Regulation 30 Of SEBI (LODR) Regulations 2015",
+   "ts": "2026-12-02T21:26:30+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b4ca51fd-4f0b-438c-a5cd-f396939d0ed1.pdf"
+  },
+  {
+   "title": "Announcement under Regulation 30 (LODR)-Investor Presentation",
+   "ts": "2026-12-02T21:30:08+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e922fe84-872b-4a4a-b337-574c6014e573.pdf"
+  },
+  {
    "title": "Disclosure Under Regulation 30 Of SEBI LODR Regulations, 2015",
    "ts": "2026-11-20T16:27:28+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=6ca90438-38d5-48c4-b328-a1a9ab5af663.pdf"
@@ -999,19 +1013,9 @@
    "title": "Submission Of Audio/Video Recording Of Earnings Conference Call",
    "ts": "2026-10-30T18:43:39+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=21b018cf-36f2-48de-9bef-0fd35ec94607.pdf"
-  },
-  {
-   "title": "Q2 & H1 FY 2026-2027 Results Presentation",
-   "ts": "2026-10-29T22:05:50+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=17448e49-e6d5-4616-be82-86a78e83bb8c.pdf"
-  },
-  {
-   "title": "Unaudited Financial Result For The Quarter And Half Year Ended 30Th September, 2026 29 Oct",
-   "ts": "2026-10-29T18:52:40+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=a59f1b7a-6692-4d45-9886-f842d7faf839.pdf"
   }
  ],
  "variant": "consolidated",
  "url": "https://www.screener.in/company/DEEPAKNTR/consolidated/",
- "fetched_at": "2026-12-02T17:28:08+05:30"
+ "fetched_at": "2026-12-03T21:30:53+05:30"
 }
