@@ -3,8 +3,8 @@
  "name": "Deepak Nitrite Ltd",
  "about": "Incorporated in 1970, Deepak Nitrite Ltd manufactures Basic Intermediates, Fine & Speciality Chemicals, Performance Products, and Phenolics [1]",
  "ratios": {
-  "Market Cap": "₹ 21,754 Cr.",
-  "Current Price": "₹ 1,594",
+  "Market Cap": "₹ 21,774 Cr.",
+  "Current Price": "₹ 1,596",
   "High / Low": "₹ 1,898 / 1,280",
   "Stock P/E": "20.3",
   "Book Value": "₹ 475",
@@ -990,6 +990,11 @@
  ],
  "filings": [
   {
+   "title": "Disclosure Under Regulation 30 Of SEBI LODR Regulations, 2015",
+   "ts": "2026-12-04T16:25:00+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=27987c75-ff4a-4131-a5b1-cf8969e16aa5.pdf"
+  },
+  {
    "title": "Disclosure Under Regulation 30 Of SEBI (LODR) Regulations 2015",
    "ts": "2026-12-02T21:26:30+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b4ca51fd-4f0b-438c-a5cd-f396939d0ed1.pdf"
@@ -1008,14 +1013,9 @@
    "title": "Submission Of Earning Concall Transcript",
    "ts": "2026-11-04T11:11:51+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5dfbdab4-d040-4a99-b694-bbe26f015f14.pdf"
-  },
-  {
-   "title": "Submission Of Audio/Video Recording Of Earnings Conference Call",
-   "ts": "2026-10-30T18:43:39+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=21b018cf-36f2-48de-9bef-0fd35ec94607.pdf"
   }
  ],
  "variant": "consolidated",
  "url": "https://www.screener.in/company/DEEPAKNTR/consolidated/",
- "fetched_at": "2026-12-03T21:30:53+05:30"
+ "fetched_at": "2026-12-05T03:06:45+05:30"
 }
