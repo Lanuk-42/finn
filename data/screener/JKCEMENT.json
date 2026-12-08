@@ -3,12 +3,12 @@
  "name": "J K Cements Ltd",
  "about": "The Company is engaged in the manufacturing and selling of Cement and Cement related products with over 4 decades of experience in cement manufacturing. It is an affiliate of the multi-disciplinary industrial conglomerate JK Organisation. [1]",
  "ratios": {
-  "Market Cap": "₹ 40,164 Cr.",
-  "Current Price": "₹ 5,198",
+  "Market Cap": "₹ 39,523 Cr.",
+  "Current Price": "₹ 5,115",
   "High / Low": "₹ 6,105 / 4,670",
-  "Stock P/E": "40.6",
+  "Stock P/E": "40.0",
   "Book Value": "₹ 951",
-  "Dividend Yield": "0.38 %",
+  "Dividend Yield": "0.39 %",
   "ROCE": "15.1 %",
   "ROE": "15.6 %",
   "Face Value": "₹ 10.0"
@@ -926,6 +926,16 @@
  ],
  "filings": [
   {
+   "title": "Incident At Greenfield Project Site In Jaisalmer, Rajasthan",
+   "ts": "2026-12-05T19:34:05+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=07d7f16c-fa63-47f0-b5b7-c67ef8a81947.pdf"
+  },
+  {
+   "title": "Commencement Of Commercial Production At Cement Grinding Unit, Vizianagaram, Andhra Pradesh",
+   "ts": "2026-12-05T16:32:32+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=d5ccd5aa-3457-49a2-b592-6861ead26e25.pdf"
+  },
+  {
    "title": "Rumour verification - Regulation 30(11) 4 Dec",
    "ts": "2026-12-04T21:30:40+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e469b4ff-d323-4926-949c-9610f377c621.pdf"
@@ -939,19 +949,9 @@
    "title": "Disclosures under Reg. 29(2) of SEBI (SAST) Regulations, 2011 26 Nov",
    "ts": "2026-11-26T10:39:07+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=B3D4295F_D8C6_4844_80F6_1EBA01628A3C_103855.pdf"
-  },
-  {
-   "title": "Disclosures under Reg. 29(2) of SEBI (SAST) Regulations, 2011 23 Nov",
-   "ts": "2026-11-23T16:00:45+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=F94C42C1_F5D9_46E2_9E45_9F7F22609B61_160041.pdf"
-  },
-  {
-   "title": "Disclosures under Reg. 29(2) of SEBI (SAST) Regulations, 2011 20 Nov",
-   "ts": "2026-11-20T17:03:11+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=EEFB7AAB_44EF_4B44_BF28_FD49F07BA1E8_170307.pdf"
   }
  ],
  "variant": "consolidated",
  "url": "https://www.screener.in/company/JKCEMENT/consolidated/",
- "fetched_at": "2026-12-05T03:08:22+05:30"
+ "fetched_at": "2026-12-08T08:38:35+05:30"
 }

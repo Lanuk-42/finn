@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-05T03:08:56+05:30",
- "data_as_of": "2026-12-05T03:08:55+05:30",
- "latest_trading_day": "2026-12-04",
+ "generated_at": "2026-12-08T08:38:47+05:30",
+ "data_as_of": "2026-12-08T08:38:46+05:30",
+ "latest_trading_day": "2026-12-07",
  "fetch": {
   "RELIANCE": {
    "announcements": "bse_api",
@@ -19,27 +19,27 @@
    "screener": true
   },
   "SUNPHARMA": {
-   "announcements": "screener_bse",
+   "announcements": "bse_api",
    "prices": true,
    "screener": true
   },
   "ASIANPAINT": {
-   "announcements": "screener_bse",
+   "announcements": "bse_api",
    "prices": true,
    "screener": true
   },
   "DIXON": {
-   "announcements": "screener_bse",
+   "announcements": "bse_api",
    "prices": true,
    "screener": true
   },
   "POLYCAB": {
-   "announcements": "screener_bse",
+   "announcements": "bse_api",
    "prices": true,
    "screener": true
   },
   "PERSISTENT": {
-   "announcements": "screener_bse",
+   "announcements": "bse_api",
    "prices": true,
    "screener": true
   },
@@ -54,22 +54,22 @@
    "screener": true
   },
   "BEL": {
-   "announcements": "screener_bse",
+   "announcements": "bse_api",
    "prices": true,
    "screener": true
   },
   "LUPIN": {
-   "announcements": "screener_bse",
+   "announcements": "bse_api",
    "prices": true,
    "screener": true
   },
   "CHOLAFIN": {
-   "announcements": "screener_bse",
+   "announcements": "bse_api",
    "prices": true,
    "screener": true
   },
   "MARUTI": {
-   "announcements": "screener_bse",
+   "announcements": "bse_api",
    "prices": true,
    "screener": true
   },
@@ -79,7 +79,7 @@
    "screener": true
   },
   "JKCEMENT": {
-   "announcements": "screener_bse",
+   "announcements": "bse_api",
    "prices": true,
    "screener": true
   },
@@ -127,9 +127,9 @@
     "pat_yoy": 33.8
    },
    "metrics_quarter": "Sep 2026",
-   "close": NaN,
-   "date": "2026-12-04",
-   "day_pct": NaN,
+   "close": 1339.0,
+   "date": "2026-12-07",
+   "day_pct": -0.19,
    "screener_variant": "consolidated"
   },
   {
@@ -155,9 +155,9 @@
     "pat_yoy": 5.8
    },
    "metrics_quarter": "Sep 2026",
-   "close": NaN,
-   "date": "2026-12-04",
-   "day_pct": NaN,
+   "close": 869.0,
+   "date": "2026-12-07",
+   "day_pct": 0.8,
    "screener_variant": "consolidated"
   },
   {
@@ -183,9 +183,9 @@
     "pat_yoy": 14.9
    },
    "metrics_quarter": "Sep 2026",
-   "close": NaN,
-   "date": "2026-12-04",
-   "day_pct": NaN,
+   "close": 2664.6,
+   "date": "2026-12-07",
+   "day_pct": 4.66,
    "screener_variant": "consolidated"
   },
   {
@@ -211,9 +211,9 @@
     "pat_yoy": -36.2
    },
    "metrics_quarter": "Sep 2026",
-   "close": NaN,
-   "date": "2026-12-04",
-   "day_pct": NaN,
+   "close": 1915.0,
+   "date": "2026-12-07",
+   "day_pct": 2.28,
    "screener_variant": "consolidated"
   },
   {
@@ -239,9 +239,9 @@
     "pat_yoy": 6.6
    },
    "metrics_quarter": "Sep 2026",
-   "close": NaN,
-   "date": "2026-12-04",
-   "day_pct": NaN,
+   "close": 2553.0,
+   "date": "2026-12-07",
+   "day_pct": -0.9,
    "screener_variant": "consolidated"
   },
   {
@@ -268,7 +268,7 @@
    },
    "metrics_quarter": "Sep 2026",
    "close": NaN,
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "day_pct": NaN,
    "screener_variant": "consolidated"
   },
@@ -295,9 +295,9 @@
     "pat_yoy": 42.9
    },
    "metrics_quarter": "Sep 2026",
-   "close": NaN,
-   "date": "2026-12-04",
-   "day_pct": NaN,
+   "close": 7309.0,
+   "date": "2026-12-07",
+   "day_pct": -0.54,
    "screener_variant": "consolidated"
   },
   {
@@ -323,9 +323,9 @@
     "pat_yoy": -25.3
    },
    "metrics_quarter": "Sep 2026",
-   "close": NaN,
-   "date": "2026-12-04",
-   "day_pct": NaN,
+   "close": 6401.0,
+   "date": "2026-12-07",
+   "day_pct": 3.91,
    "screener_variant": "consolidated"
   },
   {
@@ -351,9 +351,9 @@
     "pat_yoy": 234.5
    },
    "metrics_quarter": "Sep 2026",
-   "close": NaN,
-   "date": "2026-12-04",
-   "day_pct": NaN,
+   "close": 1613.6,
+   "date": "2026-12-07",
+   "day_pct": 1.08,
    "screener_variant": "consolidated"
   },
   {
@@ -379,9 +379,9 @@
     "pat_yoy": 20.0
    },
    "metrics_quarter": "Sep 2026",
-   "close": NaN,
-   "date": "2026-12-04",
-   "day_pct": NaN,
+   "close": 205.03,
+   "date": "2026-12-07",
+   "day_pct": 0.72,
    "screener_variant": "standalone"
   },
   {
@@ -407,9 +407,9 @@
     "pat_yoy": 19.7
    },
    "metrics_quarter": "Sep 2026",
-   "close": NaN,
-   "date": "2026-12-04",
-   "day_pct": NaN,
+   "close": 420.9,
+   "date": "2026-12-07",
+   "day_pct": 0.08,
    "screener_variant": "consolidated"
   },
   {
@@ -436,7 +436,7 @@
    },
    "metrics_quarter": "Sep 2026",
    "close": NaN,
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "day_pct": NaN,
    "screener_variant": "consolidated"
   },
@@ -464,7 +464,7 @@
    },
    "metrics_quarter": "Sep 2026",
    "close": NaN,
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "day_pct": NaN,
    "screener_variant": "consolidated"
   },
@@ -491,9 +491,9 @@
     "pat_yoy": -26.4
    },
    "metrics_quarter": "Sep 2026",
-   "close": NaN,
-   "date": "2026-12-04",
-   "day_pct": NaN,
+   "close": 13591.0,
+   "date": "2026-12-07",
+   "day_pct": 0.52,
    "screener_variant": "consolidated"
   },
   {
@@ -519,9 +519,9 @@
     "pat_yoy": 25.5
    },
    "metrics_quarter": "Sep 2026",
-   "close": NaN,
-   "date": "2026-12-04",
-   "day_pct": NaN,
+   "close": 3321.1,
+   "date": "2026-12-07",
+   "day_pct": -0.99,
    "screener_variant": "consolidated"
   },
   {
@@ -548,7 +548,7 @@
    },
    "metrics_quarter": "Sep 2026",
    "close": NaN,
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "day_pct": NaN,
    "screener_variant": "consolidated"
   },
@@ -576,7 +576,7 @@
    },
    "metrics_quarter": "Sep 2026",
    "close": NaN,
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "day_pct": NaN,
    "screener_variant": "consolidated"
   },
@@ -603,13 +603,172 @@
     "pat_yoy": 6.2
    },
    "metrics_quarter": "Sep 2026",
-   "close": NaN,
-   "date": "2026-12-04",
-   "day_pct": NaN,
+   "close": 1449.2,
+   "date": "2026-12-07",
+   "day_pct": -2.19,
    "screener_variant": "consolidated"
   }
  ],
  "filings": [
+  {
+   "id": "c549e550ccfd",
+   "symbol": "HDFCBANK",
+   "ts": "2026-12-07T23:23:06+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Change in Management",
+   "headline": "Change in senior management personnel",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/23ca8487-b83b-415e-8d65-2d89771b9ba7.pdf",
+   "source": "bse_api",
+   "category": "management_change",
+   "tier": "Note",
+   "rule": "mgmt_other",
+   "basis": "title",
+   "card": {
+    "type": "management",
+    "people": [
+     {
+      "name": "Rakesh Singh",
+      "role": "Senior Management of the Bank",
+      "change": "left",
+      "effective_date": "February 28, 2027",
+      "evidence": "Mr. Rakesh Singh, a member of Senior Management of the Bank, has tendered his resignation which would take effect from February 28, 2027, to pursue other interests.",
+      "tenure": null,
+      "bio": null,
+      "tenure_years": null
+     }
+    ],
+    "dropped": 0
+   }
+  },
+  {
+   "id": "1e35948700ec",
+   "symbol": "DIXON",
+   "ts": "2026-12-07T22:28:04+05:30",
+   "title": "Shareholder Meeting / Postal Ballot-Notice of Postal Ballot",
+   "headline": "Shareholder Meeting/ Postal Ballot- Notice of Postal Ballot",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/e24f559f-30d0-47d9-8504-b7200192fbf1.pdf",
+   "source": "bse_api",
+   "category": "postal_ballot",
+   "tier": "Routine",
+   "rule": "voting_results",
+   "basis": "title"
+  },
+  {
+   "id": "db257938a49c",
+   "symbol": "DIXON",
+   "ts": "2026-12-07T19:01:16+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
+   "headline": "Pursuant to the provisions of Regulations 30 and 46 of the SEBI (Listing Obligations and Disclosure Requirements)\r\nRegulations, 2015 read with Para A and Part A of Schedule III of the said ....",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/e706afa7-20b7-44e7-bd10-935b0df909a3.pdf",
+   "source": "bse_api",
+   "category": "investor_meetings",
+   "tier": "Routine",
+   "rule": "investor_meet",
+   "basis": "title"
+  },
+  {
+   "id": "6c511bc11c4c",
+   "symbol": "GRAVITA",
+   "ts": "2026-12-07T17:44:11+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
+   "headline": "This is further to the disclosure dated 02nd December, 2026 made by the Company. We wish to inform you that the Company's executives participated in the Institutional Investor's Meeting ....",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/33dceeb0-3edc-4301-9cb0-7f1aa71f00e3.pdf",
+   "source": "bse_api",
+   "category": "investor_meetings",
+   "tier": "Routine",
+   "rule": "investor_meet",
+   "basis": "title"
+  },
+  {
+   "id": "bcebb44d8aa1",
+   "symbol": "POLYCAB",
+   "ts": "2026-12-07T16:51:34+05:30",
+   "title": "Announcement Under Regulation 30 (LODR) - Analyst(S) / Investor(S) Meet - Intimation",
+   "headline": "Intimation of Institutional Analyst(s)/Investor(s) meet",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/9822c397-8264-45f8-b422-102511759447.pdf",
+   "source": "bse_api",
+   "category": "investor_meetings",
+   "tier": "Routine",
+   "rule": "investor_meet",
+   "basis": "title"
+  },
+  {
+   "id": "2a4e6f5c1281",
+   "symbol": "TRENT",
+   "ts": "2026-12-07T16:09:07+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
+   "headline": "Intimation of schedule of Analyst / Institutional Investors Meeting",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/f18c0552-e056-4c67-9999-8612ef60bb08.pdf",
+   "source": "bse_api",
+   "category": "investor_meetings",
+   "tier": "Routine",
+   "rule": "investor_meet",
+   "basis": "title"
+  },
+  {
+   "id": "3879ba17def7",
+   "symbol": "JKCEMENT",
+   "ts": "2026-12-05T19:34:05+05:30",
+   "title": "Incident At Greenfield Project Site In Jaisalmer, Rajasthan",
+   "headline": "Disclosure u/r 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015- Incident at Greenfield Project site in Jaisalmer, Rajasthan",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/07d7f16c-fa63-47f0-b5b7-c67ef8a81947.pdf",
+   "source": "bse_api",
+   "category": "capex",
+   "tier": "Note",
+   "rule": "capex",
+   "basis": "title"
+  },
+  {
+   "id": "d903d74f2653",
+   "symbol": "ASIANPAINT",
+   "ts": "2026-12-05T19:10:14+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Scheme of Arrangement",
+   "headline": "Find enclosed intimation pertaining to the effectiveness of the scheme of amalgamation of Nova Surface - Care Centre Private Limited with Harind Chemicals and Pharmaceuticals Private Limited",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/a63f741d-85b6-44fe-8485-8d5d3ca73316.pdf",
+   "source": "bse_api",
+   "category": "M&A",
+   "tier": "Act",
+   "rule": "mna",
+   "basis": "title"
+  },
+  {
+   "id": "df4a23e8e7e4",
+   "symbol": "POLYCAB",
+   "ts": "2026-12-05T18:23:37+05:30",
+   "title": "Announcement Under Regulation 30 (LODR) - Analyst(S) / Investor(S) Meet - Intimation",
+   "headline": "Intimation of Institutional Analyst(s)/Investor(s) meet",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/e4e93bb2-196f-45ab-843d-118787ff7080.pdf",
+   "source": "bse_api",
+   "category": "investor_meetings",
+   "tier": "Routine",
+   "rule": "investor_meet",
+   "basis": "title"
+  },
+  {
+   "id": "a89595640e1d",
+   "symbol": "JKCEMENT",
+   "ts": "2026-12-05T16:32:32+05:30",
+   "title": "Commencement Of Commercial Production At Cement Grinding Unit, Vizianagaram, Andhra Pradesh",
+   "headline": "Intimation u/r 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2025- regarding commencement of commercial production at cement grinding unit, Vizianagaram, Andhra Pradesh.",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/d5ccd5aa-3457-49a2-b592-6861ead26e25.pdf",
+   "source": "bse_api",
+   "category": "capex",
+   "tier": "Note",
+   "rule": "capex",
+   "basis": "title"
+  },
+  {
+   "id": "2f15ab06b7db",
+   "symbol": "JKCEMENT",
+   "ts": "2026-12-04T21:30:40+05:30",
+   "title": "Rumour verification - Regulation 30(11)",
+   "headline": "Intimation u/r 30(11) of SEBI (Listing Obligations and Disclosure Requirement) Regulations 2015- regarding material price movement",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/e469b4ff-d323-4926-949c-9610f377c621.pdf",
+   "source": "bse_api",
+   "category": "press_release",
+   "tier": "Note",
+   "rule": "exchange_query",
+   "basis": "title"
+  },
   {
    "id": "1d6e8672c45d",
    "symbol": "JKCEMENT",
@@ -621,6 +780,19 @@
    "category": "press_release",
    "tier": "Note",
    "rule": "exchange_query",
+   "basis": "title"
+  },
+  {
+   "id": "b80589e6ce7a",
+   "symbol": "PERSISTENT",
+   "ts": "2026-12-04T19:53:46+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
+   "headline": "Newspaper Advertisement dated December 4, 2026, is as enclosed.",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/28e2df10-8a4b-418c-b60a-662926701eab.pdf",
+   "source": "bse_api",
+   "category": "unclassified",
+   "tier": "Routine",
+   "rule": "newspaper",
    "basis": "title"
   },
   {
@@ -637,6 +809,19 @@
    "basis": "title"
   },
   {
+   "id": "64f7388c054c",
+   "symbol": "DIXON",
+   "ts": "2026-12-04T18:09:46+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
+   "headline": "Pursuant to the provisions of Regulations 30 and 46 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 read with Para A and Part A of Schedule III of the said ....",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/524759f2-4a15-4e74-a4b7-b9636b4124bb.pdf",
+   "source": "bse_api",
+   "category": "investor_meetings",
+   "tier": "Routine",
+   "rule": "investor_meet",
+   "basis": "title"
+  },
+  {
    "id": "5270248730e8",
    "symbol": "DIXON",
    "ts": "2026-12-04T18:09:46+05:30",
@@ -647,6 +832,19 @@
    "category": "investor_meetings",
    "tier": "Routine",
    "rule": "investor_meet",
+   "basis": "title"
+  },
+  {
+   "id": "2dc034ffbf50",
+   "symbol": "PERSISTENT",
+   "ts": "2026-12-04T17:02:54+05:30",
+   "title": "Intimation Of Proposed Secondary Market Purchase Of Persistent Shares By ESOP Trust Of The Company In A Scheduled Manner",
+   "headline": "The Intimation of proposed Secondary Market Purchase of Persistent Shares by ESOP Trust of the Company in a scheduled manner dated December 4, 2026, is as enclosed.",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/c7b69a8e-e1cb-4d62-8f23-fce13e9375cf.pdf",
+   "source": "bse_api",
+   "category": "unclassified",
+   "tier": "Routine",
+   "rule": "esop",
    "basis": "title"
   },
   {
@@ -715,19 +913,6 @@
    "basis": "title"
   },
   {
-   "id": "a1f8a69efb0b",
-   "symbol": "PERSISTENT",
-   "ts": "2026-12-03T17:42:09+05:30",
-   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
-   "headline": "",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=fc176b68-de1c-4b91-9c21-e0c051328b9b.pdf",
-   "source": "screener_bse",
-   "category": "investor_meetings",
-   "tier": "Routine",
-   "rule": "investor_meet",
-   "basis": "title"
-  },
-  {
    "id": "57202f29a5fe",
    "symbol": "PERSISTENT",
    "ts": "2026-12-03T17:42:09+05:30",
@@ -741,12 +926,12 @@
    "basis": "title"
   },
   {
-   "id": "477c9e5cf6f5",
-   "symbol": "JKCEMENT",
-   "ts": "2026-12-03T12:31:25+05:30",
+   "id": "a1f8a69efb0b",
+   "symbol": "PERSISTENT",
+   "ts": "2026-12-03T17:42:09+05:30",
    "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
    "headline": "",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=38b1c0e7-d59d-40dd-be77-c874109115f9.pdf",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=fc176b68-de1c-4b91-9c21-e0c051328b9b.pdf",
    "source": "screener_bse",
    "category": "investor_meetings",
    "tier": "Routine",
@@ -767,16 +952,16 @@
    "basis": "title"
   },
   {
-   "id": "4c5c900872fb",
-   "symbol": "LUPIN",
-   "ts": "2026-12-03T11:54:14+05:30",
-   "title": "Announcement under Regulation 30 (LODR)-Press Release / Media Release",
+   "id": "477c9e5cf6f5",
+   "symbol": "JKCEMENT",
+   "ts": "2026-12-03T12:31:25+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
    "headline": "",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f6bf6982-2b56-4eb8-90bf-c14ee872a6bb.pdf",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=38b1c0e7-d59d-40dd-be77-c874109115f9.pdf",
    "source": "screener_bse",
-   "category": "press_release",
+   "category": "investor_meetings",
    "tier": "Routine",
-   "rule": "press_release",
+   "rule": "investor_meet",
    "basis": "title"
   },
   {
@@ -790,6 +975,19 @@
    "category": "credit_rating",
    "tier": "Routine",
    "rule": "rating_other",
+   "basis": "title"
+  },
+  {
+   "id": "4c5c900872fb",
+   "symbol": "LUPIN",
+   "ts": "2026-12-03T11:54:14+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Press Release / Media Release",
+   "headline": "",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f6bf6982-2b56-4eb8-90bf-c14ee872a6bb.pdf",
+   "source": "screener_bse",
+   "category": "press_release",
+   "tier": "Routine",
+   "rule": "press_release",
    "basis": "title"
   },
   {
@@ -845,19 +1043,6 @@
    "basis": "title"
   },
   {
-   "id": "d000210f58b9",
-   "symbol": "SUNPHARMA",
-   "ts": "2026-12-02T17:17:14+05:30",
-   "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
-   "headline": "",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=89154307-fc56-4cc0-9b5f-5f66b7f3bf09.pdf",
-   "source": "screener_bse",
-   "category": "unclassified",
-   "tier": "Routine",
-   "rule": "newspaper",
-   "basis": "title"
-  },
-  {
    "id": "43c445b93263",
    "symbol": "SUNPHARMA",
    "ts": "2026-12-02T17:17:14+05:30",
@@ -871,16 +1056,16 @@
    "basis": "title"
   },
   {
-   "id": "b6130ddcf85d",
-   "symbol": "PERSISTENT",
-   "ts": "2026-12-02T16:45:23+05:30",
-   "title": "Receipt Of ESG Rating That Has Been Voluntarily Issued By M/S. NSE Sustainability Ratings & Analytics Ltd.",
+   "id": "d000210f58b9",
+   "symbol": "SUNPHARMA",
+   "ts": "2026-12-02T17:17:14+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
    "headline": "",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=20ee1ef5-4d9e-47cc-addf-f637d3b028a2.pdf",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=89154307-fc56-4cc0-9b5f-5f66b7f3bf09.pdf",
    "source": "screener_bse",
    "category": "unclassified",
    "tier": "Routine",
-   "rule": "compliance_cert",
+   "rule": "newspaper",
    "basis": "title"
   },
   {
@@ -897,16 +1082,16 @@
    "basis": "title"
   },
   {
-   "id": "b3af94c7f1ac",
-   "symbol": "POLYCAB",
-   "ts": "2026-12-02T15:03:00+05:30",
-   "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
+   "id": "b6130ddcf85d",
+   "symbol": "PERSISTENT",
+   "ts": "2026-12-02T16:45:23+05:30",
+   "title": "Receipt Of ESG Rating That Has Been Voluntarily Issued By M/S. NSE Sustainability Ratings & Analytics Ltd.",
    "headline": "",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b94f9147-0ea4-45b4-8238-b22ed836820e.pdf",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=20ee1ef5-4d9e-47cc-addf-f637d3b028a2.pdf",
    "source": "screener_bse",
    "category": "unclassified",
    "tier": "Routine",
-   "rule": "newspaper",
+   "rule": "compliance_cert",
    "basis": "title"
   },
   {
@@ -923,16 +1108,16 @@
    "basis": "title"
   },
   {
-   "id": "a6a2e3d65ffa",
-   "symbol": "DIXON",
-   "ts": "2026-12-01T18:19:33+05:30",
-   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
+   "id": "b3af94c7f1ac",
+   "symbol": "POLYCAB",
+   "ts": "2026-12-02T15:03:00+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
    "headline": "",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ed79e08c-ba4d-45d9-bbfe-17f2fc250b0c.pdf",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b94f9147-0ea4-45b4-8238-b22ed836820e.pdf",
    "source": "screener_bse",
-   "category": "investor_meetings",
+   "category": "unclassified",
    "tier": "Routine",
-   "rule": "investor_meet",
+   "rule": "newspaper",
    "basis": "title"
   },
   {
@@ -943,6 +1128,19 @@
    "headline": "Pursuant to the provisions of Regulations 30 and 46 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 read with Para A and Part A of schedule III of the said ....",
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/ed79e08c-ba4d-45d9-bbfe-17f2fc250b0c.pdf",
    "source": "bse_api",
+   "category": "investor_meetings",
+   "tier": "Routine",
+   "rule": "investor_meet",
+   "basis": "title"
+  },
+  {
+   "id": "a6a2e3d65ffa",
+   "symbol": "DIXON",
+   "ts": "2026-12-01T18:19:33+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
+   "headline": "",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ed79e08c-ba4d-45d9-bbfe-17f2fc250b0c.pdf",
+   "source": "screener_bse",
    "category": "investor_meetings",
    "tier": "Routine",
    "rule": "investor_meet",
@@ -975,13 +1173,13 @@
    "basis": "none"
   },
   {
-   "id": "4f5c11afb454",
+   "id": "722991124454",
    "symbol": "SUNPHARMA",
    "ts": "2026-12-01T15:46:26+05:30",
    "title": "Announcement under Regulation 30 (LODR)-Change in Management",
-   "headline": "",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f5900fdd-9989-4787-8dd0-b612aaa1dd6d.pdf",
-   "source": "screener_bse",
+   "headline": "Resignation of Senior Management Personnel",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/f5900fdd-9989-4787-8dd0-b612aaa1dd6d.pdf",
+   "source": "bse_api",
    "category": "management_change",
    "tier": "Act",
    "rule": "mgmt_other",
@@ -1004,13 +1202,13 @@
    }
   },
   {
-   "id": "722991124454",
+   "id": "4f5c11afb454",
    "symbol": "SUNPHARMA",
    "ts": "2026-12-01T15:46:26+05:30",
    "title": "Announcement under Regulation 30 (LODR)-Change in Management",
-   "headline": "Resignation of Senior Management Personnel",
-   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/f5900fdd-9989-4787-8dd0-b612aaa1dd6d.pdf",
-   "source": "bse_api",
+   "headline": "",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f5900fdd-9989-4787-8dd0-b612aaa1dd6d.pdf",
+   "source": "screener_bse",
    "category": "management_change",
    "tier": "Routine",
    "rule": "mgmt_other+duplicate",
@@ -1031,7 +1229,7 @@
     ],
     "dropped": 0
    },
-   "folded_into": "4f5c11afb454"
+   "folded_into": "722991124454"
   },
   {
    "id": "94398e508dae",
@@ -1044,19 +1242,6 @@
    "category": "unclassified",
    "tier": "Routine",
    "rule": "newspaper",
-   "basis": "title"
-  },
-  {
-   "id": "52433b78496f",
-   "symbol": "PERSISTENT",
-   "ts": "2026-12-01T13:36:26+05:30",
-   "title": "Announcement under Regulation 30 (LODR)-Press Release / Media Release",
-   "headline": "",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=04c6cdaa-986b-4ace-82b4-d14fd59cf011.pdf",
-   "source": "screener_bse",
-   "category": "press_release",
-   "tier": "Routine",
-   "rule": "press_release",
    "basis": "title"
   },
   {
@@ -1073,17 +1258,17 @@
    "basis": "title"
   },
   {
-   "id": "b46816fe7e4f",
-   "symbol": "MARUTI",
-   "ts": "2026-12-01T12:43:08+05:30",
-   "title": "Maruti Suzuki Production Volume: November 2026",
+   "id": "52433b78496f",
+   "symbol": "PERSISTENT",
+   "ts": "2026-12-01T13:36:26+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Press Release / Media Release",
    "headline": "",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=cc4b310d-f239-442c-a600-b2a9538afb50.pdf",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=04c6cdaa-986b-4ace-82b4-d14fd59cf011.pdf",
    "source": "screener_bse",
-   "category": "unclassified",
+   "category": "press_release",
    "tier": "Routine",
-   "rule": "no_material_keyword",
-   "basis": "none"
+   "rule": "press_release",
+   "basis": "title"
   },
   {
    "id": "755ea92c2880",
@@ -1099,17 +1284,17 @@
    "basis": "none"
   },
   {
-   "id": "be7412b782e3",
+   "id": "b46816fe7e4f",
    "symbol": "MARUTI",
-   "ts": "2026-12-01T12:28:58+05:30",
-   "title": "Announcement under Regulation 30 (LODR)-Press Release / Media Release",
+   "ts": "2026-12-01T12:43:08+05:30",
+   "title": "Maruti Suzuki Production Volume: November 2026",
    "headline": "",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=7f724413-9bc0-4344-9a56-d96f213ea42e.pdf",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=cc4b310d-f239-442c-a600-b2a9538afb50.pdf",
    "source": "screener_bse",
-   "category": "press_release",
+   "category": "unclassified",
    "tier": "Routine",
-   "rule": "press_release",
-   "basis": "title"
+   "rule": "no_material_keyword",
+   "basis": "none"
   },
   {
    "id": "23125cf321be",
@@ -1119,6 +1304,19 @@
    "headline": "Maruti Suzuki sales in November 2026",
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/7f724413-9bc0-4344-9a56-d96f213ea42e.pdf",
    "source": "bse_api",
+   "category": "press_release",
+   "tier": "Routine",
+   "rule": "press_release",
+   "basis": "title"
+  },
+  {
+   "id": "be7412b782e3",
+   "symbol": "MARUTI",
+   "ts": "2026-12-01T12:28:58+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Press Release / Media Release",
+   "headline": "",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=7f724413-9bc0-4344-9a56-d96f213ea42e.pdf",
+   "source": "screener_bse",
    "category": "press_release",
    "tier": "Routine",
    "rule": "press_release",
@@ -1306,19 +1504,6 @@
    "basis": "title"
   },
   {
-   "id": "e3a03d60a7df",
-   "symbol": "DIXON",
-   "ts": "2026-11-29T13:26:35+05:30",
-   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
-   "headline": "",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=65da902c-a983-4348-82f8-5aa6299ed755.pdf",
-   "source": "screener_bse",
-   "category": "investor_meetings",
-   "tier": "Routine",
-   "rule": "investor_meet",
-   "basis": "title"
-  },
-  {
    "id": "ecaff034911c",
    "symbol": "DIXON",
    "ts": "2026-11-29T13:26:35+05:30",
@@ -1332,16 +1517,16 @@
    "basis": "title"
   },
   {
-   "id": "2ce231d7f812",
-   "symbol": "LUPIN",
-   "ts": "2026-11-27T19:53:59+05:30",
-   "title": "Announcement under Regulation 30 (LODR)-Press Release / Media Release",
+   "id": "e3a03d60a7df",
+   "symbol": "DIXON",
+   "ts": "2026-11-29T13:26:35+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
    "headline": "",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e8515645-2804-4a31-a3c2-da9b0263f723.pdf",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=65da902c-a983-4348-82f8-5aa6299ed755.pdf",
    "source": "screener_bse",
-   "category": "press_release",
+   "category": "investor_meetings",
    "tier": "Routine",
-   "rule": "press_release",
+   "rule": "investor_meet",
    "basis": "title"
   },
   {
@@ -1355,6 +1540,19 @@
    "category": "press_release",
    "tier": "Note",
    "rule": "regulator_approval",
+   "basis": "title"
+  },
+  {
+   "id": "2ce231d7f812",
+   "symbol": "LUPIN",
+   "ts": "2026-11-27T19:53:59+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Press Release / Media Release",
+   "headline": "",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e8515645-2804-4a31-a3c2-da9b0263f723.pdf",
+   "source": "screener_bse",
+   "category": "press_release",
+   "tier": "Routine",
+   "rule": "press_release",
    "basis": "title"
   },
   {
@@ -1436,19 +1634,6 @@
    "basis": "title"
   },
   {
-   "id": "8c286bd909c8",
-   "symbol": "DIXON",
-   "ts": "2026-11-27T14:18:10+05:30",
-   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
-   "headline": "",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=aadf8dbb-e076-4ad2-8073-ac32514666fa.pdf",
-   "source": "screener_bse",
-   "category": "investor_meetings",
-   "tier": "Routine",
-   "rule": "investor_meet",
-   "basis": "title"
-  },
-  {
    "id": "ba10789f6f4d",
    "symbol": "DIXON",
    "ts": "2026-11-27T14:18:10+05:30",
@@ -1462,12 +1647,12 @@
    "basis": "title"
   },
   {
-   "id": "3dc4b2579f3f",
-   "symbol": "ASIANPAINT",
-   "ts": "2026-11-27T13:12:13+05:30",
-   "title": "Cancellation Of Institutional Investor Meeting",
+   "id": "8c286bd909c8",
+   "symbol": "DIXON",
+   "ts": "2026-11-27T14:18:10+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
    "headline": "",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=0a1640da-29a5-4bac-b022-ae8eed61042c.pdf",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=aadf8dbb-e076-4ad2-8073-ac32514666fa.pdf",
    "source": "screener_bse",
    "category": "investor_meetings",
    "tier": "Routine",
@@ -1488,16 +1673,16 @@
    "basis": "title"
   },
   {
-   "id": "f58fb3d49637",
+   "id": "3dc4b2579f3f",
    "symbol": "ASIANPAINT",
-   "ts": "2026-11-26T20:18:44+05:30",
-   "title": "Announcement under Regulation 30 (LODR)-Investor Presentation",
+   "ts": "2026-11-27T13:12:13+05:30",
+   "title": "Cancellation Of Institutional Investor Meeting",
    "headline": "",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f5876333-cc21-4ae5-9c33-cc08d62aa1f5.pdf",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=0a1640da-29a5-4bac-b022-ae8eed61042c.pdf",
    "source": "screener_bse",
-   "category": "results",
-   "tier": "Note",
-   "rule": "results_presentation",
+   "category": "investor_meetings",
+   "tier": "Routine",
+   "rule": "investor_meet",
    "basis": "title"
   },
   {
@@ -1514,12 +1699,12 @@
    "basis": "title"
   },
   {
-   "id": "0951770ed8ed",
-   "symbol": "SUNPHARMA",
-   "ts": "2026-11-26T20:05:24+05:30",
+   "id": "f58fb3d49637",
+   "symbol": "ASIANPAINT",
+   "ts": "2026-11-26T20:18:44+05:30",
    "title": "Announcement under Regulation 30 (LODR)-Investor Presentation",
    "headline": "",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5a9fbc5b-1ebb-4bf3-ad1b-7fd86c520564.pdf",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f5876333-cc21-4ae5-9c33-cc08d62aa1f5.pdf",
    "source": "screener_bse",
    "category": "results",
    "tier": "Note",
@@ -1534,6 +1719,19 @@
    "headline": "Investor Presentation -Nov 2026",
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/5a9fbc5b-1ebb-4bf3-ad1b-7fd86c520564.pdf",
    "source": "bse_api",
+   "category": "results",
+   "tier": "Note",
+   "rule": "results_presentation",
+   "basis": "title"
+  },
+  {
+   "id": "0951770ed8ed",
+   "symbol": "SUNPHARMA",
+   "ts": "2026-11-26T20:05:24+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Investor Presentation",
+   "headline": "",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5a9fbc5b-1ebb-4bf3-ad1b-7fd86c520564.pdf",
+   "source": "screener_bse",
    "category": "results",
    "tier": "Note",
    "rule": "results_presentation",
@@ -1566,19 +1764,6 @@
    "basis": "title"
   },
   {
-   "id": "6273a497ea3e",
-   "symbol": "DIXON",
-   "ts": "2026-11-26T11:22:42+05:30",
-   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
-   "headline": "",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=52ed09c6-75e8-4cfb-a12f-8e9aa7dcaded.pdf",
-   "source": "screener_bse",
-   "category": "investor_meetings",
-   "tier": "Routine",
-   "rule": "investor_meet",
-   "basis": "title"
-  },
-  {
    "id": "05709a698163",
    "symbol": "DIXON",
    "ts": "2026-11-26T11:22:42+05:30",
@@ -1586,6 +1771,19 @@
    "headline": "Pursuant to the provisions of Regulations 30 and 46 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 read with Para A and Part A of Schedule III of the said ....",
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/52ed09c6-75e8-4cfb-a12f-8e9aa7dcaded.pdf",
    "source": "bse_api",
+   "category": "investor_meetings",
+   "tier": "Routine",
+   "rule": "investor_meet",
+   "basis": "title"
+  },
+  {
+   "id": "6273a497ea3e",
+   "symbol": "DIXON",
+   "ts": "2026-11-26T11:22:42+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
+   "headline": "",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=52ed09c6-75e8-4cfb-a12f-8e9aa7dcaded.pdf",
+   "source": "screener_bse",
    "category": "investor_meetings",
    "tier": "Routine",
    "rule": "investor_meet",
@@ -1618,19 +1816,6 @@
    "basis": "title"
   },
   {
-   "id": "c34beb2a55eb",
-   "symbol": "JKCEMENT",
-   "ts": "2026-11-26T10:39:07+05:30",
-   "title": "Disclosures under Reg. 29(2) of SEBI (SAST) Regulations, 2011 26 Nov",
-   "headline": "",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=B3D4295F_D8C6_4844_80F6_1EBA01628A3C_103855.pdf",
-   "source": "screener_bse",
-   "category": "insider_trading",
-   "tier": "Note",
-   "rule": "sast_insider",
-   "basis": "title"
-  },
-  {
    "id": "e7d7e7d43e14",
    "symbol": "JKCEMENT",
    "ts": "2026-11-26T10:39:07+05:30",
@@ -1644,16 +1829,16 @@
    "basis": "title"
   },
   {
-   "id": "79bd4b7b7088",
-   "symbol": "LUPIN",
-   "ts": "2026-11-25T21:42:39+05:30",
-   "title": "Announcement under Regulation 30 (LODR)-Press Release / Media Release",
+   "id": "c34beb2a55eb",
+   "symbol": "JKCEMENT",
+   "ts": "2026-11-26T10:39:07+05:30",
+   "title": "Disclosures under Reg. 29(2) of SEBI (SAST) Regulations, 2011 26 Nov",
    "headline": "",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f71266d7-b2a7-41d5-89dc-99822c23e050.pdf",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=B3D4295F_D8C6_4844_80F6_1EBA01628A3C_103855.pdf",
    "source": "screener_bse",
-   "category": "press_release",
-   "tier": "Routine",
-   "rule": "press_release",
+   "category": "insider_trading",
+   "tier": "Note",
+   "rule": "sast_insider",
    "basis": "title"
   },
   {
@@ -1667,6 +1852,19 @@
    "category": "press_release",
    "tier": "Note",
    "rule": "regulator_approval",
+   "basis": "title"
+  },
+  {
+   "id": "79bd4b7b7088",
+   "symbol": "LUPIN",
+   "ts": "2026-11-25T21:42:39+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Press Release / Media Release",
+   "headline": "",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f71266d7-b2a7-41d5-89dc-99822c23e050.pdf",
+   "source": "screener_bse",
+   "category": "press_release",
+   "tier": "Routine",
+   "rule": "press_release",
    "basis": "title"
   },
   {
@@ -1727,19 +1925,6 @@
    "folded_into": "3e6675da440d"
   },
   {
-   "id": "2a396ce51e78",
-   "symbol": "LUPIN",
-   "ts": "2026-11-25T17:48:19+05:30",
-   "title": "Announcement under Regulation 30 (LODR)-Press Release / Media Release",
-   "headline": "",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=48a3e3ca-5491-4a5b-bf54-5dc0d6c8686a.pdf",
-   "source": "screener_bse",
-   "category": "press_release",
-   "tier": "Routine",
-   "rule": "press_release",
-   "basis": "title"
-  },
-  {
    "id": "a395e5361925",
    "symbol": "LUPIN",
    "ts": "2026-11-25T17:48:19+05:30",
@@ -1753,16 +1938,16 @@
    "basis": "title"
   },
   {
-   "id": "d3d5ec489570",
-   "symbol": "ASIANPAINT",
-   "ts": "2026-11-25T17:10:08+05:30",
-   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
+   "id": "2a396ce51e78",
+   "symbol": "LUPIN",
+   "ts": "2026-11-25T17:48:19+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Press Release / Media Release",
    "headline": "",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=59854c76-de00-4260-845d-4dec60857bab.pdf",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=48a3e3ca-5491-4a5b-bf54-5dc0d6c8686a.pdf",
    "source": "screener_bse",
-   "category": "investor_meetings",
+   "category": "press_release",
    "tier": "Routine",
-   "rule": "investor_meet",
+   "rule": "press_release",
    "basis": "title"
   },
   {
@@ -1773,6 +1958,19 @@
    "headline": "This is to inform you that the Company through its representatives, will be participating in the meeting as per enclosed schedule.",
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/59854c76-de00-4260-845d-4dec60857bab.pdf",
    "source": "bse_api",
+   "category": "investor_meetings",
+   "tier": "Routine",
+   "rule": "investor_meet",
+   "basis": "title"
+  },
+  {
+   "id": "d3d5ec489570",
+   "symbol": "ASIANPAINT",
+   "ts": "2026-11-25T17:10:08+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
+   "headline": "",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=59854c76-de00-4260-845d-4dec60857bab.pdf",
+   "source": "screener_bse",
    "category": "investor_meetings",
    "tier": "Routine",
    "rule": "investor_meet",
@@ -1857,19 +2055,6 @@
    "basis": "title"
   },
   {
-   "id": "65400add53aa",
-   "symbol": "MARUTI",
-   "ts": "2026-11-25T12:41:53+05:30",
-   "title": "Shifting Of Corporate Office Of Registrar And Transfer Agent (RTA) Of The Company 25 Nov",
-   "headline": "",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=d1b269ef-0a37-47bc-854a-aff99e44b066.pdf",
-   "source": "screener_bse",
-   "category": "unclassified",
-   "tier": "Routine",
-   "rule": "compliance_cert",
-   "basis": "title"
-  },
-  {
    "id": "8b20b1af7bc8",
    "symbol": "MARUTI",
    "ts": "2026-11-25T12:41:53+05:30",
@@ -1877,6 +2062,19 @@
    "headline": "Shifting of Corporate Office of Registrar and Transfer Agent (RTA) of the Company",
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/d1b269ef-0a37-47bc-854a-aff99e44b066.pdf",
    "source": "bse_api",
+   "category": "unclassified",
+   "tier": "Routine",
+   "rule": "compliance_cert",
+   "basis": "title"
+  },
+  {
+   "id": "65400add53aa",
+   "symbol": "MARUTI",
+   "ts": "2026-11-25T12:41:53+05:30",
+   "title": "Shifting Of Corporate Office Of Registrar And Transfer Agent (RTA) Of The Company 25 Nov",
+   "headline": "",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=d1b269ef-0a37-47bc-854a-aff99e44b066.pdf",
+   "source": "screener_bse",
    "category": "unclassified",
    "tier": "Routine",
    "rule": "compliance_cert",
@@ -1940,6 +2138,19 @@
    "folded_into": "0af3b6048256"
   },
   {
+   "id": "71163cc44066",
+   "symbol": "ASIANPAINT",
+   "ts": "2026-11-24T14:21:48+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
+   "headline": "This is to inform you that the management representatives would be meeting the members of the Promoter(s) & Promoter(s) Group on Friday, 27th November 2026, 4.00 pm (IST) onwards in Mumbai, ....",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/30135d23-cbb4-4e12-8dd7-5334957b09d1.pdf",
+   "source": "bse_api",
+   "category": "investor_meetings",
+   "tier": "Routine",
+   "rule": "investor_meet",
+   "basis": "title"
+  },
+  {
    "id": "2501acf0247c",
    "symbol": "ASIANPAINT",
    "ts": "2026-11-24T14:21:48+05:30",
@@ -1953,17 +2164,17 @@
    "basis": "title"
   },
   {
-   "id": "71163cc44066",
-   "symbol": "ASIANPAINT",
-   "ts": "2026-11-24T14:21:48+05:30",
-   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
-   "headline": "This is to inform you that the management representatives would be meeting the members of the Promoter(s) & Promoter(s) Group on Friday, 27th November 2026, 4.00 pm (IST) onwards in Mumbai, ....",
-   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/30135d23-cbb4-4e12-8dd7-5334957b09d1.pdf",
+   "id": "b5d86ef0f4a9",
+   "symbol": "CHOLAFIN",
+   "ts": "2026-11-24T12:57:33+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Demise",
+   "headline": "Intimation on demise of Ms. Bhama Krishnamurthy, Independent Director",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/ecf2ce34-af5b-4cd9-84ef-5b683cb970b5.pdf",
    "source": "bse_api",
-   "category": "investor_meetings",
+   "category": "unclassified",
    "tier": "Routine",
-   "rule": "investor_meet",
-   "basis": "title"
+   "rule": "no_material_keyword",
+   "basis": "none"
   },
   {
    "id": "2bdce755bbcf",
@@ -1995,32 +2206,6 @@
    }
   },
   {
-   "id": "b5d86ef0f4a9",
-   "symbol": "CHOLAFIN",
-   "ts": "2026-11-24T12:57:33+05:30",
-   "title": "Announcement under Regulation 30 (LODR)-Demise",
-   "headline": "Intimation on demise of Ms. Bhama Krishnamurthy, Independent Director",
-   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/ecf2ce34-af5b-4cd9-84ef-5b683cb970b5.pdf",
-   "source": "bse_api",
-   "category": "unclassified",
-   "tier": "Routine",
-   "rule": "no_material_keyword",
-   "basis": "none"
-  },
-  {
-   "id": "17fcb8e7a373",
-   "symbol": "POLYCAB",
-   "ts": "2026-11-24T10:46:31+05:30",
-   "title": "Announcement Under Regulation 30 (LODR) - Analyst(S) / Investor(S) Meet - Intimation",
-   "headline": "",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=1dc4b1bc-18f7-4aad-a61a-6fc2bf9dc0ec.pdf",
-   "source": "screener_bse",
-   "category": "investor_meetings",
-   "tier": "Routine",
-   "rule": "investor_meet",
-   "basis": "title"
-  },
-  {
    "id": "9a9537b992ac",
    "symbol": "POLYCAB",
    "ts": "2026-11-24T10:46:31+05:30",
@@ -2034,16 +2219,16 @@
    "basis": "title"
   },
   {
-   "id": "580d5b77cc5c",
-   "symbol": "LUPIN",
-   "ts": "2026-11-23T21:34:03+05:30",
-   "title": "Announcement under Regulation 30 (LODR)-Press Release / Media Release",
+   "id": "17fcb8e7a373",
+   "symbol": "POLYCAB",
+   "ts": "2026-11-24T10:46:31+05:30",
+   "title": "Announcement Under Regulation 30 (LODR) - Analyst(S) / Investor(S) Meet - Intimation",
    "headline": "",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=3bfcb3dc-6695-4c49-989f-a7aff4ccbab9.pdf",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=1dc4b1bc-18f7-4aad-a61a-6fc2bf9dc0ec.pdf",
    "source": "screener_bse",
-   "category": "press_release",
+   "category": "investor_meetings",
    "tier": "Routine",
-   "rule": "press_release",
+   "rule": "investor_meet",
    "basis": "title"
   },
   {
@@ -2060,16 +2245,16 @@
    "basis": "title"
   },
   {
-   "id": "6b5480f3f657",
-   "symbol": "SUNPHARMA",
-   "ts": "2026-11-23T20:35:26+05:30",
-   "title": "Announcement under Regulation 30 (LODR)-Credit Rating",
+   "id": "580d5b77cc5c",
+   "symbol": "LUPIN",
+   "ts": "2026-11-23T21:34:03+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Press Release / Media Release",
    "headline": "",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=56eb8f42-7196-433c-af67-ea52b2a7bd97.pdf",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=3bfcb3dc-6695-4c49-989f-a7aff4ccbab9.pdf",
    "source": "screener_bse",
-   "category": "credit_rating",
+   "category": "press_release",
    "tier": "Routine",
-   "rule": "rating_other",
+   "rule": "press_release",
    "basis": "title"
   },
   {
@@ -2080,6 +2265,19 @@
    "headline": "International Credit Ratings",
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/56eb8f42-7196-433c-af67-ea52b2a7bd97.pdf",
    "source": "bse_api",
+   "category": "credit_rating",
+   "tier": "Routine",
+   "rule": "rating_other",
+   "basis": "title"
+  },
+  {
+   "id": "6b5480f3f657",
+   "symbol": "SUNPHARMA",
+   "ts": "2026-11-23T20:35:26+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Credit Rating",
+   "headline": "",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=56eb8f42-7196-433c-af67-ea52b2a7bd97.pdf",
+   "source": "screener_bse",
    "category": "credit_rating",
    "tier": "Routine",
    "rule": "rating_other",
@@ -2164,19 +2362,6 @@
    "basis": "title"
   },
   {
-   "id": "94b3bc71d107",
-   "symbol": "ASIANPAINT",
-   "ts": "2026-11-23T17:41:39+05:30",
-   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
-   "headline": "",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f08028ba-34c7-421f-b1a6-d861d4bd9700.pdf",
-   "source": "screener_bse",
-   "category": "investor_meetings",
-   "tier": "Routine",
-   "rule": "investor_meet",
-   "basis": "title"
-  },
-  {
    "id": "7685826b4151",
    "symbol": "ASIANPAINT",
    "ts": "2026-11-23T17:41:39+05:30",
@@ -2190,16 +2375,16 @@
    "basis": "title"
   },
   {
-   "id": "07fbe4de86d8",
-   "symbol": "JKCEMENT",
-   "ts": "2026-11-23T16:00:45+05:30",
-   "title": "Disclosures under Reg. 29(2) of SEBI (SAST) Regulations, 2011 23 Nov",
+   "id": "94b3bc71d107",
+   "symbol": "ASIANPAINT",
+   "ts": "2026-11-23T17:41:39+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
    "headline": "",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=F94C42C1_F5D9_46E2_9E45_9F7F22609B61_160041.pdf",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f08028ba-34c7-421f-b1a6-d861d4bd9700.pdf",
    "source": "screener_bse",
-   "category": "insider_trading",
-   "tier": "Note",
-   "rule": "sast_insider",
+   "category": "investor_meetings",
+   "tier": "Routine",
+   "rule": "investor_meet",
    "basis": "title"
   },
   {
@@ -2210,6 +2395,19 @@
    "headline": "The Exchange has received the disclosure under Regulation 29(2) of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011 for Kalpana Singhania",
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/F94C42C1_F5D9_46E2_9E45_9F7F22609B61_160041.pdf",
    "source": "bse_api",
+   "category": "insider_trading",
+   "tier": "Note",
+   "rule": "sast_insider",
+   "basis": "title"
+  },
+  {
+   "id": "07fbe4de86d8",
+   "symbol": "JKCEMENT",
+   "ts": "2026-11-23T16:00:45+05:30",
+   "title": "Disclosures under Reg. 29(2) of SEBI (SAST) Regulations, 2011 23 Nov",
+   "headline": "",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=F94C42C1_F5D9_46E2_9E45_9F7F22609B61_160041.pdf",
+   "source": "screener_bse",
    "category": "insider_trading",
    "tier": "Note",
    "rule": "sast_insider",
@@ -2242,19 +2440,6 @@
    "basis": "none"
   },
   {
-   "id": "c5bc054ce90e",
-   "symbol": "MARUTI",
-   "ts": "2026-11-22T00:07:49+05:30",
-   "title": "Price Increase",
-   "headline": "",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5a6ae83d-a595-41a3-98db-f9270111f00b.pdf",
-   "source": "screener_bse",
-   "category": "unclassified",
-   "tier": "Routine",
-   "rule": "no_material_keyword",
-   "basis": "none"
-  },
-  {
    "id": "3f5b00e25ab8",
    "symbol": "MARUTI",
    "ts": "2026-11-22T00:07:49+05:30",
@@ -2262,6 +2447,19 @@
    "headline": "Price increase",
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/5a6ae83d-a595-41a3-98db-f9270111f00b.pdf",
    "source": "bse_api",
+   "category": "unclassified",
+   "tier": "Routine",
+   "rule": "no_material_keyword",
+   "basis": "none"
+  },
+  {
+   "id": "c5bc054ce90e",
+   "symbol": "MARUTI",
+   "ts": "2026-11-22T00:07:49+05:30",
+   "title": "Price Increase",
+   "headline": "",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5a6ae83d-a595-41a3-98db-f9270111f00b.pdf",
+   "source": "screener_bse",
    "category": "unclassified",
    "tier": "Routine",
    "rule": "no_material_keyword",
@@ -2294,19 +2492,6 @@
    "basis": "pdf"
   },
   {
-   "id": "282feed7559d",
-   "symbol": "SUNPHARMA",
-   "ts": "2026-11-21T12:46:52+05:30",
-   "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
-   "headline": "",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=1fd338f2-022f-47dc-b7a6-504d659ec203.pdf",
-   "source": "screener_bse",
-   "category": "unclassified",
-   "tier": "Routine",
-   "rule": "newspaper",
-   "basis": "title"
-  },
-  {
    "id": "0f35c5f42dbb",
    "symbol": "SUNPHARMA",
    "ts": "2026-11-21T12:46:52+05:30",
@@ -2314,6 +2499,19 @@
    "headline": "Newspaper Advertisements about opening of Special Window for transfer of physical shares",
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/1fd338f2-022f-47dc-b7a6-504d659ec203.pdf",
    "source": "bse_api",
+   "category": "unclassified",
+   "tier": "Routine",
+   "rule": "newspaper",
+   "basis": "title"
+  },
+  {
+   "id": "282feed7559d",
+   "symbol": "SUNPHARMA",
+   "ts": "2026-11-21T12:46:52+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
+   "headline": "",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=1fd338f2-022f-47dc-b7a6-504d659ec203.pdf",
+   "source": "screener_bse",
    "category": "unclassified",
    "tier": "Routine",
    "rule": "newspaper",
@@ -2398,19 +2596,6 @@
    "basis": "title"
   },
   {
-   "id": "29a03812bc36",
-   "symbol": "JKCEMENT",
-   "ts": "2026-11-20T17:03:11+05:30",
-   "title": "Disclosures under Reg. 29(2) of SEBI (SAST) Regulations, 2011 20 Nov",
-   "headline": "",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=EEFB7AAB_44EF_4B44_BF28_FD49F07BA1E8_170307.pdf",
-   "source": "screener_bse",
-   "category": "insider_trading",
-   "tier": "Note",
-   "rule": "sast_insider",
-   "basis": "title"
-  },
-  {
    "id": "449af517b962",
    "symbol": "JKCEMENT",
    "ts": "2026-11-20T17:03:11+05:30",
@@ -2418,6 +2603,19 @@
    "headline": "The Exchange has received the disclosure under Regulation 29(2) of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011 for Kalpana Singhania",
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/EEFB7AAB_44EF_4B44_BF28_FD49F07BA1E8_170307.pdf",
    "source": "bse_api",
+   "category": "insider_trading",
+   "tier": "Note",
+   "rule": "sast_insider",
+   "basis": "title"
+  },
+  {
+   "id": "29a03812bc36",
+   "symbol": "JKCEMENT",
+   "ts": "2026-11-20T17:03:11+05:30",
+   "title": "Disclosures under Reg. 29(2) of SEBI (SAST) Regulations, 2011 20 Nov",
+   "headline": "",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=EEFB7AAB_44EF_4B44_BF28_FD49F07BA1E8_170307.pdf",
+   "source": "screener_bse",
    "category": "insider_trading",
    "tier": "Note",
    "rule": "sast_insider",
@@ -2450,19 +2648,6 @@
    "basis": "pdf"
   },
   {
-   "id": "769b5ed0fefa",
-   "symbol": "MARUTI",
-   "ts": "2026-11-20T14:07:49+05:30",
-   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
-   "headline": "",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=9dd6543f-f49a-43e9-8302-d6c77668ae74.pdf",
-   "source": "screener_bse",
-   "category": "investor_meetings",
-   "tier": "Routine",
-   "rule": "investor_meet",
-   "basis": "title"
-  },
-  {
    "id": "b2480ed6d316",
    "symbol": "MARUTI",
    "ts": "2026-11-20T14:07:49+05:30",
@@ -2470,6 +2655,19 @@
    "headline": "Schedule of Investor Meeting",
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/9dd6543f-f49a-43e9-8302-d6c77668ae74.pdf",
    "source": "bse_api",
+   "category": "investor_meetings",
+   "tier": "Routine",
+   "rule": "investor_meet",
+   "basis": "title"
+  },
+  {
+   "id": "769b5ed0fefa",
+   "symbol": "MARUTI",
+   "ts": "2026-11-20T14:07:49+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
+   "headline": "",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=9dd6543f-f49a-43e9-8302-d6c77668ae74.pdf",
+   "source": "screener_bse",
    "category": "investor_meetings",
    "tier": "Routine",
    "rule": "investor_meet",
@@ -2632,19 +2830,6 @@
    "basis": "title"
   },
   {
-   "id": "748949547c02",
-   "symbol": "CHOLAFIN",
-   "ts": "2026-11-19T17:24:20+05:30",
-   "title": "Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS",
-   "headline": "",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=c24c553c-3bcb-4b69-ac1d-04da559356e7.pdf",
-   "source": "screener_bse",
-   "category": "unclassified",
-   "tier": "Routine",
-   "rule": "esop",
-   "basis": "title"
-  },
-  {
    "id": "149f9ba46bf2",
    "symbol": "CHOLAFIN",
    "ts": "2026-11-19T17:24:20+05:30",
@@ -2652,6 +2837,19 @@
    "headline": "Information on allotment of 40,239 equity shares pursuant to exercise of Employee Stock Options.",
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/c24c553c-3bcb-4b69-ac1d-04da559356e7.pdf",
    "source": "bse_api",
+   "category": "unclassified",
+   "tier": "Routine",
+   "rule": "esop",
+   "basis": "title"
+  },
+  {
+   "id": "748949547c02",
+   "symbol": "CHOLAFIN",
+   "ts": "2026-11-19T17:24:20+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS",
+   "headline": "",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=c24c553c-3bcb-4b69-ac1d-04da559356e7.pdf",
+   "source": "screener_bse",
    "category": "unclassified",
    "tier": "Routine",
    "rule": "esop",
@@ -2684,19 +2882,6 @@
    "basis": "title"
   },
   {
-   "id": "6d6012fab075",
-   "symbol": "CHOLAFIN",
-   "ts": "2026-11-18T21:06:56+05:30",
-   "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
-   "headline": "",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=97de8544-23fa-4e7e-960e-96fafe0dfa0a.pdf",
-   "source": "screener_bse",
-   "category": "unclassified",
-   "tier": "Routine",
-   "rule": "newspaper",
-   "basis": "title"
-  },
-  {
    "id": "07b3bb285d28",
    "symbol": "CHOLAFIN",
    "ts": "2026-11-18T21:06:56+05:30",
@@ -2704,6 +2889,19 @@
    "headline": "Enclosed the copy of the newspaper advertisement regarding the proposed transfer of shares to IEPFA",
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/97de8544-23fa-4e7e-960e-96fafe0dfa0a.pdf",
    "source": "bse_api",
+   "category": "unclassified",
+   "tier": "Routine",
+   "rule": "newspaper",
+   "basis": "title"
+  },
+  {
+   "id": "6d6012fab075",
+   "symbol": "CHOLAFIN",
+   "ts": "2026-11-18T21:06:56+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
+   "headline": "",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=97de8544-23fa-4e7e-960e-96fafe0dfa0a.pdf",
+   "source": "screener_bse",
    "category": "unclassified",
    "tier": "Routine",
    "rule": "newspaper",
@@ -2996,19 +3194,6 @@
    "basis": "title"
   },
   {
-   "id": "21442bb035ed",
-   "symbol": "POLYCAB",
-   "ts": "2026-11-16T17:52:59+05:30",
-   "title": "Announcement Under Regulation 30 (LODR) - Analyst(S) / Investor(S) Meet - Intimation 16 Nov",
-   "headline": "",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f81a8e9b-2133-4827-9a7e-7e82fa7ee92b.pdf",
-   "source": "screener_bse",
-   "category": "investor_meetings",
-   "tier": "Routine",
-   "rule": "investor_meet",
-   "basis": "title"
-  },
-  {
    "id": "2f81bc21bfc9",
    "symbol": "POLYCAB",
    "ts": "2026-11-16T17:52:59+05:30",
@@ -3016,6 +3201,19 @@
    "headline": "Intimation of Institutional Analyst(s)/Investor(s) meet",
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/f81a8e9b-2133-4827-9a7e-7e82fa7ee92b.pdf",
    "source": "bse_api",
+   "category": "investor_meetings",
+   "tier": "Routine",
+   "rule": "investor_meet",
+   "basis": "title"
+  },
+  {
+   "id": "21442bb035ed",
+   "symbol": "POLYCAB",
+   "ts": "2026-11-16T17:52:59+05:30",
+   "title": "Announcement Under Regulation 30 (LODR) - Analyst(S) / Investor(S) Meet - Intimation 16 Nov",
+   "headline": "",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f81a8e9b-2133-4827-9a7e-7e82fa7ee92b.pdf",
+   "source": "screener_bse",
    "category": "investor_meetings",
    "tier": "Routine",
    "rule": "investor_meet",
@@ -3100,6 +3298,19 @@
    "basis": "title"
   },
   {
+   "id": "b79c43a3e6d5",
+   "symbol": "POLYCAB",
+   "ts": "2026-11-16T11:25:15+05:30",
+   "title": "Announcement Under Regulation 30 (LODR) - Analyst(S) / Investor(S) Meet - Intimation",
+   "headline": "Intimation of Institutional Analyst(s)/Investor(s) meet",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/a5d2906c-bc39-4fc9-8d6c-821f2f1c8789.pdf",
+   "source": "bse_api",
+   "category": "investor_meetings",
+   "tier": "Routine",
+   "rule": "investor_meet",
+   "basis": "title"
+  },
+  {
    "id": "f7ba9968610e",
    "symbol": "POLYCAB",
    "ts": "2026-11-16T11:25:15+05:30",
@@ -3113,16 +3324,16 @@
    "basis": "title"
   },
   {
-   "id": "b79c43a3e6d5",
-   "symbol": "POLYCAB",
-   "ts": "2026-11-16T11:25:15+05:30",
-   "title": "Announcement Under Regulation 30 (LODR) - Analyst(S) / Investor(S) Meet - Intimation",
-   "headline": "Intimation of Institutional Analyst(s)/Investor(s) meet",
-   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/a5d2906c-bc39-4fc9-8d6c-821f2f1c8789.pdf",
+   "id": "d55f2bfeb496",
+   "symbol": "BEL",
+   "ts": "2026-11-13T18:31:02+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Award_of_Order_Receipt_of_Order",
+   "headline": "BEL receives orders worth Rs.619 Crore.",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/058857a1-31d6-4c77-b9c7-ceac39e3388c.pdf",
    "source": "bse_api",
-   "category": "investor_meetings",
-   "tier": "Routine",
-   "rule": "investor_meet",
+   "category": "press_release",
+   "tier": "Note",
+   "rule": "order_win",
    "basis": "title"
   },
   {
@@ -3137,19 +3348,6 @@
    "tier": "Routine",
    "rule": "press_release",
    "basis": "pdf"
-  },
-  {
-   "id": "d55f2bfeb496",
-   "symbol": "BEL",
-   "ts": "2026-11-13T18:31:02+05:30",
-   "title": "Announcement under Regulation 30 (LODR)-Award_of_Order_Receipt_of_Order",
-   "headline": "BEL receives orders worth Rs.619 Crore.",
-   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/058857a1-31d6-4c77-b9c7-ceac39e3388c.pdf",
-   "source": "bse_api",
-   "category": "press_release",
-   "tier": "Note",
-   "rule": "order_win",
-   "basis": "title"
   },
   {
    "id": "be9791204a11",
@@ -3579,19 +3777,6 @@
    "basis": "title"
   },
   {
-   "id": "4409221dedd1",
-   "symbol": "CHOLAFIN",
-   "ts": "2026-11-09T18:54:18+05:30",
-   "title": "Shareholder Meeting / Postal Ballot-Notice of Postal Ballot 9 Nov",
-   "headline": "",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=3ceef3ba-18f9-4d77-a990-fe2801500231.pdf",
-   "source": "screener_bse",
-   "category": "postal_ballot",
-   "tier": "Routine",
-   "rule": "voting_results",
-   "basis": "title"
-  },
-  {
    "id": "19d811cf6f7d",
    "symbol": "CHOLAFIN",
    "ts": "2026-11-09T18:54:18+05:30",
@@ -3599,6 +3784,19 @@
    "headline": "Intimation on despatch of Postal Ballot Notice to Shareholders",
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/3ceef3ba-18f9-4d77-a990-fe2801500231.pdf",
    "source": "bse_api",
+   "category": "postal_ballot",
+   "tier": "Routine",
+   "rule": "voting_results",
+   "basis": "title"
+  },
+  {
+   "id": "4409221dedd1",
+   "symbol": "CHOLAFIN",
+   "ts": "2026-11-09T18:54:18+05:30",
+   "title": "Shareholder Meeting / Postal Ballot-Notice of Postal Ballot 9 Nov",
+   "headline": "",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=3ceef3ba-18f9-4d77-a990-fe2801500231.pdf",
+   "source": "screener_bse",
    "category": "postal_ballot",
    "tier": "Routine",
    "rule": "voting_results",
@@ -3683,19 +3881,6 @@
    "basis": "title"
   },
   {
-   "id": "b57c95da654b",
-   "symbol": "BEL",
-   "ts": "2026-11-06T22:52:44+05:30",
-   "title": "Announcement under Regulation 30 (LODR)-Award_of_Order_Receipt_of_Order",
-   "headline": "",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=7d6bfc54-059c-484d-9bb9-62569c47ecc3.pdf",
-   "source": "screener_bse",
-   "category": "press_release",
-   "tier": "Routine",
-   "rule": "press_release",
-   "basis": "pdf"
-  },
-  {
    "id": "7b0a3383d068",
    "symbol": "BEL",
    "ts": "2026-11-06T22:52:44+05:30",
@@ -3707,6 +3892,19 @@
    "tier": "Note",
    "rule": "order_win",
    "basis": "title"
+  },
+  {
+   "id": "b57c95da654b",
+   "symbol": "BEL",
+   "ts": "2026-11-06T22:52:44+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Award_of_Order_Receipt_of_Order",
+   "headline": "",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=7d6bfc54-059c-484d-9bb9-62569c47ecc3.pdf",
+   "source": "screener_bse",
+   "category": "press_release",
+   "tier": "Routine",
+   "rule": "press_release",
+   "basis": "pdf"
   },
   {
    "id": "5f3778a0d19b",
@@ -3722,19 +3920,6 @@
    "basis": "title"
   },
   {
-   "id": "04db465cf5ed",
-   "symbol": "POLYCAB",
-   "ts": "2026-11-06T22:02:15+05:30",
-   "title": "Announcement Under Regulation 30 (LODR) - Analyst(S) / Investor(S) Meet - Intimation 6 Nov",
-   "headline": "",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=72c96165-b9ed-4b62-ac86-80cc440b32ff.pdf",
-   "source": "screener_bse",
-   "category": "investor_meetings",
-   "tier": "Routine",
-   "rule": "investor_meet",
-   "basis": "title"
-  },
-  {
    "id": "938b8fc73f59",
    "symbol": "POLYCAB",
    "ts": "2026-11-06T22:02:15+05:30",
@@ -3742,6 +3927,19 @@
    "headline": "Intimation of Institutional Analyst(s)/Investor(s) meet",
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/72c96165-b9ed-4b62-ac86-80cc440b32ff.pdf",
    "source": "bse_api",
+   "category": "investor_meetings",
+   "tier": "Routine",
+   "rule": "investor_meet",
+   "basis": "title"
+  },
+  {
+   "id": "04db465cf5ed",
+   "symbol": "POLYCAB",
+   "ts": "2026-11-06T22:02:15+05:30",
+   "title": "Announcement Under Regulation 30 (LODR) - Analyst(S) / Investor(S) Meet - Intimation 6 Nov",
+   "headline": "",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=72c96165-b9ed-4b62-ac86-80cc440b32ff.pdf",
+   "source": "screener_bse",
    "category": "investor_meetings",
    "tier": "Routine",
    "rule": "investor_meet",
@@ -3922,19 +4120,6 @@
    "basis": "title"
   },
   {
-   "id": "3c07582082a2",
-   "symbol": "BEL",
-   "ts": "2026-11-06T15:01:38+05:30",
-   "title": "Announcement under Regulation 30 (LODR)-Earnings Call Transcript 6 Nov",
-   "headline": "",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ae1ae7ce-d870-47a4-900c-c087a6e84e65.pdf",
-   "source": "screener_bse",
-   "category": "earnings_call",
-   "tier": "Note",
-   "rule": "transcript_first",
-   "basis": "title"
-  },
-  {
    "id": "ef3434b18f2d",
    "symbol": "BEL",
    "ts": "2026-11-06T15:01:38+05:30",
@@ -3942,6 +4127,19 @@
    "headline": "Earning Call Transcript.",
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/ae1ae7ce-d870-47a4-900c-c087a6e84e65.pdf",
    "source": "bse_api",
+   "category": "earnings_call",
+   "tier": "Note",
+   "rule": "transcript_first",
+   "basis": "title"
+  },
+  {
+   "id": "3c07582082a2",
+   "symbol": "BEL",
+   "ts": "2026-11-06T15:01:38+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Earnings Call Transcript 6 Nov",
+   "headline": "",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ae1ae7ce-d870-47a4-900c-c087a6e84e65.pdf",
+   "source": "screener_bse",
    "category": "earnings_call",
    "tier": "Note",
    "rule": "transcript_first",
@@ -4389,44 +4587,8 @@
     "filing_url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/36424e2a-ee66-49c2-ab23-71d869f6ec35.pdf",
     "screener_url": "https://www.screener.in/company/SAFARI/consolidated/",
     "filing_check": {
-     "status": "matched",
-     "lines": {
-      "revenue": {
-       "filing": 582.2,
-       "screener": 582.0,
-       "match": true,
-       "quote": "1 Revenue from operations 579.83 586,77 532.80 1,166.60 1,060.14 2,042.54 582,22 588.58 533.55 1,170,80 1,061.38 2,047.02",
-       "page": 3
-      },
-      "pbt": {
-       "filing": 45.7,
-       "screener": 46.0,
-       "match": true,
-       "quote": "5 Profit before (3-4) 22.20 37.68 42.43 59.88 94.39 161.90 45.67 61.05 60.13 106.72 125.57 216.34",
-       "page": 3
-      },
-      "pat": {
-       "filing": 36.9,
-       "screener": 37.0,
-       "match": true,
-       "quote": "7 Profit for the period (5-6) 17.55 28.87 32.71 46.42 72.40 124.78 36.93 47.75 46.94 84.68 97.43 167.76",
-       "page": 3
-      },
-      "ebitda": {
-       "filing": 52.5,
-       "screener": 60.0,
-       "match": false,
-       "quote": "PBT + finance costs + depreciation - other income, each verified in the filing",
-       "page": 3,
-       "derived": true
-      }
-     },
-     "unit": "(\" in Crore, ucept earnlnas aer share)",
-     "pages": [
-      3,
-      6
-     ],
-     "checked": 3
+     "status": "screener_only",
+     "reason": "older than 30 days: not checked against the filing"
     },
     "why_act": [
      "thesis breach",
@@ -4563,12 +4725,8 @@
     "filing_url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/d7da0864-7680-438c-8753-f5e5b713c279.pdf",
     "screener_url": "https://www.screener.in/company/CAMPUS/",
     "filing_check": {
-     "status": "fallback",
-     "reason": "the filing's text couldn't be read reliably (scanned/OCR)",
-     "pages": [
-      2,
-      3
-     ]
+     "status": "screener_only",
+     "reason": "older than 30 days: not checked against the filing"
     },
     "why_act": []
    }
@@ -4652,19 +4810,6 @@
    "basis": "title"
   },
   {
-   "id": "bcc40f7c1fd4",
-   "symbol": "CHOLAFIN",
-   "ts": "2026-11-04T18:41:46+05:30",
-   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
-   "headline": "",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=fac6e26a-3d87-457c-9832-84a2228e0a01.pdf",
-   "source": "screener_bse",
-   "category": "investor_meetings",
-   "tier": "Routine",
-   "rule": "investor_meet",
-   "basis": "title"
-  },
-  {
    "id": "5c48bae0e74f",
    "symbol": "CHOLAFIN",
    "ts": "2026-11-04T18:41:46+05:30",
@@ -4672,6 +4817,19 @@
    "headline": "Upload of Earnings Call Transcript in the Company''s website.",
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/fac6e26a-3d87-457c-9832-84a2228e0a01.pdf",
    "source": "bse_api",
+   "category": "investor_meetings",
+   "tier": "Routine",
+   "rule": "investor_meet",
+   "basis": "title"
+  },
+  {
+   "id": "bcc40f7c1fd4",
+   "symbol": "CHOLAFIN",
+   "ts": "2026-11-04T18:41:46+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
+   "headline": "",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=fac6e26a-3d87-457c-9832-84a2228e0a01.pdf",
+   "source": "screener_bse",
    "category": "investor_meetings",
    "tier": "Routine",
    "rule": "investor_meet",
@@ -4957,19 +5115,6 @@
    "basis": "title"
   },
   {
-   "id": "3bd42a75bc23",
-   "symbol": "BEL",
-   "ts": "2026-11-03T21:54:24+05:30",
-   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
-   "headline": "",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=36a2e0d5-579c-4743-a7f8-01af0e2358fc.pdf",
-   "source": "screener_bse",
-   "category": "investor_meetings",
-   "tier": "Routine",
-   "rule": "investor_meet",
-   "basis": "title"
-  },
-  {
    "id": "fcfa215db512",
    "symbol": "BEL",
    "ts": "2026-11-03T21:54:24+05:30",
@@ -4980,6 +5125,19 @@
    "category": "earnings_call",
    "tier": "Routine",
    "rule": "call_recording",
+   "basis": "title"
+  },
+  {
+   "id": "3bd42a75bc23",
+   "symbol": "BEL",
+   "ts": "2026-11-03T21:54:24+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
+   "headline": "",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=36a2e0d5-579c-4743-a7f8-01af0e2358fc.pdf",
+   "source": "screener_bse",
+   "category": "investor_meetings",
+   "tier": "Routine",
+   "rule": "investor_meet",
    "basis": "title"
   },
   {
@@ -5363,19 +5521,6 @@
    }
   },
   {
-   "id": "25c9d1e5d4e1",
-   "symbol": "BEL",
-   "ts": "2026-10-31T20:52:38+05:30",
-   "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication 31 Oct",
-   "headline": "",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=af770a50-f6ba-43c7-ad2e-a1e315d82f0a.pdf",
-   "source": "screener_bse",
-   "category": "unclassified",
-   "tier": "Routine",
-   "rule": "newspaper",
-   "basis": "title"
-  },
-  {
    "id": "fee99fab7cde",
    "symbol": "BEL",
    "ts": "2026-10-31T20:52:38+05:30",
@@ -5383,6 +5528,19 @@
    "headline": "Copy of Newspaper Publication.",
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/af770a50-f6ba-43c7-ad2e-a1e315d82f0a.pdf",
    "source": "bse_api",
+   "category": "unclassified",
+   "tier": "Routine",
+   "rule": "newspaper",
+   "basis": "title"
+  },
+  {
+   "id": "25c9d1e5d4e1",
+   "symbol": "BEL",
+   "ts": "2026-10-31T20:52:38+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication 31 Oct",
+   "headline": "",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=af770a50-f6ba-43c7-ad2e-a1e315d82f0a.pdf",
+   "source": "screener_bse",
    "category": "unclassified",
    "tier": "Routine",
    "rule": "newspaper",
@@ -14694,12 +14852,7 @@
    "category": "management_change",
    "tier": "Note",
    "rule": "mgmt_other",
-   "basis": "pdf",
-   "card": {
-    "type": "management",
-    "people": [],
-    "dropped": 1
-   }
+   "basis": "pdf"
   },
   {
    "id": "8d00d4989133",
@@ -14725,23 +14878,7 @@
    "category": "management_change",
    "tier": "Note",
    "rule": "mgmt_other",
-   "basis": "title",
-   "card": {
-    "type": "management",
-    "people": [
-     {
-      "name": "Shri Diteep Choksi",
-      "role": "Independent Director",
-      "change": "left",
-      "effective_date": "August 7, 2026",
-      "evidence": "he ceased to be an lndependent Director of the Company with eifect from today, i.e., August 7,2026.",
-      "tenure": "compteted his second term as an lndependent Directoi",
-      "bio": null,
-      "tenure_years": null
-     }
-    ],
-    "dropped": 0
-   }
+   "basis": "title"
   },
   {
    "id": "aae42737a763",
@@ -15085,32 +15222,7 @@
    "category": "management_change",
    "tier": "Note",
    "rule": "mgmt_other",
-   "basis": "title",
-   "card": {
-    "type": "management",
-    "people": [
-     {
-      "name": "Ratul Neogi",
-      "role": "Head – Internal Audit",
-      "change": "left",
-      "effective_date": "31st August 2026",
-      "evidence": "Mr. Ratul Neogi, Head – Internal Audit, will retire upon attaining superannuation with effect from 1st September 2026.",
-      "tenure": null,
-      "bio": null,
-      "tenure_years": null
-     },
-     {
-      "name": "Varsha Agarwal",
-      "role": "Head of Internal Audit",
-      "change": "joined",
-      "effective_date": "1st September 2026",
-      "evidence": "Ms. Varsha Agarwal has been appointed to head the Internal Audit function of the Company in place of Mr. Neogi.",
-      "tenure": "Term: Not Applicable",
-      "bio": "Ms. Varsha Agarwal is currently heading the Internal Financial Controls (IFC) function of the Company."
-     }
-    ],
-    "dropped": 0
-   }
+   "basis": "title"
   },
   {
    "id": "c46059d70322",
@@ -25492,16 +25604,6 @@
  "moves": {
   "RELIANCE": [
    {
-    "date": "2026-07-27",
-    "close": 1280.0,
-    "pct": 0.16,
-    "volx": 0.56,
-    "filings": [
-     "0d0bfd7ffcb6"
-    ],
-    "explained": false
-   },
-   {
     "date": "2026-07-28",
     "close": 1267.7,
     "pct": -0.96,
@@ -26386,26 +26488,22 @@
    },
    {
     "date": "2026-12-04",
-    "close": NaN,
-    "pct": NaN,
+    "close": 1341.6,
+    "pct": 0.44,
     "volx": 0.98,
+    "filings": [],
+    "explained": false
+   },
+   {
+    "date": "2026-12-07",
+    "close": 1339.0,
+    "pct": -0.19,
+    "volx": 1.1,
     "filings": [],
     "explained": false
    }
   ],
   "HDFCBANK": [
-   {
-    "date": "2026-07-27",
-    "close": 739.55,
-    "pct": -0.44,
-    "volx": 0.87,
-    "filings": [
-     "d23447970bd2",
-     "0a3c9354c098",
-     "d1d04aa51b3a"
-    ],
-    "explained": true
-   },
    {
     "date": "2026-07-28",
     "close": 735.4,
@@ -27290,24 +27388,24 @@
    },
    {
     "date": "2026-12-04",
-    "close": NaN,
-    "pct": NaN,
+    "close": 862.1,
+    "pct": 0.01,
     "volx": 0.7,
     "filings": [],
     "explained": false
+   },
+   {
+    "date": "2026-12-07",
+    "close": 869.0,
+    "pct": 0.8,
+    "volx": 0.38,
+    "filings": [
+     "c549e550ccfd"
+    ],
+    "explained": true
    }
   ],
   "TCS": [
-   {
-    "date": "2026-07-27",
-    "close": 2295.6,
-    "pct": 1.83,
-    "volx": 0.83,
-    "filings": [
-     "894600855a27"
-    ],
-    "explained": false
-   },
    {
     "date": "2026-07-28",
     "close": 2398.0,
@@ -28183,9 +28281,19 @@
    },
    {
     "date": "2026-12-04",
-    "close": NaN,
-    "pct": NaN,
+    "close": 2546.0,
+    "pct": 1.84,
     "volx": 1.02,
+    "filings": [
+     "290ed9a040aa"
+    ],
+    "explained": false
+   },
+   {
+    "date": "2026-12-07",
+    "close": 2664.6,
+    "pct": 4.66,
+    "volx": 1.72,
     "filings": [
      "290ed9a040aa"
     ],
@@ -28193,17 +28301,6 @@
    }
   ],
   "SUNPHARMA": [
-   {
-    "date": "2026-07-27",
-    "close": 1973.7,
-    "pct": 1.68,
-    "volx": 2.72,
-    "filings": [
-     "efc2766b1072",
-     "fe9137ab5af2"
-    ],
-    "explained": true
-   },
    {
     "date": "2026-07-28",
     "close": 1976.7,
@@ -29008,10 +29105,10 @@
     "pct": -1.32,
     "volx": 0.67,
     "filings": [
-     "282feed7559d",
      "0f35c5f42dbb",
-     "6b5480f3f657",
-     "cbc540381cc8"
+     "282feed7559d",
+     "cbc540381cc8",
+     "6b5480f3f657"
     ],
     "explained": false
    },
@@ -29021,8 +29118,8 @@
     "pct": 2.2,
     "volx": 1.0,
     "filings": [
-     "6b5480f3f657",
-     "cbc540381cc8"
+     "cbc540381cc8",
+     "6b5480f3f657"
     ],
     "explained": false
    },
@@ -29032,8 +29129,8 @@
     "pct": 0.77,
     "volx": 0.96,
     "filings": [
-     "0951770ed8ed",
-     "2974514b452e"
+     "2974514b452e",
+     "0951770ed8ed"
     ],
     "explained": true
    },
@@ -29043,8 +29140,8 @@
     "pct": -0.82,
     "volx": 0.67,
     "filings": [
-     "0951770ed8ed",
-     "2974514b452e"
+     "2974514b452e",
+     "0951770ed8ed"
     ],
     "explained": true
    },
@@ -29062,8 +29159,8 @@
     "pct": -2.87,
     "volx": 0.89,
     "filings": [
-     "4f5c11afb454",
-     "722991124454"
+     "722991124454",
+     "4f5c11afb454"
     ],
     "explained": true
    },
@@ -29073,10 +29170,10 @@
     "pct": -0.94,
     "volx": 0.81,
     "filings": [
-     "4f5c11afb454",
      "722991124454",
-     "d000210f58b9",
-     "43c445b93263"
+     "4f5c11afb454",
+     "43c445b93263",
+     "d000210f58b9"
     ],
     "explained": true
    },
@@ -29086,31 +29183,29 @@
     "pct": 0.26,
     "volx": 0.62,
     "filings": [
-     "d000210f58b9",
-     "43c445b93263"
+     "43c445b93263",
+     "d000210f58b9"
     ],
     "explained": false
    },
    {
     "date": "2026-12-04",
-    "close": NaN,
-    "pct": NaN,
+    "close": 1872.4,
+    "pct": -1.48,
     "volx": 0.69,
+    "filings": [],
+    "explained": false
+   },
+   {
+    "date": "2026-12-07",
+    "close": 1915.0,
+    "pct": 2.28,
+    "volx": 0.79,
     "filings": [],
     "explained": false
    }
   ],
   "ASIANPAINT": [
-   {
-    "date": "2026-07-27",
-    "close": 2710.2,
-    "pct": 2.74,
-    "volx": 0.67,
-    "filings": [
-     "70176227e18e"
-    ],
-    "explained": false
-   },
    {
     "date": "2026-07-28",
     "close": 2736.2,
@@ -29926,8 +30021,8 @@
     "filings": [
      "648e1cff0482",
      "5b4dfd83734d",
-     "94b3bc71d107",
-     "7685826b4151"
+     "7685826b4151",
+     "94b3bc71d107"
     ],
     "explained": false
    },
@@ -29937,12 +30032,12 @@
     "pct": 1.58,
     "volx": 0.67,
     "filings": [
-     "94b3bc71d107",
      "7685826b4151",
-     "2501acf0247c",
+     "94b3bc71d107",
      "71163cc44066",
-     "d3d5ec489570",
-     "6257840769b0"
+     "2501acf0247c",
+     "6257840769b0",
+     "d3d5ec489570"
     ],
     "explained": false
    },
@@ -29952,10 +30047,10 @@
     "pct": -2.98,
     "volx": 0.83,
     "filings": [
-     "f58fb3d49637",
      "56e8512b202d",
-     "d3d5ec489570",
-     "6257840769b0"
+     "f58fb3d49637",
+     "6257840769b0",
+     "d3d5ec489570"
     ],
     "explained": true
    },
@@ -29965,10 +30060,10 @@
     "pct": -0.41,
     "volx": 0.47,
     "filings": [
-     "f58fb3d49637",
      "56e8512b202d",
-     "3dc4b2579f3f",
-     "1f02bf785725"
+     "f58fb3d49637",
+     "1f02bf785725",
+     "3dc4b2579f3f"
     ],
     "explained": true
    },
@@ -29978,8 +30073,8 @@
     "pct": 0.53,
     "volx": 3.0,
     "filings": [
-     "3dc4b2579f3f",
-     "1f02bf785725"
+     "1f02bf785725",
+     "3dc4b2579f3f"
     ],
     "explained": false
    },
@@ -30009,25 +30104,24 @@
    },
    {
     "date": "2026-12-04",
-    "close": NaN,
-    "pct": NaN,
+    "close": 2576.3,
+    "pct": -0.41,
     "volx": 0.49,
     "filings": [],
     "explained": false
+   },
+   {
+    "date": "2026-12-07",
+    "close": 2553.0,
+    "pct": -0.9,
+    "volx": 0.29,
+    "filings": [
+     "d903d74f2653"
+    ],
+    "explained": true
    }
   ],
   "DIXON": [
-   {
-    "date": "2026-07-27",
-    "close": 13810.0,
-    "pct": -0.26,
-    "volx": 0.3,
-    "filings": [
-     "7aa4a1b9cc5e",
-     "6cfaf6e13a16"
-    ],
-    "explained": false
-   },
    {
     "date": "2026-07-28",
     "close": 13903.0,
@@ -30899,8 +30993,8 @@
     "filings": [
      "5b9d91a76e6e",
      "89e1afa03fcc",
-     "6273a497ea3e",
-     "05709a698163"
+     "05709a698163",
+     "6273a497ea3e"
     ],
     "explained": false
    },
@@ -30910,10 +31004,10 @@
     "pct": 3.3,
     "volx": 1.05,
     "filings": [
-     "6273a497ea3e",
      "05709a698163",
-     "8c286bd909c8",
-     "ba10789f6f4d"
+     "6273a497ea3e",
+     "ba10789f6f4d",
+     "8c286bd909c8"
     ],
     "explained": false
    },
@@ -30923,10 +31017,10 @@
     "pct": -0.68,
     "volx": 0.52,
     "filings": [
-     "8c286bd909c8",
      "ba10789f6f4d",
-     "e3a03d60a7df",
-     "ecaff034911c"
+     "8c286bd909c8",
+     "ecaff034911c",
+     "e3a03d60a7df"
     ],
     "explained": false
    },
@@ -30936,8 +31030,8 @@
     "pct": 1.92,
     "volx": 0.69,
     "filings": [
-     "a6a2e3d65ffa",
-     "d8b173a83c64"
+     "d8b173a83c64",
+     "a6a2e3d65ffa"
     ],
     "explained": false
    },
@@ -30947,8 +31041,8 @@
     "pct": -0.85,
     "volx": 0.45,
     "filings": [
-     "a6a2e3d65ffa",
-     "d8b173a83c64"
+     "d8b173a83c64",
+     "a6a2e3d65ffa"
     ],
     "explained": false
    },
@@ -30962,26 +31056,30 @@
    },
    {
     "date": "2026-12-04",
-    "close": NaN,
-    "pct": NaN,
+    "close": 12785.0,
+    "pct": -3.14,
     "volx": 2.12,
     "filings": [
+     "64f7388c054c",
      "5270248730e8"
+    ],
+    "explained": false
+   },
+   {
+    "date": "2026-12-07",
+    "close": NaN,
+    "pct": NaN,
+    "volx": 2.14,
+    "filings": [
+     "64f7388c054c",
+     "5270248730e8",
+     "db257938a49c",
+     "1e35948700ec"
     ],
     "explained": false
    }
   ],
   "POLYCAB": [
-   {
-    "date": "2026-07-27",
-    "close": 9010.0,
-    "pct": 1.15,
-    "volx": 0.54,
-    "filings": [
-     "deede2779559"
-    ],
-    "explained": false
-   },
    {
     "date": "2026-07-28",
     "close": 9121.5,
@@ -31684,8 +31782,8 @@
     "pct": 0.28,
     "volx": 1.0,
     "filings": [
-     "04db465cf5ed",
-     "938b8fc73f59"
+     "938b8fc73f59",
+     "04db465cf5ed"
     ],
     "explained": false
    },
@@ -31695,8 +31793,8 @@
     "pct": -0.49,
     "volx": 0.55,
     "filings": [
-     "04db465cf5ed",
-     "938b8fc73f59"
+     "938b8fc73f59",
+     "04db465cf5ed"
     ],
     "explained": false
    },
@@ -31730,10 +31828,10 @@
     "pct": 0.65,
     "volx": 0.58,
     "filings": [
-     "f7ba9968610e",
      "b79c43a3e6d5",
-     "21442bb035ed",
-     "2f81bc21bfc9"
+     "f7ba9968610e",
+     "2f81bc21bfc9",
+     "21442bb035ed"
     ],
     "explained": false
    },
@@ -31743,10 +31841,10 @@
     "pct": -3.19,
     "volx": 1.64,
     "filings": [
-     "f7ba9968610e",
      "b79c43a3e6d5",
-     "21442bb035ed",
-     "2f81bc21bfc9"
+     "f7ba9968610e",
+     "2f81bc21bfc9",
+     "21442bb035ed"
     ],
     "explained": false
    },
@@ -31788,8 +31886,8 @@
     "pct": -0.69,
     "volx": 1.4,
     "filings": [
-     "17fcb8e7a373",
-     "9a9537b992ac"
+     "9a9537b992ac",
+     "17fcb8e7a373"
     ],
     "explained": false
    },
@@ -31831,8 +31929,8 @@
     "pct": -0.45,
     "volx": 0.62,
     "filings": [
-     "b3af94c7f1ac",
-     "4ae22c9bbfdf"
+     "4ae22c9bbfdf",
+     "b3af94c7f1ac"
     ],
     "explained": false
    },
@@ -31842,29 +31940,32 @@
     "pct": -0.42,
     "volx": 0.66,
     "filings": [
-     "b3af94c7f1ac",
-     "4ae22c9bbfdf"
+     "4ae22c9bbfdf",
+     "b3af94c7f1ac"
     ],
     "explained": false
    },
    {
     "date": "2026-12-04",
-    "close": NaN,
-    "pct": NaN,
+    "close": 7349.0,
+    "pct": -2.18,
     "volx": 1.04,
     "filings": [],
+    "explained": false
+   },
+   {
+    "date": "2026-12-07",
+    "close": 7309.0,
+    "pct": -0.54,
+    "volx": 0.67,
+    "filings": [
+     "df4a23e8e7e4",
+     "bcebb44d8aa1"
+    ],
     "explained": false
    }
   ],
   "PERSISTENT": [
-   {
-    "date": "2026-07-27",
-    "close": 5268.2,
-    "pct": 1.3,
-    "volx": 0.51,
-    "filings": [],
-    "explained": false
-   },
    {
     "date": "2026-07-28",
     "close": 5428.4,
@@ -32798,8 +32899,8 @@
     "pct": -2.35,
     "volx": 0.69,
     "filings": [
-     "52433b78496f",
-     "e77e08a48287"
+     "e77e08a48287",
+     "52433b78496f"
     ],
     "explained": false
    },
@@ -32809,10 +32910,10 @@
     "pct": -1.7,
     "volx": 0.59,
     "filings": [
-     "52433b78496f",
      "e77e08a48287",
-     "b6130ddcf85d",
-     "a9a8a6852a74"
+     "52433b78496f",
+     "a9a8a6852a74",
+     "b6130ddcf85d"
     ],
     "explained": false
    },
@@ -32822,38 +32923,43 @@
     "pct": -0.57,
     "volx": 0.39,
     "filings": [
-     "b6130ddcf85d",
      "a9a8a6852a74",
-     "a1f8a69efb0b",
-     "57202f29a5fe"
+     "b6130ddcf85d",
+     "57202f29a5fe",
+     "a1f8a69efb0b"
     ],
     "explained": false
    },
    {
     "date": "2026-12-04",
-    "close": NaN,
-    "pct": NaN,
+    "close": 6160.0,
+    "pct": 0.2,
     "volx": 0.49,
     "filings": [
-     "a1f8a69efb0b",
      "57202f29a5fe",
+     "a1f8a69efb0b",
+     "2dc034ffbf50",
      "737872cd9301",
+     "b80589e6ce7a",
+     "ff78f36f15b1"
+    ],
+    "explained": false
+   },
+   {
+    "date": "2026-12-07",
+    "close": 6401.0,
+    "pct": 3.91,
+    "volx": 1.75,
+    "filings": [
+     "2dc034ffbf50",
+     "737872cd9301",
+     "b80589e6ce7a",
      "ff78f36f15b1"
     ],
     "explained": false
    }
   ],
   "DEEPAKNTR": [
-   {
-    "date": "2026-07-27",
-    "close": 1678.9,
-    "pct": 1.78,
-    "volx": 0.48,
-    "filings": [
-     "b254e2cfdc12"
-    ],
-    "explained": false
-   },
    {
     "date": "2026-07-28",
     "close": 1651.3,
@@ -33658,9 +33764,19 @@
    },
    {
     "date": "2026-12-04",
-    "close": NaN,
-    "pct": NaN,
+    "close": 1596.4,
+    "pct": 0.17,
     "volx": 0.99,
+    "filings": [
+     "d1ba8b9c2fe1"
+    ],
+    "explained": true
+   },
+   {
+    "date": "2026-12-07",
+    "close": 1613.6,
+    "pct": 1.08,
+    "volx": 0.88,
     "filings": [
      "d1ba8b9c2fe1"
     ],
@@ -33668,16 +33784,6 @@
    }
   ],
   "CAMPUS": [
-   {
-    "date": "2026-07-27",
-    "close": 219.44,
-    "pct": 1.33,
-    "volx": 0.14,
-    "filings": [
-     "070ed68a7e50"
-    ],
-    "explained": false
-   },
    {
     "date": "2026-07-28",
     "close": 216.36,
@@ -34516,28 +34622,27 @@
    },
    {
     "date": "2026-12-04",
-    "close": NaN,
-    "pct": NaN,
+    "close": 203.56,
+    "pct": -0.7,
     "volx": 0.41,
     "filings": [
      "9b1cb86dcb12",
      "e13d51a79325"
     ],
     "explained": false
+   },
+   {
+    "date": "2026-12-07",
+    "close": 205.03,
+    "pct": 0.72,
+    "volx": 0.56,
+    "filings": [
+     "e13d51a79325"
+    ],
+    "explained": false
    }
   ],
   "BEL": [
-   {
-    "date": "2026-07-27",
-    "close": 407.15,
-    "pct": 0.53,
-    "volx": 0.96,
-    "filings": [
-     "796936c0d1f6",
-     "d285612c76d6"
-    ],
-    "explained": false
-   },
    {
     "date": "2026-07-28",
     "close": 389.0,
@@ -35172,8 +35277,8 @@
     "volx": 1.37,
     "filings": [
      "874b25cca4d4",
-     "25c9d1e5d4e1",
-     "fee99fab7cde"
+     "fee99fab7cde",
+     "25c9d1e5d4e1"
     ],
     "explained": true
    },
@@ -35183,8 +35288,8 @@
     "pct": 0.96,
     "volx": 1.09,
     "filings": [
-     "3bd42a75bc23",
-     "fcfa215db512"
+     "fcfa215db512",
+     "3bd42a75bc23"
     ],
     "explained": false
    },
@@ -35194,8 +35299,8 @@
     "pct": 4.71,
     "volx": 2.27,
     "filings": [
-     "3bd42a75bc23",
-     "fcfa215db512"
+     "fcfa215db512",
+     "3bd42a75bc23"
     ],
     "explained": false
    },
@@ -35213,8 +35318,8 @@
     "pct": 0.23,
     "volx": 0.79,
     "filings": [
-     "3c07582082a2",
      "ef3434b18f2d",
+     "3c07582082a2",
      "7b0a3383d068",
      "b57c95da654b"
     ],
@@ -35226,8 +35331,8 @@
     "pct": -0.37,
     "volx": 0.84,
     "filings": [
-     "3c07582082a2",
      "ef3434b18f2d",
+     "3c07582082a2",
      "7b0a3383d068",
      "b57c95da654b"
     ],
@@ -35369,22 +35474,22 @@
    },
    {
     "date": "2026-12-04",
-    "close": NaN,
-    "pct": NaN,
+    "close": 420.55,
+    "pct": -0.86,
     "volx": 0.51,
+    "filings": [],
+    "explained": false
+   },
+   {
+    "date": "2026-12-07",
+    "close": 420.9,
+    "pct": 0.08,
+    "volx": 0.52,
     "filings": [],
     "explained": false
    }
   ],
   "LUPIN": [
-   {
-    "date": "2026-07-27",
-    "close": 2410.0,
-    "pct": 1.67,
-    "volx": 1.42,
-    "filings": [],
-    "explained": false
-   },
    {
     "date": "2026-07-28",
     "close": 2395.8,
@@ -36269,32 +36374,32 @@
     "pct": -0.97,
     "volx": 1.35,
     "filings": [
-     "4c5c900872fb",
-     "923aac5f5339"
+     "923aac5f5339",
+     "4c5c900872fb"
     ],
     "explained": false
    },
    {
     "date": "2026-12-04",
-    "close": NaN,
-    "pct": NaN,
+    "close": 2087.0,
+    "pct": -1.36,
     "volx": 0.71,
     "filings": [
-     "4c5c900872fb",
-     "923aac5f5339"
+     "923aac5f5339",
+     "4c5c900872fb"
     ],
+    "explained": false
+   },
+   {
+    "date": "2026-12-07",
+    "close": NaN,
+    "pct": NaN,
+    "volx": 0.45,
+    "filings": [],
     "explained": false
    }
   ],
   "CHOLAFIN": [
-   {
-    "date": "2026-07-27",
-    "close": 1785.2,
-    "pct": 3.53,
-    "volx": 1.35,
-    "filings": [],
-    "explained": false
-   },
    {
     "date": "2026-07-28",
     "close": 1753.0,
@@ -36935,8 +37040,8 @@
      "9e6f08419ac8",
      "b0b5a4abd50e",
      "32f6b51f0a95",
-     "bcc40f7c1fd4",
-     "5c48bae0e74f"
+     "5c48bae0e74f",
+     "bcc40f7c1fd4"
     ],
     "explained": false
    },
@@ -36946,8 +37051,8 @@
     "pct": 6.15,
     "volx": 2.02,
     "filings": [
-     "bcc40f7c1fd4",
-     "5c48bae0e74f"
+     "5c48bae0e74f",
+     "bcc40f7c1fd4"
     ],
     "explained": false
    },
@@ -36965,8 +37070,8 @@
     "pct": 0.32,
     "volx": 0.29,
     "filings": [
-     "4409221dedd1",
-     "19d811cf6f7d"
+     "19d811cf6f7d",
+     "4409221dedd1"
     ],
     "explained": false
    },
@@ -36976,8 +37081,8 @@
     "pct": 1.34,
     "volx": 1.1,
     "filings": [
-     "4409221dedd1",
-     "19d811cf6f7d"
+     "19d811cf6f7d",
+     "4409221dedd1"
     ],
     "explained": false
    },
@@ -37019,8 +37124,8 @@
     "pct": -0.51,
     "volx": 0.6,
     "filings": [
-     "6d6012fab075",
-     "07b3bb285d28"
+     "07b3bb285d28",
+     "6d6012fab075"
     ],
     "explained": false
    },
@@ -37030,10 +37135,10 @@
     "pct": 0.0,
     "volx": 0.68,
     "filings": [
-     "6d6012fab075",
      "07b3bb285d28",
-     "748949547c02",
-     "149f9ba46bf2"
+     "6d6012fab075",
+     "149f9ba46bf2",
+     "748949547c02"
     ],
     "explained": false
    },
@@ -37043,8 +37148,8 @@
     "pct": -0.02,
     "volx": 0.77,
     "filings": [
-     "748949547c02",
-     "149f9ba46bf2"
+     "149f9ba46bf2",
+     "748949547c02"
     ],
     "explained": false
    },
@@ -37117,24 +37222,22 @@
    },
    {
     "date": "2026-12-04",
+    "close": 1732.7,
+    "pct": -2.38,
+    "volx": 1.33,
+    "filings": [],
+    "explained": false
+   },
+   {
+    "date": "2026-12-07",
     "close": NaN,
     "pct": NaN,
-    "volx": 1.33,
+    "volx": 0.85,
     "filings": [],
     "explained": false
    }
   ],
   "MARUTI": [
-   {
-    "date": "2026-07-27",
-    "close": 13730.0,
-    "pct": 2.14,
-    "volx": 0.62,
-    "filings": [
-     "99b32e64134b"
-    ],
-    "explained": false
-   },
    {
     "date": "2026-07-28",
     "close": 13802.0,
@@ -37937,8 +38040,8 @@
     "filings": [
      "2137344a76cf",
      "24d04a9ef293",
-     "769b5ed0fefa",
-     "b2480ed6d316"
+     "b2480ed6d316",
+     "769b5ed0fefa"
     ],
     "explained": true
    },
@@ -37948,10 +38051,10 @@
     "pct": -0.01,
     "volx": 1.83,
     "filings": [
-     "769b5ed0fefa",
      "b2480ed6d316",
-     "c5bc054ce90e",
-     "3f5b00e25ab8"
+     "769b5ed0fefa",
+     "3f5b00e25ab8",
+     "c5bc054ce90e"
     ],
     "explained": false
    },
@@ -37961,8 +38064,8 @@
     "pct": 1.36,
     "volx": 1.0,
     "filings": [
-     "65400add53aa",
-     "8b20b1af7bc8"
+     "8b20b1af7bc8",
+     "65400add53aa"
     ],
     "explained": false
    },
@@ -37972,8 +38075,8 @@
     "pct": -1.3,
     "volx": 0.61,
     "filings": [
-     "65400add53aa",
-     "8b20b1af7bc8"
+     "8b20b1af7bc8",
+     "65400add53aa"
     ],
     "explained": false
    },
@@ -37999,10 +38102,10 @@
     "pct": -2.02,
     "volx": 0.86,
     "filings": [
-     "be7412b782e3",
      "23125cf321be",
-     "b46816fe7e4f",
-     "755ea92c2880"
+     "be7412b782e3",
+     "755ea92c2880",
+     "b46816fe7e4f"
     ],
     "explained": false
    },
@@ -38012,10 +38115,10 @@
     "pct": 0.29,
     "volx": 0.62,
     "filings": [
-     "be7412b782e3",
      "23125cf321be",
-     "b46816fe7e4f",
-     "755ea92c2880"
+     "be7412b782e3",
+     "755ea92c2880",
+     "b46816fe7e4f"
     ],
     "explained": false
    },
@@ -38029,22 +38132,22 @@
    },
    {
     "date": "2026-12-04",
-    "close": NaN,
-    "pct": NaN,
+    "close": 13521.0,
+    "pct": -0.51,
     "volx": 0.43,
+    "filings": [],
+    "explained": false
+   },
+   {
+    "date": "2026-12-07",
+    "close": 13591.0,
+    "pct": 0.52,
+    "volx": 0.32,
     "filings": [],
     "explained": false
    }
   ],
   "TRENT": [
-   {
-    "date": "2026-07-27",
-    "close": 2938.3,
-    "pct": 1.65,
-    "volx": 0.5,
-    "filings": [],
-    "explained": false
-   },
    {
     "date": "2026-07-28",
     "close": 2930.7,
@@ -38881,24 +38984,26 @@
    },
    {
     "date": "2026-12-04",
-    "close": NaN,
-    "pct": NaN,
+    "close": 3354.3,
+    "pct": -2.63,
     "volx": 0.89,
     "filings": [
      "7aed1e031b64"
     ],
     "explained": false
+   },
+   {
+    "date": "2026-12-07",
+    "close": 3321.1,
+    "pct": -0.99,
+    "volx": 0.58,
+    "filings": [
+     "2a4e6f5c1281"
+    ],
+    "explained": false
    }
   ],
   "JKCEMENT": [
-   {
-    "date": "2026-07-27",
-    "close": 5730.0,
-    "pct": 1.43,
-    "volx": 0.4,
-    "filings": [],
-    "explained": false
-   },
    {
     "date": "2026-07-28",
     "close": 5642.5,
@@ -39624,8 +39729,8 @@
     "filings": [
      "c5a929211973",
      "8879c6d8479d",
-     "29a03812bc36",
-     "449af517b962"
+     "449af517b962",
+     "29a03812bc36"
     ],
     "explained": true
    },
@@ -39635,10 +39740,10 @@
     "pct": 0.01,
     "volx": 0.6,
     "filings": [
-     "29a03812bc36",
      "449af517b962",
-     "07fbe4de86d8",
-     "e7199fa40557"
+     "29a03812bc36",
+     "e7199fa40557",
+     "07fbe4de86d8"
     ],
     "explained": true
    },
@@ -39648,8 +39753,8 @@
     "pct": 2.22,
     "volx": 0.94,
     "filings": [
-     "07fbe4de86d8",
-     "e7199fa40557"
+     "e7199fa40557",
+     "07fbe4de86d8"
     ],
     "explained": true
    },
@@ -39659,8 +39764,8 @@
     "pct": -1.72,
     "volx": 0.62,
     "filings": [
-     "c34beb2a55eb",
-     "e7d7e7d43e14"
+     "e7d7e7d43e14",
+     "c34beb2a55eb"
     ],
     "explained": true
    },
@@ -39670,8 +39775,8 @@
     "pct": 0.12,
     "volx": 0.73,
     "filings": [
-     "c34beb2a55eb",
-     "e7d7e7d43e14"
+     "e7d7e7d43e14",
+     "c34beb2a55eb"
     ],
     "explained": true
    },
@@ -39705,33 +39810,39 @@
     "pct": -1.55,
     "volx": 0.26,
     "filings": [
-     "477c9e5cf6f5",
-     "1a636fb24ae5"
+     "1a636fb24ae5",
+     "477c9e5cf6f5"
     ],
     "explained": false
    },
    {
     "date": "2026-12-04",
-    "close": NaN,
-    "pct": NaN,
+    "close": 5198.0,
+    "pct": -3.1,
     "volx": 0.87,
     "filings": [
+     "2f15ab06b7db",
      "1d6e8672c45d",
-     "477c9e5cf6f5",
-     "1a636fb24ae5"
+     "1a636fb24ae5",
+     "477c9e5cf6f5"
+    ],
+    "explained": true
+   },
+   {
+    "date": "2026-12-07",
+    "close": NaN,
+    "pct": NaN,
+    "volx": 1.18,
+    "filings": [
+     "2f15ab06b7db",
+     "1d6e8672c45d",
+     "a89595640e1d",
+     "3879ba17def7"
     ],
     "explained": true
    }
   ],
   "SAFARI": [
-   {
-    "date": "2026-07-27",
-    "close": 1594.2,
-    "pct": 3.59,
-    "volx": 0.34,
-    "filings": [],
-    "explained": false
-   },
    {
     "date": "2026-07-28",
     "close": 1559.6,
@@ -40527,27 +40638,22 @@
    },
    {
     "date": "2026-12-04",
+    "close": 1527.5,
+    "pct": -0.34,
+    "volx": 0.11,
+    "filings": [],
+    "explained": false
+   },
+   {
+    "date": "2026-12-07",
     "close": NaN,
     "pct": NaN,
-    "volx": 0.11,
+    "volx": 0.29,
     "filings": [],
     "explained": false
    }
   ],
   "GRAVITA": [
-   {
-    "date": "2026-07-27",
-    "close": 1788.8,
-    "pct": 0.74,
-    "volx": 0.43,
-    "filings": [
-     "ba049be4bd4d",
-     "057c93993b6a",
-     "cab9ad6b6e34",
-     "9743e78b2d9c"
-    ],
-    "explained": true
-   },
    {
     "date": "2026-07-28",
     "close": 1638.5,
@@ -41494,10 +41600,20 @@
    },
    {
     "date": "2026-12-04",
-    "close": NaN,
-    "pct": NaN,
+    "close": 1481.7,
+    "pct": 0.45,
     "volx": 0.6,
     "filings": [],
+    "explained": false
+   },
+   {
+    "date": "2026-12-07",
+    "close": 1449.2,
+    "pct": -2.19,
+    "volx": 0.8,
+    "filings": [
+     "6c511bc11c4c"
+    ],
     "explained": false
    }
   ]
@@ -41517,11 +41633,12 @@
    "symbol": "HDFCBANK",
    "kind": "exits",
    "severity": "flag",
-   "lead": "3 senior people left {name} within 90 days: Sudhir Kumar Jha (Group Head - Legal & Group General Counsel, 30 Sep); Sanjay D’Souza (Group Head – Business Banking, Emerging & Micro Enterprises Group, 31 Oct); Srinivasan Vaidyanathan (Chief Financial Officer, a Senior Management Person, 30 Nov).",
+   "lead": "4 senior people left {name} within 90 days: Sudhir Kumar Jha (Group Head - Legal & Group General Counsel, 30 Sep); Sanjay D’Souza (Group Head – Business Banking, Emerging & Micro Enterprises Group, 31 Oct); Srinivasan Vaidyanathan (Chief Financial Officer, a Senior Management Person, 30 Nov); Rakesh Singh (Senior Management of the Bank, 7 Dec).",
    "filings": [
     "d934729ba742",
     "2d9bf31df1df",
-    "c6ca71c0609a"
+    "c6ca71c0609a",
+    "c549e550ccfd"
    ]
   },
   {
@@ -41548,7 +41665,7 @@
    "symbol": "ASIANPAINT",
    "kind": "pledging",
    "severity": "flag",
-   "lead": "{name}: 4 promoter pledge disclosures in the last 90 days (fewer than the 7 before); 8 new pledges, 1 release, so promoters are pledging more.",
+   "lead": "{name}: 2 promoter pledge disclosures in the last 90 days (fewer than the 9 before); 6 new pledges, 0 releases, so promoters are pledging more.",
    "filings": [
     "f29aab1bd8fb",
     "e7f96875de88",
@@ -41563,10 +41680,10 @@
     "cda7c57164e0"
    ],
    "counts": {
-    "recent": 4,
-    "before": 7,
-    "creation": 8,
-    "release": 1,
+    "recent": 2,
+    "before": 9,
+    "creation": 6,
+    "release": 0,
     "invocation": 0
    }
   },
@@ -41601,11 +41718,13 @@
   }
  ],
  "llm_usage": {
-  "calls": 0,
-  "cached": 53,
-  "prompt_tokens": 0,
-  "completion_tokens": 0,
-  "by_model": {},
+  "calls": 1,
+  "cached": 48,
+  "prompt_tokens": 894,
+  "completion_tokens": 133,
+  "by_model": {
+   "gemini-3.5-flash-lite": 1
+  },
   "paused": null
  }
 }
