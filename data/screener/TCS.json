@@ -3,10 +3,10 @@
  "name": "Tata Consultancy Services Ltd",
  "about": "Tata Consultancy Services is the flagship company and a part of Tata group. It is an IT services, consulting and business solutions organization that has been partnering with many of the world's largest businesses in their transformation journeys for over 50 years. TCS offers a consulting-led, cognitive powered, integrated portfolio of business, technology and engineering services and solutions. [1]",
  "ratios": {
-  "Market Cap": "₹ 9,64,076 Cr.",
-  "Current Price": "₹ 2,665",
+  "Market Cap": "₹ 9,64,980 Cr.",
+  "Current Price": "₹ 2,667",
   "High / Low": "₹ 3,350 / 1,976",
-  "Stock P/E": "17.6",
+  "Stock P/E": "17.7",
   "Book Value": "₹ 329",
   "Dividend Yield": "2.40 %",
   "ROCE": "63.0 %",
@@ -1002,6 +1002,11 @@
  ],
  "filings": [
   {
+   "title": "Press Release - TCS Selected As The First Systems Integrator To Bring Mistral'S Crash Dynamics Model To Global Auto-Makers",
+   "ts": "2026-12-08T11:30:39+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=6ab214f0-94d4-4eed-a1b4-4b5fa3e42579.pdf"
+  },
+  {
    "title": "Press Release - TCS-SAP Future-Ready Skies Study: 51% Of Aerospace And Defense Companies See Manufacturing As A Leading Source Of AI Value",
    "ts": "2026-12-04T11:35:55+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=97780c89-7987-4987-9b46-9f0df17cf8af.pdf"
@@ -1020,14 +1025,9 @@
    "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
    "ts": "2026-11-19T17:28:02+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=82a70838-3f9c-456b-b3f7-655b39e0ece9.pdf"
-  },
-  {
-   "title": "Press Release - HFS Research Ranks TCS As A Leader In Agentic Application Management Services",
-   "ts": "2026-11-17T11:00:46+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=6464f590-90c7-40d8-8093-0e700ab95a88.pdf"
   }
  ],
  "variant": "consolidated",
  "url": "https://www.screener.in/company/TCS/consolidated/",
- "fetched_at": "2026-12-08T08:37:43+05:30"
+ "fetched_at": "2026-12-09T05:44:50+05:30"
 }

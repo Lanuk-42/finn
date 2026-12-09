@@ -3,12 +3,12 @@
  "name": "Polycab India Ltd",
  "about": "Polycab is India’s leading manufacturers of cables and wires and allied products such as uPVC conduits and lugs and glands. We have a range of cables and wires for practically every application. More recently Polycab has also launched a wide range of consumer electrical products like Fans, Switches, Switchgear, LED lights and Luminaries, Solar Inverters, and Pumps.",
  "ratios": {
-  "Market Cap": "₹ 1,10,154 Cr.",
-  "Current Price": "₹ 7,309",
+  "Market Cap": "₹ 1,15,263 Cr.",
+  "Current Price": "₹ 7,648",
   "High / Low": "₹ 10,129 / 6,660",
-  "Stock P/E": "34.9",
+  "Stock P/E": "36.5",
   "Book Value": "₹ 869",
-  "Dividend Yield": "0.64 %",
+  "Dividend Yield": "0.61 %",
   "ROCE": "33.2 %",
   "ROE": "23.6 %",
   "Face Value": "₹ 10.0"
@@ -1011,6 +1011,11 @@
  "filings": [
   {
    "title": "Announcement Under Regulation 30 (LODR) - Analyst(S) / Investor(S) Meet - Intimation",
+   "ts": "2026-12-08T18:34:34+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=80164b8a-ef86-4ac3-b244-dc82d6085faa.pdf"
+  },
+  {
+   "title": "Announcement Under Regulation 30 (LODR) - Analyst(S) / Investor(S) Meet - Intimation",
    "ts": "2026-12-07T16:51:34+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=9822c397-8264-45f8-b422-102511759447.pdf"
   },
@@ -1028,14 +1033,9 @@
    "title": "Announcement Under Regulation 30 (LODR) - Analyst(S) / Investor(S) Meet - Intimation",
    "ts": "2026-11-24T10:46:31+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=1dc4b1bc-18f7-4aad-a61a-6fc2bf9dc0ec.pdf"
-  },
-  {
-   "title": "Announcement Under Regulation 30 (LODR) - Analyst(S) / Investor(S) Meet - Intimation 16 Nov",
-   "ts": "2026-11-16T17:52:59+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f81a8e9b-2133-4827-9a7e-7e82fa7ee92b.pdf"
   }
  ],
  "variant": "consolidated",
  "url": "https://www.screener.in/company/POLYCAB/consolidated/",
- "fetched_at": "2026-12-08T08:38:00+05:30"
+ "fetched_at": "2026-12-09T05:45:05+05:30"
 }

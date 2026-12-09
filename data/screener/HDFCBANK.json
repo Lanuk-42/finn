@@ -3,12 +3,12 @@
  "name": "HDFC Bank Ltd",
  "about": "HDFC Bank Limited (also known as HDFC) is an Indian banking and financial services company headquartered in Mumbai. It is India's largest private sector bank by assets and the world's tenth-largest bank by market capitalization as of May 2024. As of April 2024, HDFC Bank has a market capitalization of $145 billion, making it the third-largest company on the Indian stock exchanges. [1]",
  "ratios": {
-  "Market Cap": "₹ 13,41,303 Cr.",
-  "Current Price": "₹ 869",
+  "Market Cap": "₹ 13,44,236 Cr.",
+  "Current Price": "₹ 871",
   "High / Low": "₹ 1,006 / 669",
-  "Stock P/E": "16.7",
+  "Stock P/E": "16.8",
   "Book Value": "₹ 391",
-  "Dividend Yield": "1.50 %",
+  "Dividend Yield": "1.49 %",
   "ROCE": "7.02 %",
   "ROE": "13.6 %",
   "Face Value": "₹ 1.00"
@@ -926,5 +926,5 @@
  ],
  "variant": "consolidated",
  "url": "https://www.screener.in/company/HDFCBANK/consolidated/",
- "fetched_at": "2026-12-08T08:37:39+05:30"
+ "fetched_at": "2026-12-09T05:44:46+05:30"
 }
