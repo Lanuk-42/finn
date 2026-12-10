@@ -3,12 +3,12 @@
  "name": "Tata Consultancy Services Ltd",
  "about": "Tata Consultancy Services is the flagship company and a part of Tata group. It is an IT services, consulting and business solutions organization that has been partnering with many of the world's largest businesses in their transformation journeys for over 50 years. TCS offers a consulting-led, cognitive powered, integrated portfolio of business, technology and engineering services and solutions. [1]",
  "ratios": {
-  "Market Cap": "₹ 9,64,980 Cr.",
-  "Current Price": "₹ 2,667",
+  "Market Cap": "₹ 9,64,383 Cr.",
+  "Current Price": "₹ 2,665",
   "High / Low": "₹ 3,350 / 1,976",
-  "Stock P/E": "17.7",
+  "Stock P/E": "17.6",
   "Book Value": "₹ 329",
-  "Dividend Yield": "2.40 %",
+  "Dividend Yield": "2.39 %",
   "ROCE": "63.0 %",
   "ROE": "51.8 %",
   "Face Value": "₹ 1.00"
@@ -1002,6 +1002,11 @@
  ],
  "filings": [
   {
+   "title": "Press Release - TCS To Reimagine Bureau Of Indian Standards' Manakonline As An AI-Powered Digital Platform",
+   "ts": "2026-12-09T11:31:48+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=09b51343-c9b2-4535-aa4e-054bf6fcc855.pdf"
+  },
+  {
    "title": "Press Release - TCS Selected As The First Systems Integrator To Bring Mistral'S Crash Dynamics Model To Global Auto-Makers",
    "ts": "2026-12-08T11:30:39+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=6ab214f0-94d4-4eed-a1b4-4b5fa3e42579.pdf"
@@ -1020,14 +1025,9 @@
    "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
    "ts": "2026-11-19T17:39:33+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=943a8ed9-8e89-481f-b0d5-dece57330687.pdf"
-  },
-  {
-   "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
-   "ts": "2026-11-19T17:28:02+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=82a70838-3f9c-456b-b3f7-655b39e0ece9.pdf"
   }
  ],
  "variant": "consolidated",
  "url": "https://www.screener.in/company/TCS/consolidated/",
- "fetched_at": "2026-12-09T05:44:50+05:30"
+ "fetched_at": "2026-12-10T09:56:57+05:30"
 }

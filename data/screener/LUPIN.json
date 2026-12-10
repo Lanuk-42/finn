@@ -3,10 +3,10 @@
  "name": "Lupin Ltd",
  "about": "Lupin is an innovation-led transnational pharmaceutical company headquartered in Mumbai. Lupin develops and commercializes a wide range of branded and generic formulations, biotechnology products, and APIs in over 100 markets in the U.S., India, South Africa, and across the Asia Pacific (APAC), Latin America (LATAM), Europe, and Middle East regions.",
  "ratios": {
-  "Market Cap": "₹ 96,278 Cr.",
-  "Current Price": "₹ 2,105",
+  "Market Cap": "₹ 95,757 Cr.",
+  "Current Price": "₹ 2,094",
   "High / Low": "₹ 2,530 / 1,893",
-  "Stock P/E": "17.1",
+  "Stock P/E": "17.0",
   "Book Value": "₹ 526",
   "Dividend Yield": "0.85 %",
   "ROCE": "29.9 %",
@@ -1042,6 +1042,11 @@
  ],
  "filings": [
   {
+   "title": "Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS",
+   "ts": "2026-12-09T17:41:12+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=48620c04-7da2-4b9b-8e6b-3967407de646.pdf"
+  },
+  {
    "title": "Announcement under Regulation 30 (LODR)-Press Release / Media Release",
    "ts": "2026-12-03T11:54:14+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f6bf6982-2b56-4eb8-90bf-c14ee872a6bb.pdf"
@@ -1060,14 +1065,9 @@
    "title": "Announcement under Regulation 30 (LODR)-Press Release / Media Release",
    "ts": "2026-11-25T17:48:19+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=48a3e3ca-5491-4a5b-bf54-5dc0d6c8686a.pdf"
-  },
-  {
-   "title": "Announcement under Regulation 30 (LODR)-Press Release / Media Release",
-   "ts": "2026-11-23T21:34:03+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=3bfcb3dc-6695-4c49-989f-a7aff4ccbab9.pdf"
   }
  ],
  "variant": "consolidated",
  "url": "https://www.screener.in/company/LUPIN/consolidated/",
- "fetched_at": "2026-12-09T05:45:27+05:30"
+ "fetched_at": "2026-12-10T09:57:32+05:30"
 }

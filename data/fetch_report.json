@@ -1,12 +1,12 @@
 {
- "run_at": "2026-12-09T05:44:41+05:30",
+ "run_at": "2026-12-10T09:56:48+05:30",
  "stocks": {
   "RELIANCE": {
    "prices": {
     "ok": true,
     "source": "yfinance",
     "n": 126,
-    "last": "2026-12-08"
+    "last": "2026-12-10"
    },
    "screener": {
     "ok": true,
@@ -35,7 +35,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 126,
-    "last": "2026-12-08"
+    "last": "2026-12-10"
    },
    "screener": {
     "ok": true,
@@ -53,10 +53,10 @@
      {
       "source": "bse_api",
       "ok": true,
-      "n": 82
+      "n": 83
      }
     ],
-    "stored_total": 99
+    "stored_total": 100
    }
   },
   "TCS": {
@@ -64,7 +64,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 126,
-    "last": "2026-12-08"
+    "last": "2026-12-10"
    },
    "screener": {
     "ok": true,
@@ -85,15 +85,15 @@
       "n": 83
      }
     ],
-    "stored_total": 103
+    "stored_total": 104
    }
   },
   "SUNPHARMA": {
    "prices": {
     "ok": true,
     "source": "yfinance",
-    "n": 126,
-    "last": "2026-12-08"
+    "n": 125,
+    "last": "2026-12-10"
    },
    "screener": {
     "ok": true,
@@ -111,7 +111,7 @@
      {
       "source": "bse_api",
       "ok": true,
-      "n": 73
+      "n": 72
      }
     ],
     "stored_total": 97
@@ -122,7 +122,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 126,
-    "last": "2026-12-08"
+    "last": "2026-12-10"
    },
    "screener": {
     "ok": true,
@@ -140,7 +140,7 @@
      {
       "source": "bse_api",
       "ok": true,
-      "n": 92
+      "n": 88
      }
     ],
     "stored_total": 119
@@ -151,7 +151,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 126,
-    "last": "2026-12-08"
+    "last": "2026-12-10"
    },
    "screener": {
     "ok": true,
@@ -169,10 +169,10 @@
      {
       "source": "bse_api",
       "ok": true,
-      "n": 93
+      "n": 94
      }
     ],
-    "stored_total": 115
+    "stored_total": 116
    }
   },
   "POLYCAB": {
@@ -180,7 +180,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 126,
-    "last": "2026-12-08"
+    "last": "2026-12-10"
    },
    "screener": {
     "ok": true,
@@ -198,7 +198,7 @@
      {
       "source": "bse_api",
       "ok": true,
-      "n": 74
+      "n": 73
      }
     ],
     "stored_total": 99
@@ -209,7 +209,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 126,
-    "last": "2026-12-08"
+    "last": "2026-12-10"
    },
    "screener": {
     "ok": true,
@@ -238,7 +238,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 126,
-    "last": "2026-12-08"
+    "last": "2026-12-10"
    },
    "screener": {
     "ok": true,
@@ -267,7 +267,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 126,
-    "last": "2026-12-08"
+    "last": "2026-12-10"
    },
    "screener": {
     "ok": true,
@@ -285,7 +285,7 @@
      {
       "source": "bse_api",
       "ok": true,
-      "n": 51
+      "n": 50
      }
     ],
     "stored_total": 74
@@ -296,7 +296,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 126,
-    "last": "2026-12-08"
+    "last": "2026-12-10"
    },
    "screener": {
     "ok": true,
@@ -325,7 +325,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 126,
-    "last": "2026-12-08"
+    "last": "2026-12-10"
    },
    "screener": {
     "ok": true,
@@ -343,18 +343,18 @@
      {
       "source": "bse_api",
       "ok": true,
-      "n": 77
+      "n": 78
      }
     ],
-    "stored_total": 99
+    "stored_total": 100
    }
   },
   "CHOLAFIN": {
    "prices": {
     "ok": true,
     "source": "yfinance",
-    "n": 126,
-    "last": "2026-12-08"
+    "n": 125,
+    "last": "2026-12-10"
    },
    "screener": {
     "ok": true,
@@ -372,18 +372,18 @@
      {
       "source": "bse_api",
       "ok": true,
-      "n": 56
+      "n": 57
      }
     ],
-    "stored_total": 67
+    "stored_total": 68
    }
   },
   "MARUTI": {
    "prices": {
     "ok": true,
     "source": "yfinance",
-    "n": 126,
-    "last": "2026-12-08"
+    "n": 125,
+    "last": "2026-12-10"
    },
    "screener": {
     "ok": true,
@@ -412,7 +412,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 126,
-    "last": "2026-12-08"
+    "last": "2026-12-10"
    },
    "screener": {
     "ok": true,
@@ -440,8 +440,8 @@
    "prices": {
     "ok": true,
     "source": "yfinance",
-    "n": 126,
-    "last": "2026-12-08"
+    "n": 125,
+    "last": "2026-12-10"
    },
    "screener": {
     "ok": true,
@@ -469,8 +469,8 @@
    "prices": {
     "ok": true,
     "source": "yfinance",
-    "n": 126,
-    "last": "2026-12-08"
+    "n": 125,
+    "last": "2026-12-10"
    },
    "screener": {
     "ok": true,
@@ -499,7 +499,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 126,
-    "last": "2026-12-08"
+    "last": "2026-12-10"
    },
    "screener": {
     "ok": true,
@@ -517,12 +517,12 @@
      {
       "source": "bse_api",
       "ok": true,
-      "n": 102
+      "n": 105
      }
     ],
-    "stored_total": 126
+    "stored_total": 129
    }
   }
  },
- "finished_at": "2026-12-09T05:45:51+05:30"
+ "finished_at": "2026-12-10T09:57:57+05:30"
 }

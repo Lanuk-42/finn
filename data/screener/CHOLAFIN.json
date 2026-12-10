@@ -3,8 +3,8 @@
  "name": "Cholamandalam Investment & Finance Company Ltd",
  "about": "Cholamandalam Investment & Finance Company is one of the premier diversified non-banking finance companies in India, engaged in providing vehicle finance, home loans and Loan against property. [1]",
  "ratios": {
-  "Market Cap": "₹ 1,50,907 Cr.",
-  "Current Price": "₹ 1,760",
+  "Market Cap": "₹ 1,50,680 Cr.",
+  "Current Price": "₹ 1,757",
   "High / Low": "₹ 1,952 / 1,299",
   "Stock P/E": "24.2",
   "Book Value": "₹ 403",
@@ -932,6 +932,11 @@
  ],
  "filings": [
   {
+   "title": "Announcement under Regulation 30 (LODR)-Allotment",
+   "ts": "2026-12-09T19:04:39+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=a3ba2265-c6b6-40ba-be78-0642c7d9b6af.pdf"
+  },
+  {
    "title": "Announcement under Regulation 30 (LODR)-Demise",
    "ts": "2026-11-24T12:57:33+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ecf2ce34-af5b-4cd9-84ef-5b683cb970b5.pdf"
@@ -950,14 +955,9 @@
    "title": "Shareholder Meeting / Postal Ballot-Notice of Postal Ballot 9 Nov",
    "ts": "2026-11-09T18:54:18+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=3ceef3ba-18f9-4d77-a990-fe2801500231.pdf"
-  },
-  {
-   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
-   "ts": "2026-11-04T18:41:46+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=fac6e26a-3d87-457c-9832-84a2228e0a01.pdf"
   }
  ],
  "variant": "consolidated",
  "url": "https://www.screener.in/company/CHOLAFIN/consolidated/",
- "fetched_at": "2026-12-09T05:45:31+05:30"
+ "fetched_at": "2026-12-10T09:57:36+05:30"
 }

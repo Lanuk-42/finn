@@ -975,6 +975,15 @@
  ],
  "HDFCBANK": [
   {
+   "ts": "2026-12-09T16:00:16+05:30",
+   "title": "Shareholder Meeting / Postal Ballot-Notice of Postal Ballot",
+   "headline": "Intimation under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015- Notice of Postal Ballot",
+   "category": "AGM/EGM",
+   "subcategory": "Postal Ballot",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/7b2b0061-b678-45bc-a01f-95223854b3cb.pdf",
+   "source": "bse_api"
+  },
+  {
    "ts": "2026-12-07T23:23:06+05:30",
    "title": "Announcement under Regulation 30 (LODR)-Change in Management",
    "headline": "Change in senior management personnel",
@@ -1840,6 +1849,15 @@
   }
  ],
  "TCS": [
+  {
+   "ts": "2026-12-09T11:31:48+05:30",
+   "title": "Press Release - TCS To Reimagine Bureau Of Indian Standards' Manakonline As An AI-Powered Digital Platform",
+   "headline": "Press release - TCS to reimagine Bureau of Indian Standards'' Manakonline as an AI-powered digital platform",
+   "category": "Company Update",
+   "subcategory": "General",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/09b51343-c9b2-4535-aa4e-054bf6fcc855.pdf",
+   "source": "bse_api"
+  },
   {
    "ts": "2026-12-08T11:30:39+05:30",
    "title": "Press Release - TCS Selected As The First Systems Integrator To Bring Mistral'S Crash Dynamics Model To Global Auto-Makers",
@@ -4636,6 +4654,15 @@
   }
  ],
  "DIXON": [
+  {
+   "ts": "2026-12-09T11:38:32+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
+   "headline": "Pursuant to the provisions of Regulations 30 and 46 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 read with Para A and Part A of Schedule III of the said ....",
+   "category": "Company Update",
+   "subcategory": "Analyst / Investor Meet",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/ff815bc0-0a20-498c-9c50-1388824b94f1.pdf",
+   "source": "bse_api"
+  },
   {
    "ts": "2026-12-08T15:01:47+05:30",
    "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
@@ -9608,6 +9635,15 @@
  ],
  "LUPIN": [
   {
+   "ts": "2026-12-09T17:41:12+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS",
+   "headline": "Intimation of allotment of 49,657 Equity shares under ESOP.",
+   "category": "Company Update",
+   "subcategory": "Allotment of ESOP / ESPS",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/48620c04-7da2-4b9b-8e6b-3967407de646.pdf",
+   "source": "bse_api"
+  },
+  {
    "ts": "2026-12-03T11:54:14+05:30",
    "title": "Announcement under Regulation 30 (LODR)-Press Release / Media Release",
    "headline": "Lupin Secures CDP''s Highest ''A'' Ratings for Climate Change and Water Security for Second Consecutive year.",
@@ -10470,6 +10506,15 @@
   }
  ],
  "CHOLAFIN": [
+  {
+   "ts": "2026-12-09T19:04:39+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Allotment",
+   "headline": "Company confirms allotment of 45000 units of secured redeemable ncds on 9th Dec 2026",
+   "category": "Company Update",
+   "subcategory": "Allotment of Equity Shares",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/a3ba2265-c6b6-40ba-be78-0642c7d9b6af.pdf",
+   "source": "bse_api"
+  },
   {
    "ts": "2026-11-24T12:57:33+05:30",
    "title": "Announcement under Regulation 30 (LODR)-Demise",
@@ -13741,6 +13786,33 @@
   }
  ],
  "GRAVITA": [
+  {
+   "ts": "2026-12-09T18:11:20+05:30",
+   "title": "Submission Of Clarification And Rectification Of Typographical Error In The LR Report Of The Consolidated Financial Results For The Quarter And Half Year Ended September 30, 2026.",
+   "headline": "Please find the rectified consolidated LR report for the quarter and half-year ended 30th September, 2026.",
+   "category": "Company Update",
+   "subcategory": "General",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/9c8437e9-70cb-44c5-9dbe-eeacf76664af.pdf",
+   "source": "bse_api"
+  },
+  {
+   "ts": "2026-12-09T18:08:43+05:30",
+   "title": "Submission Of Clarification And Rectification Of Typographical Error In The LR Report Of The Consolidated Financial Results For The Quarter And Half Year Ended September 30, 2026.",
+   "headline": "Please find the rectified consolidated LR report for the quarter and half-year ended 30th September, 2026.",
+   "category": "Company Update",
+   "subcategory": "General",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/28058a53-4ff6-41ca-a0ef-54451027ed30.pdf",
+   "source": "bse_api"
+  },
+  {
+   "ts": "2026-12-09T17:16:41+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
+   "headline": "Pursuant to Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we wish to inform that the Analysts/Investors will ....",
+   "category": "Company Update",
+   "subcategory": "Analyst / Investor Meet",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/55288cfe-bd04-41ef-8436-30b919d468dd.pdf",
+   "source": "bse_api"
+  },
   {
    "ts": "2026-12-07T17:44:11+05:30",
    "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",

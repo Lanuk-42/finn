@@ -3,10 +3,10 @@
  "name": "Gravita India Ltd",
  "about": "Established in 1992, Gravita India Ltd is one of the largest lead producer in India. The company's business is organized across four specialized verticals: Lead Recycling (flagship), Aluminum recycling, Plastic recycling and Turnkey projects. The company also has expertise in the recycling of used batteries, cable scrap/other Lead scrap, Aluminum scrap, Plastic scrap, etc.",
  "ratios": {
-  "Market Cap": "₹ 10,978 Cr.",
-  "Current Price": "₹ 1,487",
+  "Market Cap": "₹ 10,924 Cr.",
+  "Current Price": "₹ 1,480",
   "High / Low": "₹ 1,914 / 1,267",
-  "Stock P/E": "27.6",
+  "Stock P/E": "27.4",
   "Book Value": "₹ 358",
   "Dividend Yield": "0.52 %",
   "ROCE": "16.2 %",
@@ -994,6 +994,21 @@
  ],
  "filings": [
   {
+   "title": "Submission Of Clarification And Rectification Of Typographical Error In The LR Report Of The Consolidated Financial Results For The Quarter And Half Year Ended September 30, 2026. 9 Dec",
+   "ts": "2026-12-09T18:08:43+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=28058a53-4ff6-41ca-a0ef-54451027ed30.pdf"
+  },
+  {
+   "title": "Submission Of Clarification And Rectification Of Typographical Error In The LR Report Of The Consolidated Financial Results For The Quarter And Half Year Ended September 30, 2026. 9 Dec",
+   "ts": "2026-12-09T18:11:20+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=9c8437e9-70cb-44c5-9dbe-eeacf76664af.pdf"
+  },
+  {
+   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
+   "ts": "2026-12-09T17:16:41+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=55288cfe-bd04-41ef-8436-30b919d468dd.pdf"
+  },
+  {
    "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
    "ts": "2026-12-07T17:44:11+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=33dceeb0-3edc-4301-9cb0-7f1aa71f00e3.pdf"
@@ -1002,24 +1017,9 @@
    "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
    "ts": "2026-12-02T18:19:18+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ae9b8258-9804-44f0-bcc1-6d221d26c89f.pdf"
-  },
-  {
-   "title": "Intimation For Change In Address Of Registrar And Share Transfer Agent (RTA) Of The Company 27 Nov",
-   "ts": "2026-11-27T18:15:29+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=026e1996-238f-4a83-88a5-ad6865a297a5.pdf"
-  },
-  {
-   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
-   "ts": "2026-11-23T18:30:43+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=cac9eb46-3b78-4965-9470-7ed5ba5cf3cd.pdf"
-  },
-  {
-   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
-   "ts": "2026-11-20T17:07:51+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=4dff3727-437d-4b6f-a590-665d943b1a76.pdf"
   }
  ],
  "variant": "consolidated",
  "url": "https://www.screener.in/company/GRAVITA/consolidated/",
- "fetched_at": "2026-12-09T05:45:48+05:30"
+ "fetched_at": "2026-12-10T09:57:54+05:30"
 }
