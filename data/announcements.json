@@ -1,6 +1,24 @@
 {
  "RELIANCE": [
   {
+   "ts": "2026-12-11T12:09:40+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Press Release / Media Release",
+   "headline": "Please find attached a media release by the Company, titled \"Gas Migration Dispute Settlement Agreement with RIL restores Govt. with principal and interest at current exchange rate\".",
+   "category": "Company Update",
+   "subcategory": "Press Release / Media Release",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/78a4ca53-4d20-4132-a0dc-3bd2bcae664e.pdf",
+   "source": "bse_api"
+  },
+  {
+   "ts": "2026-12-11T11:53:39+05:30",
+   "title": "Update To Disclosure Dated March 4, 2025 On The KG D6 - Gas Migration Claims Against Reliance Industries Limited (RIL) By Government Of India (Goi)",
+   "headline": "Update to disclosure dated March 4, 2025 on the KG D6- Gas migration Claims against Reliance Industries Limited (RIL) by Government of India (GoI)",
+   "category": "Company Update",
+   "subcategory": "General",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/6484253b-0cdd-4b16-9a52-2ae19f537b6e.pdf",
+   "source": "bse_api"
+  },
+  {
    "ts": "2026-12-01T16:23:50+05:30",
    "title": "Disclosure Under Regulation 30 Of The Securities And Exchange Board Of India (Listing Obligations And Disclosure Requirements) Regulations, 2015",
    "headline": "Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligation and Disclosure Requirements) Regulations, 2015 is enclosed.",
@@ -975,6 +993,15 @@
  ],
  "HDFCBANK": [
   {
+   "ts": "2026-12-10T12:05:27+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
+   "headline": "Newspaper publication confirming the dispatch of Postal Ballot Notice",
+   "category": "Company Update",
+   "subcategory": "Newspaper Publication",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/118f949f-6550-42df-9214-a44214df2ba3.pdf",
+   "source": "bse_api"
+  },
+  {
    "ts": "2026-12-09T16:00:16+05:30",
    "title": "Shareholder Meeting / Postal Ballot-Notice of Postal Ballot",
    "headline": "Intimation under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015- Notice of Postal Ballot",
@@ -1849,6 +1876,15 @@
   }
  ],
  "TCS": [
+  {
+   "ts": "2026-12-10T12:01:56+05:30",
+   "title": "Press Release - TCS Selected By Agfa To Support The AI-Led Transformation Of Its Global IT Operations",
+   "headline": "Press release - TCS selected by Agfa to support the AI-led transformation of its global IT operations",
+   "category": "Company Update",
+   "subcategory": "General",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/4ec238ae-8d5a-4c80-927e-2b1eb0e26717.pdf",
+   "source": "bse_api"
+  },
   {
    "ts": "2026-12-09T11:31:48+05:30",
    "title": "Press Release - TCS To Reimagine Bureau Of Indian Standards' Manakonline As An AI-Powered Digital Platform",
@@ -3611,6 +3647,15 @@
   }
  ],
  "ASIANPAINT": [
+  {
+   "ts": "2026-12-10T13:59:39+05:30",
+   "title": "ESG Rating",
+   "headline": "Find enclosed the communication pertaining to the ESG Rating received by the Company from CFC Finlease Private Limited",
+   "category": "Company Update",
+   "subcategory": "General",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/327959b6-1c78-4eac-aaac-a64c8a71ef84.pdf",
+   "source": "bse_api"
+  },
   {
    "ts": "2026-12-08T17:57:15+05:30",
    "title": "Disclosures under Reg. 31(1) and 31(2) of SEBI (SAST) Regulations, 2011.",
@@ -9108,6 +9153,15 @@
  ],
  "BEL": [
   {
+   "ts": "2026-12-10T15:15:02+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Award_of_Order_Receipt_of_Order",
+   "headline": "BEL receives orders worth Rs.755 Crore.",
+   "category": "Company Update",
+   "subcategory": "Award of Order / Receipt of Order",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/ac16929c-a97d-430d-bf78-25e355b7e826.pdf",
+   "source": "bse_api"
+  },
+  {
    "ts": "2026-11-13T18:31:02+05:30",
    "title": "Announcement under Regulation 30 (LODR)-Award_of_Order_Receipt_of_Order",
    "headline": "BEL receives orders worth Rs.619 Crore.",
@@ -9634,6 +9688,15 @@
   }
  ],
  "LUPIN": [
+  {
+   "ts": "2026-12-10T21:59:10+05:30",
+   "title": "Announcement Under Regulation 30 - Litigation",
+   "headline": "Settlement of Litigation",
+   "category": "Company Update",
+   "subcategory": "General",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/71768bfa-89d6-4bf8-b175-5332b83b28c0.pdf",
+   "source": "bse_api"
+  },
   {
    "ts": "2026-12-09T17:41:12+05:30",
    "title": "Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS",
@@ -10506,6 +10569,15 @@
   }
  ],
  "CHOLAFIN": [
+  {
+   "ts": "2026-12-10T20:57:01+05:30",
+   "title": "Shareholder Meeting / Postal Ballot-Scrutinizer\"s Report",
+   "headline": "Enclosed the scrutinizer report and the voting results",
+   "category": "AGM/EGM",
+   "subcategory": "Postal Ballot",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/b3f46992-ae32-40d5-bff6-53d8722a75d6.pdf",
+   "source": "bse_api"
+  },
   {
    "ts": "2026-12-09T19:04:39+05:30",
    "title": "Announcement under Regulation 30 (LODR)-Allotment",

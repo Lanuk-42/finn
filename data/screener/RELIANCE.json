@@ -3,12 +3,12 @@
  "name": "Reliance Industries Ltd",
  "about": "Reliance was founded by Dhirubhai Ambani and is now promoted and managed by his elder son, Mukesh Dhirubhai Ambani. Ambani's family has about 50% shareholding in the conglomerate.",
  "ratios": {
-  "Market Cap": "₹ 17,77,498 Cr.",
-  "Current Price": "₹ 1,314",
+  "Market Cap": "₹ 17,26,345 Cr.",
+  "Current Price": "₹ 1,276",
   "High / Low": "₹ 1,612 / 1,152",
-  "Stock P/E": "21.6",
+  "Stock P/E": "21.0",
   "Book Value": "₹ 698",
-  "Dividend Yield": "0.45 %",
+  "Dividend Yield": "0.47 %",
   "ROCE": "10.3 %",
   "ROE": "8.91 %",
   "Face Value": "₹ 10.0"
@@ -1014,6 +1014,16 @@
  ],
  "filings": [
   {
+   "title": "Announcement under Regulation 30 (LODR)-Press Release / Media Release",
+   "ts": "2026-12-11T12:09:40+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=78a4ca53-4d20-4132-a0dc-3bd2bcae664e.pdf"
+  },
+  {
+   "title": "Update To Disclosure Dated March 4, 2025 On The KG D6 - Gas Migration Claims Against Reliance Industries Limited (RIL) By Government Of India (Goi)",
+   "ts": "2026-12-11T11:53:39+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=6484253b-0cdd-4b16-9a52-2ae19f537b6e.pdf"
+  },
+  {
    "title": "Disclosure Under Regulation 30 Of The SEBI (LODR) Regulations, 2015",
    "ts": "2026-12-01T16:23:50+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=82bf33a6-11e7-4136-8c94-f66c46967e26.pdf"
@@ -1027,19 +1037,9 @@
    "title": "Update On Institutional Investors'' Meeting - Morgan Stanley 25Th Annual Asia-Pacific Summit",
    "ts": "2026-11-19T18:37:38+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=3c911ae3-537d-4dad-b536-c6c8337562ee.pdf"
-  },
-  {
-   "title": "Update On Institutional Investors'' Meeting - JM Financial India Conference",
-   "ts": "2026-11-17T18:51:02+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=eadec632-3d3c-49bd-8f85-6d26d79a4332.pdf"
-  },
-  {
-   "title": "Update On Institutional Investors'' Meeting - CLSA India Forum",
-   "ts": "2026-11-16T19:23:41+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=c3e0b430-7329-4925-8c6f-a9a1967bc0f9.pdf"
   }
  ],
  "variant": "consolidated",
  "url": "https://www.screener.in/company/RELIANCE/consolidated/",
- "fetched_at": "2026-12-10T09:56:50+05:30"
+ "fetched_at": "2026-12-11T12:15:05+05:30"
 }

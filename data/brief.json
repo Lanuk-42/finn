@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-10T09:57:58+05:30",
- "data_as_of": "2026-12-10T09:57:57+05:30",
- "latest_trading_day": "2026-12-10",
+ "generated_at": "2026-12-11T12:16:15+05:30",
+ "data_as_of": "2026-12-11T12:16:15+05:30",
+ "latest_trading_day": "2026-12-11",
  "fetch": {
   "RELIANCE": {
    "announcements": "bse_api",
@@ -127,9 +127,9 @@
     "pat_yoy": 33.8
    },
    "metrics_quarter": "Sep 2026",
-   "close": 1312.6,
-   "date": "2026-12-10",
-   "day_pct": -0.93,
+   "close": 1275.4,
+   "date": "2026-12-11",
+   "day_pct": -0.27,
    "screener_variant": "consolidated"
   },
   {
@@ -155,9 +155,9 @@
     "pat_yoy": 5.8
    },
    "metrics_quarter": "Sep 2026",
-   "close": 863.8,
-   "date": "2026-12-10",
-   "day_pct": -0.31,
+   "close": 858.9,
+   "date": "2026-12-11",
+   "day_pct": 0.57,
    "screener_variant": "consolidated"
   },
   {
@@ -183,9 +183,9 @@
     "pat_yoy": 14.9
    },
    "metrics_quarter": "Sep 2026",
-   "close": 2664.4,
-   "date": "2026-12-10",
-   "day_pct": -1.06,
+   "close": 2637.4,
+   "date": "2026-12-11",
+   "day_pct": -1.22,
    "screener_variant": "consolidated"
   },
   {
@@ -211,9 +211,9 @@
     "pat_yoy": -36.2
    },
    "metrics_quarter": "Sep 2026",
-   "close": 1921.9,
-   "date": "2026-12-10",
-   "day_pct": 0.1,
+   "close": 1931.6,
+   "date": "2026-12-11",
+   "day_pct": 0.71,
    "screener_variant": "consolidated"
   },
   {
@@ -239,9 +239,9 @@
     "pat_yoy": 6.6
    },
    "metrics_quarter": "Sep 2026",
-   "close": 2565.7,
-   "date": "2026-12-10",
-   "day_pct": -0.39,
+   "close": 2572.0,
+   "date": "2026-12-11",
+   "day_pct": -0.03,
    "screener_variant": "consolidated"
   },
   {
@@ -267,9 +267,9 @@
     "pat_yoy": -44.9
    },
    "metrics_quarter": "Sep 2026",
-   "close": 12768.0,
-   "date": "2026-12-10",
-   "day_pct": -0.98,
+   "close": 12380.0,
+   "date": "2026-12-11",
+   "day_pct": -1.35,
    "screener_variant": "consolidated"
   },
   {
@@ -295,9 +295,9 @@
     "pat_yoy": 42.9
    },
    "metrics_quarter": "Sep 2026",
-   "close": 7465.0,
-   "date": "2026-12-10",
-   "day_pct": -0.99,
+   "close": 7312.5,
+   "date": "2026-12-11",
+   "day_pct": -3.01,
    "screener_variant": "consolidated"
   },
   {
@@ -323,9 +323,9 @@
     "pat_yoy": -25.3
    },
    "metrics_quarter": "Sep 2026",
-   "close": 6280.5,
-   "date": "2026-12-10",
-   "day_pct": -2.25,
+   "close": 6237.5,
+   "date": "2026-12-11",
+   "day_pct": -2.92,
    "screener_variant": "consolidated"
   },
   {
@@ -351,9 +351,9 @@
     "pat_yoy": 234.5
    },
    "metrics_quarter": "Sep 2026",
-   "close": 1610.8,
-   "date": "2026-12-10",
-   "day_pct": -1.52,
+   "close": 1607.9,
+   "date": "2026-12-11",
+   "day_pct": 1.25,
    "screener_variant": "consolidated"
   },
   {
@@ -379,9 +379,9 @@
     "pat_yoy": 20.0
    },
    "metrics_quarter": "Sep 2026",
-   "close": 207.13,
-   "date": "2026-12-10",
-   "day_pct": -0.89,
+   "close": 205.35,
+   "date": "2026-12-11",
+   "day_pct": -1.74,
    "screener_variant": "standalone"
   },
   {
@@ -407,9 +407,9 @@
     "pat_yoy": 19.7
    },
    "metrics_quarter": "Sep 2026",
-   "close": 418.3,
-   "date": "2026-12-10",
-   "day_pct": 1.6,
+   "close": 420.0,
+   "date": "2026-12-11",
+   "day_pct": 0.17,
    "screener_variant": "consolidated"
   },
   {
@@ -435,9 +435,9 @@
     "pat_yoy": -22.2
    },
    "metrics_quarter": "Sep 2026",
-   "close": 2087.1,
-   "date": "2026-12-10",
-   "day_pct": -1.74,
+   "close": 2097.9,
+   "date": "2026-12-11",
+   "day_pct": -1.23,
    "screener_variant": "consolidated"
   },
   {
@@ -463,9 +463,9 @@
     "pat_yoy": 40.5
    },
    "metrics_quarter": "Sep 2026",
-   "close": 1756.0,
-   "date": "2026-12-10",
-   "day_pct": -0.2,
+   "close": 1744.2,
+   "date": "2026-12-11",
+   "day_pct": -1.33,
    "screener_variant": "consolidated"
   },
   {
@@ -491,9 +491,9 @@
     "pat_yoy": -26.4
    },
    "metrics_quarter": "Sep 2026",
-   "close": 13689.0,
-   "date": "2026-12-10",
-   "day_pct": 0.47,
+   "close": 13735.0,
+   "date": "2026-12-11",
+   "day_pct": 0.56,
    "screener_variant": "consolidated"
   },
   {
@@ -519,9 +519,9 @@
     "pat_yoy": 25.5
    },
    "metrics_quarter": "Sep 2026",
-   "close": 3233.0,
-   "date": "2026-12-10",
-   "day_pct": -1.88,
+   "close": 3210.9,
+   "date": "2026-12-11",
+   "day_pct": -1.07,
    "screener_variant": "consolidated"
   },
   {
@@ -547,9 +547,9 @@
     "pat_yoy": 6.3
    },
    "metrics_quarter": "Sep 2026",
-   "close": 5135.5,
-   "date": "2026-12-10",
-   "day_pct": -0.37,
+   "close": 5027.5,
+   "date": "2026-12-11",
+   "day_pct": -1.65,
    "screener_variant": "consolidated"
   },
   {
@@ -575,9 +575,9 @@
     "pat_yoy": -21.3
    },
    "metrics_quarter": "Sep 2026",
-   "close": 1558.8,
-   "date": "2026-12-10",
-   "day_pct": -2.05,
+   "close": 1583.0,
+   "date": "2026-12-11",
+   "day_pct": 1.03,
    "screener_variant": "consolidated"
   },
   {
@@ -603,13 +603,117 @@
     "pat_yoy": 6.2
    },
    "metrics_quarter": "Sep 2026",
-   "close": 1483.7,
-   "date": "2026-12-10",
-   "day_pct": -0.36,
+   "close": 1481.1,
+   "date": "2026-12-11",
+   "day_pct": -0.56,
    "screener_variant": "consolidated"
   }
  ],
  "filings": [
+  {
+   "id": "0a07afb94679",
+   "symbol": "RELIANCE",
+   "ts": "2026-12-11T12:09:40+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Press Release / Media Release",
+   "headline": "Please find attached a media release by the Company, titled \"Gas Migration Dispute Settlement Agreement with RIL restores Govt. with principal and interest at current exchange rate\".",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/78a4ca53-4d20-4132-a0dc-3bd2bcae664e.pdf",
+   "source": "bse_api",
+   "category": "press_release",
+   "tier": "Routine",
+   "rule": "press_release",
+   "basis": "title"
+  },
+  {
+   "id": "f976a878bb4f",
+   "symbol": "RELIANCE",
+   "ts": "2026-12-11T11:53:39+05:30",
+   "title": "Update To Disclosure Dated March 4, 2025 On The KG D6 - Gas Migration Claims Against Reliance Industries Limited (RIL) By Government Of India (Goi)",
+   "headline": "Update to disclosure dated March 4, 2025 on the KG D6- Gas migration Claims against Reliance Industries Limited (RIL) by Government of India (GoI)",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/6484253b-0cdd-4b16-9a52-2ae19f537b6e.pdf",
+   "source": "bse_api",
+   "category": "unclassified",
+   "tier": "Routine",
+   "rule": "no_material_keyword",
+   "basis": "none"
+  },
+  {
+   "id": "cff9d6605b7f",
+   "symbol": "LUPIN",
+   "ts": "2026-12-10T21:59:10+05:30",
+   "title": "Announcement Under Regulation 30 - Litigation",
+   "headline": "Settlement of Litigation",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/71768bfa-89d6-4bf8-b175-5332b83b28c0.pdf",
+   "source": "bse_api",
+   "category": "litigation",
+   "tier": "Act",
+   "rule": "litigation",
+   "basis": "title"
+  },
+  {
+   "id": "1eb384abfd52",
+   "symbol": "CHOLAFIN",
+   "ts": "2026-12-10T20:57:01+05:30",
+   "title": "Shareholder Meeting / Postal Ballot-Scrutinizer\"s Report",
+   "headline": "Enclosed the scrutinizer report and the voting results",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/b3f46992-ae32-40d5-bff6-53d8722a75d6.pdf",
+   "source": "bse_api",
+   "category": "postal_ballot",
+   "tier": "Routine",
+   "rule": "voting_results",
+   "basis": "title"
+  },
+  {
+   "id": "7e64cdcdbbe4",
+   "symbol": "BEL",
+   "ts": "2026-12-10T15:15:02+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Award_of_Order_Receipt_of_Order",
+   "headline": "BEL receives orders worth Rs.755 Crore.",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/ac16929c-a97d-430d-bf78-25e355b7e826.pdf",
+   "source": "bse_api",
+   "category": "press_release",
+   "tier": "Note",
+   "rule": "order_win",
+   "basis": "title"
+  },
+  {
+   "id": "159e3d2ccdba",
+   "symbol": "ASIANPAINT",
+   "ts": "2026-12-10T13:59:39+05:30",
+   "title": "ESG Rating",
+   "headline": "Find enclosed the communication pertaining to the ESG Rating received by the Company from CFC Finlease Private Limited",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/327959b6-1c78-4eac-aaac-a64c8a71ef84.pdf",
+   "source": "bse_api",
+   "category": "unclassified",
+   "tier": "Routine",
+   "rule": "compliance_cert",
+   "basis": "title"
+  },
+  {
+   "id": "17eec2335967",
+   "symbol": "HDFCBANK",
+   "ts": "2026-12-10T12:05:27+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
+   "headline": "Newspaper publication confirming the dispatch of Postal Ballot Notice",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/118f949f-6550-42df-9214-a44214df2ba3.pdf",
+   "source": "bse_api",
+   "category": "unclassified",
+   "tier": "Routine",
+   "rule": "newspaper",
+   "basis": "title"
+  },
+  {
+   "id": "c4dec19102dc",
+   "symbol": "TCS",
+   "ts": "2026-12-10T12:01:56+05:30",
+   "title": "Press Release - TCS Selected By Agfa To Support The AI-Led Transformation Of Its Global IT Operations",
+   "headline": "Press release - TCS selected by Agfa to support the AI-led transformation of its global IT operations",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/4ec238ae-8d5a-4c80-927e-2b1eb0e26717.pdf",
+   "source": "bse_api",
+   "category": "press_release",
+   "tier": "Routine",
+   "rule": "press_release",
+   "basis": "title"
+  },
   {
    "id": "8545fddb0db4",
    "symbol": "CHOLAFIN",
@@ -25773,14 +25877,6 @@
  "moves": {
   "RELIANCE": [
    {
-    "date": "2026-07-31",
-    "close": 1307.8,
-    "pct": 1.15,
-    "volx": 0.73,
-    "filings": [],
-    "explained": false
-   },
-   {
     "date": "2026-08-03",
     "close": 1319.0,
     "pct": 0.86,
@@ -26665,25 +26761,25 @@
    },
    {
     "date": "2026-12-10",
-    "close": 1312.6,
-    "pct": -0.93,
-    "volx": 0.12,
+    "close": 1278.8,
+    "pct": -3.48,
+    "volx": 1.23,
     "filings": [],
+    "explained": false
+   },
+   {
+    "date": "2026-12-11",
+    "close": 1275.4,
+    "pct": -0.27,
+    "volx": 0.41,
+    "filings": [
+     "f976a878bb4f",
+     "0a07afb94679"
+    ],
     "explained": false
    }
   ],
   "HDFCBANK": [
-   {
-    "date": "2026-07-31",
-    "close": 748.15,
-    "pct": -0.77,
-    "volx": 0.78,
-    "filings": [
-     "f6dd3d985496",
-     "1e171a946df4"
-    ],
-    "explained": false
-   },
    {
     "date": "2026-08-03",
     "close": 753.0,
@@ -27569,24 +27665,27 @@
    },
    {
     "date": "2026-12-10",
-    "close": 863.8,
-    "pct": -0.31,
-    "volx": 0.13,
+    "close": 854.0,
+    "pct": -1.44,
+    "volx": 0.64,
     "filings": [
-     "a6c044bb867f"
+     "a6c044bb867f",
+     "17eec2335967"
+    ],
+    "explained": false
+   },
+   {
+    "date": "2026-12-11",
+    "close": 858.9,
+    "pct": 0.57,
+    "volx": 0.35,
+    "filings": [
+     "17eec2335967"
     ],
     "explained": false
    }
   ],
   "TCS": [
-   {
-    "date": "2026-07-31",
-    "close": 2365.6,
-    "pct": -2.72,
-    "volx": 0.87,
-    "filings": [],
-    "explained": false
-   },
    {
     "date": "2026-08-03",
     "close": 2473.7,
@@ -28469,40 +28568,27 @@
    },
    {
     "date": "2026-12-10",
-    "close": 2664.4,
-    "pct": -1.06,
-    "volx": 0.26,
+    "close": 2670.1,
+    "pct": -0.85,
+    "volx": 0.83,
     "filings": [
-     "ddf8ec4e6a7b"
+     "ddf8ec4e6a7b",
+     "c4dec19102dc"
+    ],
+    "explained": false
+   },
+   {
+    "date": "2026-12-11",
+    "close": 2637.4,
+    "pct": -1.22,
+    "volx": 0.42,
+    "filings": [
+     "c4dec19102dc"
     ],
     "explained": false
    }
   ],
   "SUNPHARMA": [
-   {
-    "date": "2026-07-30",
-    "close": 2001.1,
-    "pct": 0.56,
-    "volx": 0.94,
-    "filings": [
-     "35c4670c7864"
-    ],
-    "explained": false
-   },
-   {
-    "date": "2026-07-31",
-    "close": 1990.5,
-    "pct": -0.53,
-    "volx": 2.06,
-    "filings": [
-     "ecce58e6b11e",
-     "558e5f70b3f6",
-     "17bd018de4a0",
-     "8bc7c2895d64",
-     "b9d148d411ad"
-    ],
-    "explained": true
-   },
    {
     "date": "2026-08-03",
     "close": 1963.5,
@@ -29369,25 +29455,31 @@
     "explained": false
    },
    {
+    "date": "2026-12-09",
+    "close": 1937.1,
+    "pct": 0.89,
+    "volx": 0.7,
+    "filings": [],
+    "explained": false
+   },
+   {
     "date": "2026-12-10",
-    "close": 1921.9,
-    "pct": 0.1,
-    "volx": 0.06,
+    "close": 1918.0,
+    "pct": -0.99,
+    "volx": 0.93,
+    "filings": [],
+    "explained": false
+   },
+   {
+    "date": "2026-12-11",
+    "close": 1931.6,
+    "pct": 0.71,
+    "volx": 0.38,
     "filings": [],
     "explained": false
    }
   ],
   "ASIANPAINT": [
-   {
-    "date": "2026-07-31",
-    "close": 2747.3,
-    "pct": 0.04,
-    "volx": 0.88,
-    "filings": [
-     "20cd997cdf35"
-    ],
-    "explained": false
-   },
    {
     "date": "2026-08-03",
     "close": 2810.0,
@@ -30269,27 +30361,26 @@
    },
    {
     "date": "2026-12-10",
-    "close": 2565.7,
-    "pct": -0.39,
-    "volx": 0.08,
-    "filings": [],
+    "close": 2572.7,
+    "pct": -0.12,
+    "volx": 0.32,
+    "filings": [
+     "159e3d2ccdba"
+    ],
+    "explained": false
+   },
+   {
+    "date": "2026-12-11",
+    "close": 2572.0,
+    "pct": -0.03,
+    "volx": 0.18,
+    "filings": [
+     "159e3d2ccdba"
+    ],
     "explained": false
    }
   ],
   "DIXON": [
-   {
-    "date": "2026-07-31",
-    "close": 14049.0,
-    "pct": -2.02,
-    "volx": 0.98,
-    "filings": [
-     "d816e7a8d28e",
-     "9e183c9057cd",
-     "ad49a4735a83",
-     "ccc993b7da85"
-    ],
-    "explained": true
-   },
    {
     "date": "2026-08-03",
     "close": 13892.0,
@@ -31234,12 +31325,20 @@
    },
    {
     "date": "2026-12-10",
-    "close": 12768.0,
-    "pct": -0.98,
-    "volx": 0.35,
+    "close": 12550.0,
+    "pct": -2.68,
+    "volx": 1.2,
     "filings": [
      "c4ef611ab0d4"
     ],
+    "explained": false
+   },
+   {
+    "date": "2026-12-11",
+    "close": 12380.0,
+    "pct": -1.35,
+    "volx": 0.61,
+    "filings": [],
     "explained": false
    }
   ],
@@ -32124,10 +32223,10 @@
     "explained": false
    },
    {
-    "date": "2026-12-10",
-    "close": 7465.0,
-    "pct": -0.99,
-    "volx": 0.15,
+    "date": "2026-12-11",
+    "close": 7312.5,
+    "pct": -3.01,
+    "volx": 0.24,
     "filings": [],
     "explained": false
    }
@@ -33120,23 +33219,15 @@
     "explained": false
    },
    {
-    "date": "2026-12-10",
-    "close": 6280.5,
-    "pct": -2.25,
-    "volx": 0.17,
+    "date": "2026-12-11",
+    "close": 6237.5,
+    "pct": -2.92,
+    "volx": 0.33,
     "filings": [],
     "explained": false
    }
   ],
   "DEEPAKNTR": [
-   {
-    "date": "2026-07-31",
-    "close": 1662.2,
-    "pct": 1.11,
-    "volx": 0.8,
-    "filings": [],
-    "explained": false
-   },
    {
     "date": "2026-08-03",
     "close": 1713.8,
@@ -33941,9 +34032,17 @@
    },
    {
     "date": "2026-12-10",
-    "close": 1610.8,
-    "pct": -1.52,
-    "volx": 0.14,
+    "close": 1588.0,
+    "pct": -2.91,
+    "volx": 0.75,
+    "filings": [],
+    "explained": false
+   },
+   {
+    "date": "2026-12-11",
+    "close": 1607.9,
+    "pct": 1.25,
+    "volx": 0.49,
     "filings": [],
     "explained": false
    }
@@ -34797,25 +34896,15 @@
     "explained": false
    },
    {
-    "date": "2026-12-10",
-    "close": 207.13,
-    "pct": -0.89,
-    "volx": 0.06,
+    "date": "2026-12-11",
+    "close": 205.35,
+    "pct": -1.74,
+    "volx": 0.25,
     "filings": [],
     "explained": false
    }
   ],
   "BEL": [
-   {
-    "date": "2026-07-31",
-    "close": 387.85,
-    "pct": 0.77,
-    "volx": 1.45,
-    "filings": [
-     "0999a205dd50"
-    ],
-    "explained": true
-   },
    {
     "date": "2026-08-03",
     "close": 392.15,
@@ -35637,11 +35726,23 @@
    },
    {
     "date": "2026-12-10",
-    "close": 418.3,
-    "pct": 1.6,
-    "volx": 0.37,
-    "filings": [],
-    "explained": false
+    "close": 419.3,
+    "pct": 1.85,
+    "volx": 1.47,
+    "filings": [
+     "7e64cdcdbbe4"
+    ],
+    "explained": true
+   },
+   {
+    "date": "2026-12-11",
+    "close": 420.0,
+    "pct": 0.17,
+    "volx": 0.41,
+    "filings": [
+     "7e64cdcdbbe4"
+    ],
+    "explained": true
    }
   ],
   "LUPIN": [
@@ -36548,27 +36649,18 @@
     "explained": false
    },
    {
-    "date": "2026-12-10",
-    "close": 2087.1,
-    "pct": -1.74,
-    "volx": 0.13,
+    "date": "2026-12-11",
+    "close": 2097.9,
+    "pct": -1.23,
+    "volx": 0.1,
     "filings": [
+     "cff9d6605b7f",
      "7a39f1dd1b21"
     ],
-    "explained": false
+    "explained": true
    }
   ],
   "CHOLAFIN": [
-   {
-    "date": "2026-07-30",
-    "close": 1773.8,
-    "pct": -1.61,
-    "volx": 0.79,
-    "filings": [
-     "404cf93ca2b8"
-    ],
-    "explained": false
-   },
    {
     "date": "2026-07-31",
     "close": 1849.9,
@@ -37373,44 +37465,28 @@
     "explained": false
    },
    {
-    "date": "2026-12-10",
-    "close": 1756.0,
-    "pct": -0.2,
-    "volx": 0.04,
+    "date": "2026-12-09",
+    "close": 1767.7,
+    "pct": 0.47,
+    "volx": 1.2,
     "filings": [
      "8545fddb0db4"
+    ],
+    "explained": true
+   },
+   {
+    "date": "2026-12-11",
+    "close": 1744.2,
+    "pct": -1.33,
+    "volx": 0.15,
+    "filings": [
+     "8545fddb0db4",
+     "1eb384abfd52"
     ],
     "explained": true
    }
   ],
   "MARUTI": [
-   {
-    "date": "2026-07-30",
-    "close": 14188.0,
-    "pct": 1.72,
-    "volx": 1.59,
-    "filings": [
-     "b4c331c55de7",
-     "8e8cb2b3f005"
-    ],
-    "explained": true
-   },
-   {
-    "date": "2026-07-31",
-    "close": 14234.0,
-    "pct": 0.32,
-    "volx": 1.31,
-    "filings": [
-     "a56ff01ea74c",
-     "b4c331c55de7",
-     "8e8cb2b3f005",
-     "6b242f366a7c",
-     "1ddac9c76cd1",
-     "d2844f2e3605",
-     "c929e13ca947"
-    ],
-    "explained": true
-   },
    {
     "date": "2026-08-03",
     "close": 14150.0,
@@ -38281,25 +38357,31 @@
     "explained": false
    },
    {
+    "date": "2026-12-09",
+    "close": 13500.0,
+    "pct": -0.92,
+    "volx": 0.47,
+    "filings": [],
+    "explained": false
+   },
+   {
     "date": "2026-12-10",
-    "close": 13689.0,
-    "pct": 0.47,
-    "volx": 0.11,
+    "close": 13659.0,
+    "pct": 1.18,
+    "volx": 0.59,
+    "filings": [],
+    "explained": false
+   },
+   {
+    "date": "2026-12-11",
+    "close": 13735.0,
+    "pct": 0.56,
+    "volx": 0.31,
     "filings": [],
     "explained": false
    }
   ],
   "TRENT": [
-   {
-    "date": "2026-07-31",
-    "close": 3005.9,
-    "pct": 0.22,
-    "volx": 0.42,
-    "filings": [
-     "5d5196d86e2a"
-    ],
-    "explained": false
-   },
    {
     "date": "2026-08-03",
     "close": 3050.0,
@@ -39140,25 +39222,22 @@
    },
    {
     "date": "2026-12-10",
-    "close": 3233.0,
-    "pct": -1.88,
-    "volx": 0.12,
+    "close": 3245.7,
+    "pct": -1.5,
+    "volx": 0.82,
+    "filings": [],
+    "explained": false
+   },
+   {
+    "date": "2026-12-11",
+    "close": 3210.9,
+    "pct": -1.07,
+    "volx": 0.18,
     "filings": [],
     "explained": false
    }
   ],
   "JKCEMENT": [
-   {
-    "date": "2026-07-30",
-    "close": 5567.0,
-    "pct": -1.33,
-    "volx": 0.47,
-    "filings": [
-     "692c31451733",
-     "2b692b616153"
-    ],
-    "explained": true
-   },
    {
     "date": "2026-07-31",
     "close": 5444.0,
@@ -39970,23 +40049,23 @@
     "explained": false
    },
    {
-    "date": "2026-12-10",
-    "close": 5135.5,
-    "pct": -0.37,
-    "volx": 0.04,
+    "date": "2026-12-09",
+    "close": 5112.0,
+    "pct": -0.82,
+    "volx": 0.42,
+    "filings": [],
+    "explained": false
+   },
+   {
+    "date": "2026-12-11",
+    "close": 5027.5,
+    "pct": -1.65,
+    "volx": 0.32,
     "filings": [],
     "explained": false
    }
   ],
   "SAFARI": [
-   {
-    "date": "2026-07-30",
-    "close": 1563.7,
-    "pct": -2.31,
-    "volx": 0.35,
-    "filings": [],
-    "explained": false
-   },
    {
     "date": "2026-07-31",
     "close": 1559.6,
@@ -40777,27 +40856,23 @@
     "explained": false
    },
    {
-    "date": "2026-12-10",
-    "close": 1558.8,
-    "pct": -2.05,
-    "volx": 0.06,
+    "date": "2026-12-09",
+    "close": 1566.9,
+    "pct": -1.55,
+    "volx": 0.49,
+    "filings": [],
+    "explained": false
+   },
+   {
+    "date": "2026-12-11",
+    "close": 1583.0,
+    "pct": 1.03,
+    "volx": 0.2,
     "filings": [],
     "explained": false
    }
   ],
   "GRAVITA": [
-   {
-    "date": "2026-07-31",
-    "close": 1616.4,
-    "pct": 2.43,
-    "volx": 0.98,
-    "filings": [
-     "7f569b87d6ae",
-     "81fe16c90fb7",
-     "9def830d8ff2"
-    ],
-    "explained": true
-   },
    {
     "date": "2026-08-03",
     "close": 1663.9,
@@ -41735,15 +41810,23 @@
    },
    {
     "date": "2026-12-10",
-    "close": 1483.7,
-    "pct": -0.36,
-    "volx": 0.06,
+    "close": 1489.4,
+    "pct": 0.03,
+    "volx": 0.52,
     "filings": [
      "2870a60c48d0",
      "af21458a5400",
      "bf322addd1c4"
     ],
     "explained": true
+   },
+   {
+    "date": "2026-12-11",
+    "close": 1481.1,
+    "pct": -0.56,
+    "volx": 0.54,
+    "filings": [],
+    "explained": false
    }
   ]
  },

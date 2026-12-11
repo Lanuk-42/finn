@@ -3,10 +3,10 @@
  "name": "Cholamandalam Investment & Finance Company Ltd",
  "about": "Cholamandalam Investment & Finance Company is one of the premier diversified non-banking finance companies in India, engaged in providing vehicle finance, home loans and Loan against property. [1]",
  "ratios": {
-  "Market Cap": "₹ 1,50,680 Cr.",
-  "Current Price": "₹ 1,757",
+  "Market Cap": "₹ 1,49,869 Cr.",
+  "Current Price": "₹ 1,747",
   "High / Low": "₹ 1,952 / 1,299",
-  "Stock P/E": "24.2",
+  "Stock P/E": "24.1",
   "Book Value": "₹ 403",
   "Dividend Yield": "0.11 %",
   "ROCE": "9.71 %",
@@ -932,6 +932,11 @@
  ],
  "filings": [
   {
+   "title": "Shareholder Meeting / Postal Ballot-Scrutinizer\"s Report",
+   "ts": "2026-12-10T20:57:01+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b3f46992-ae32-40d5-bff6-53d8722a75d6.pdf"
+  },
+  {
    "title": "Announcement under Regulation 30 (LODR)-Allotment",
    "ts": "2026-12-09T19:04:39+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=a3ba2265-c6b6-40ba-be78-0642c7d9b6af.pdf"
@@ -950,14 +955,9 @@
    "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
    "ts": "2026-11-18T21:06:56+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=97de8544-23fa-4e7e-960e-96fafe0dfa0a.pdf"
-  },
-  {
-   "title": "Shareholder Meeting / Postal Ballot-Notice of Postal Ballot 9 Nov",
-   "ts": "2026-11-09T18:54:18+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=3ceef3ba-18f9-4d77-a990-fe2801500231.pdf"
   }
  ],
  "variant": "consolidated",
  "url": "https://www.screener.in/company/CHOLAFIN/consolidated/",
- "fetched_at": "2026-12-10T09:57:36+05:30"
+ "fetched_at": "2026-12-11T12:15:53+05:30"
 }

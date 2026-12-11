@@ -3,10 +3,10 @@
  "name": "Trent Ltd",
  "about": "Trent Ltd is engaged in retailing of apparels, footwear, accessories, toys, games, food, grocery & non food products through various of its retail formats/ concepts. [1]",
  "ratios": {
-  "Market Cap": "₹ 1,73,122 Cr.",
-  "Current Price": "₹ 3,247",
+  "Market Cap": "₹ 1,71,258 Cr.",
+  "Current Price": "₹ 3,212",
   "High / Low": "₹ 3,488 / 2,184",
-  "Stock P/E": "90.4",
+  "Stock P/E": "89.4",
   "Book Value": "₹ 146",
   "Dividend Yield": "0.12 %",
   "ROCE": "28.3 %",
@@ -824,6 +824,10 @@
  },
  "concalls": [
   {
+   "period": "Oct 2026",
+   "transcript_url": null
+  },
+  {
    "period": "Aug 2026",
    "transcript_url": null
   },
@@ -909,5 +913,5 @@
  ],
  "variant": "consolidated",
  "url": "https://www.screener.in/company/TRENT/consolidated/",
- "fetched_at": "2026-12-10T09:57:44+05:30"
+ "fetched_at": "2026-12-11T12:16:01+05:30"
 }
