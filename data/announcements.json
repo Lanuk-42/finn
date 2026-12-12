@@ -2806,6 +2806,24 @@
  ],
  "SUNPHARMA": [
   {
+   "ts": "2026-12-11T20:46:36+05:30",
+   "title": "Update About Subsidiary Company",
+   "headline": "Update about Subsidiary Company",
+   "category": "Company Update",
+   "subcategory": "General",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/d2241d48-66ef-47f5-b555-015c2e7d9edc.pdf",
+   "source": "bse_api"
+  },
+  {
+   "ts": "2026-12-11T19:18:34+05:30",
+   "title": "Completion Of Acquisition Of Organon & Co.",
+   "headline": "Completion of Acquisition of Organon & Co.",
+   "category": "Company Update",
+   "subcategory": "General",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/2aff9fda-4672-4077-942f-53c5fb2ff950.pdf",
+   "source": "bse_api"
+  },
+  {
    "ts": "2026-12-02T17:17:14+05:30",
    "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
    "headline": "Newspaper Advertisements about transfer of equity shares and unclaimed dividends to the Investor Education and Protection Fund (IEPF)",
@@ -3647,6 +3665,15 @@
   }
  ],
  "ASIANPAINT": [
+  {
+   "ts": "2026-12-11T15:06:18+05:30",
+   "title": "Closure of Trading Window",
+   "headline": "This is to inform you that the trading window for trading in the securities of the Company will be closed from Friday, 18th December 2026 until 2 (two) trading days from the date of declaration ....",
+   "category": "Insider Trading / SAST",
+   "subcategory": "Closure of Trading Window",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/83568ee6-4222-44b1-bad4-00277abf1e58.pdf",
+   "source": "bse_api"
+  },
   {
    "ts": "2026-12-10T13:59:39+05:30",
    "title": "ESG Rating",
@@ -11174,6 +11201,33 @@
   }
  ],
  "MARUTI": [
+  {
+   "ts": "2026-12-11T16:33:24+05:30",
+   "title": "ESG Rating By SES ESG Research Private Limited",
+   "headline": "ESG rating by SES ESG Research Private Limited",
+   "category": "Company Update",
+   "subcategory": "General",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/cefcc62b-df93-4b85-afab-632a2c7d3ba8.pdf",
+   "source": "bse_api"
+  },
+  {
+   "ts": "2026-12-11T15:17:18+05:30",
+   "title": "Intimation Under Regulation 30 Of The Securities And Exchange Board Of India (Listing Obligations And Disclosure Requirements) Regulations, 2015",
+   "headline": "Intimation under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+   "category": "Company Update",
+   "subcategory": "General",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/626e490b-c43c-4087-accf-47e1ca411e1d.pdf",
+   "source": "bse_api"
+  },
+  {
+   "ts": "2026-12-11T14:59:52+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
+   "headline": "Copy of notice published in newspaper",
+   "category": "Company Update",
+   "subcategory": "Newspaper Publication",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/484de70e-5b26-43c0-bd97-de2502cded57.pdf",
+   "source": "bse_api"
+  },
   {
    "ts": "2026-12-01T12:43:08+05:30",
    "title": "Maruti Suzuki Production Volume: November 2026",

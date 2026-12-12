@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-11T12:15:03+05:30",
+ "run_at": "2026-12-12T12:12:00+05:30",
  "stocks": {
   "RELIANCE": {
    "prices": {
@@ -24,7 +24,7 @@
      {
       "source": "bse_api",
       "ok": true,
-      "n": 82
+      "n": 81
      }
     ],
     "stored_total": 112
@@ -111,10 +111,10 @@
      {
       "source": "bse_api",
       "ok": true,
-      "n": 72
+      "n": 73
      }
     ],
-    "stored_total": 97
+    "stored_total": 99
    }
   },
   "ASIANPAINT": {
@@ -140,10 +140,10 @@
      {
       "source": "bse_api",
       "ok": true,
-      "n": 88
+      "n": 89
      }
     ],
-    "stored_total": 120
+    "stored_total": 121
    }
   },
   "DIXON": {
@@ -179,7 +179,7 @@
    "prices": {
     "ok": true,
     "source": "yfinance",
-    "n": 125,
+    "n": 126,
     "last": "2026-12-11"
    },
    "screener": {
@@ -208,7 +208,7 @@
    "prices": {
     "ok": true,
     "source": "yfinance",
-    "n": 125,
+    "n": 126,
     "last": "2026-12-11"
    },
    "screener": {
@@ -266,7 +266,7 @@
    "prices": {
     "ok": true,
     "source": "yfinance",
-    "n": 125,
+    "n": 126,
     "last": "2026-12-11"
    },
    "screener": {
@@ -324,7 +324,7 @@
    "prices": {
     "ok": true,
     "source": "yfinance",
-    "n": 125,
+    "n": 126,
     "last": "2026-12-11"
    },
    "screener": {
@@ -353,7 +353,7 @@
    "prices": {
     "ok": true,
     "source": "yfinance",
-    "n": 125,
+    "n": 126,
     "last": "2026-12-11"
    },
    "screener": {
@@ -401,10 +401,10 @@
      {
       "source": "bse_api",
       "ok": true,
-      "n": 83
+      "n": 86
      }
     ],
-    "stored_total": 104
+    "stored_total": 107
    }
   },
   "TRENT": {
@@ -440,7 +440,7 @@
    "prices": {
     "ok": true,
     "source": "yfinance",
-    "n": 125,
+    "n": 126,
     "last": "2026-12-11"
    },
    "screener": {
@@ -469,7 +469,7 @@
    "prices": {
     "ok": true,
     "source": "yfinance",
-    "n": 125,
+    "n": 126,
     "last": "2026-12-11"
    },
    "screener": {
@@ -524,5 +524,5 @@
    }
   }
  },
- "finished_at": "2026-12-11T12:16:15+05:30"
+ "finished_at": "2026-12-12T12:13:07+05:30"
 }
