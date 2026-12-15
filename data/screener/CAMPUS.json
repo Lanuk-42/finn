@@ -3,12 +3,12 @@
  "name": "Campus Activewear Ltd",
  "about": "Campus Activewear Limited (“Campus”) was incorporated on September 24, 2008, and is one of India’s largest sports and athleisure footwear brands in terms of value and volume. The company manufactures and distributes a variety of footwear like Running Shoes, Walking Shoes, Casual Shoes, Floaters, Slippers, Flip Flops, and Sandals, available in multiple colors, styles, and at affordable prices. [1]",
  "ratios": {
-  "Market Cap": "₹ 6,282 Cr.",
-  "Current Price": "₹ 205",
+  "Market Cap": "₹ 6,351 Cr.",
+  "Current Price": "₹ 208",
   "High / Low": "₹ 285 / 182",
-  "Stock P/E": "39.7",
+  "Stock P/E": "40.1",
   "Book Value": "₹ 29.9",
-  "Dividend Yield": "0.73 %",
+  "Dividend Yield": "0.69 %",
   "ROCE": "21.2 %",
   "ROE": "18.0 %",
   "Face Value": "₹ 5.00"
@@ -789,6 +789,11 @@
  ],
  "filings": [
   {
+   "title": "Disclosure Under Regulation 30 Read With Schedule III Of SEBI (LODR) Regulations, 2015",
+   "ts": "2026-12-12T16:48:26+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=908f46b7-3b08-489a-a5f5-fe78392ad6da.pdf"
+  },
+  {
    "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
    "ts": "2026-12-04T12:50:17+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=a86b40e5-949e-48d1-b5e8-b315d78ed38c.pdf"
@@ -807,14 +812,9 @@
    "title": "Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS",
    "ts": "2026-11-25T16:38:01+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=76b538f5-bf49-4624-bd45-d73fa3ee8a21.pdf"
-  },
-  {
-   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
-   "ts": "2026-11-23T18:38:54+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5fc54cd7-6219-4b00-9170-ee7cd224c08b.pdf"
   }
  ],
  "variant": "standalone",
  "url": "https://www.screener.in/company/CAMPUS/",
- "fetched_at": "2026-12-12T12:12:37+05:30"
+ "fetched_at": "2026-12-15T16:27:29+05:30"
 }

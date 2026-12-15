@@ -3,10 +3,10 @@
  "name": "Maruti Suzuki India Ltd",
  "about": "The Company was established in 1981. A joint venture agreement was signed between the Government of India and Suzuki Motor Corporation (SMC), Japan in 1982. The Company became a subsidiary of SMC in 2002.It is the market leader in passenger vehicle segment in India. In terms of production volume and sales, the Company is now SMC’s largest subsidiary. SMC currently holds 56.28% of its equity stake. The principal activities of the Company are manufacturing, purchase and sale of motor vehicles, components and spare parts.",
  "ratios": {
-  "Market Cap": "₹ 4,32,304 Cr.",
-  "Current Price": "₹ 13,750",
+  "Market Cap": "₹ 4,30,548 Cr.",
+  "Current Price": "₹ 13,694",
   "High / Low": "₹ 17,372 / 10,984",
-  "Stock P/E": "32.1",
+  "Stock P/E": "32.0",
   "Book Value": "₹ 3,467",
   "Dividend Yield": "1.02 %",
   "ROCE": "18.9 %",
@@ -994,6 +994,11 @@
  ],
  "filings": [
   {
+   "title": "Fire Incident At One Of The Company'S Suppliers",
+   "ts": "2026-12-12T22:03:22+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=9ec556c2-8048-443e-9441-935c95d9d6a5.pdf"
+  },
+  {
    "title": "ESG Rating By SES ESG Research Private Limited",
    "ts": "2026-12-11T16:33:24+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=cefcc62b-df93-4b85-afab-632a2c7d3ba8.pdf"
@@ -1012,14 +1017,9 @@
    "title": "Maruti Suzuki Production Volume: November 2026",
    "ts": "2026-12-01T12:43:08+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=cc4b310d-f239-442c-a600-b2a9538afb50.pdf"
-  },
-  {
-   "title": "Announcement under Regulation 30 (LODR)-Press Release / Media Release",
-   "ts": "2026-12-01T12:28:58+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=7f724413-9bc0-4344-9a56-d96f213ea42e.pdf"
   }
  ],
  "variant": "consolidated",
  "url": "https://www.screener.in/company/MARUTI/consolidated/",
- "fetched_at": "2026-12-12T12:12:50+05:30"
+ "fetched_at": "2026-12-15T16:27:48+05:30"
 }

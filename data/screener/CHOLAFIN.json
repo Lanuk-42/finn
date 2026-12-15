@@ -3,10 +3,10 @@
  "name": "Cholamandalam Investment & Finance Company Ltd",
  "about": "Cholamandalam Investment & Finance Company is one of the premier diversified non-banking finance companies in India, engaged in providing vehicle finance, home loans and Loan against property. [1]",
  "ratios": {
-  "Market Cap": "₹ 1,52,897 Cr.",
-  "Current Price": "₹ 1,783",
+  "Market Cap": "₹ 1,51,293 Cr.",
+  "Current Price": "₹ 1,764",
   "High / Low": "₹ 1,952 / 1,299",
-  "Stock P/E": "24.6",
+  "Stock P/E": "24.3",
   "Book Value": "₹ 403",
   "Dividend Yield": "0.11 %",
   "ROCE": "9.71 %",
@@ -932,6 +932,16 @@
  ],
  "filings": [
   {
+   "title": "Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS 15 Dec",
+   "ts": "2026-12-15T13:24:08+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e61cea1b-01f4-44f5-a751-11f632ace869.pdf"
+  },
+  {
+   "title": "Announcement under Regulation 30 (LODR)-Credit Rating",
+   "ts": "2026-12-15T13:05:04+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5723bcaa-84be-4381-ba92-59ab02fa02b0.pdf"
+  },
+  {
    "title": "Shareholder Meeting / Postal Ballot-Scrutinizer\"s Report",
    "ts": "2026-12-10T20:57:01+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b3f46992-ae32-40d5-bff6-53d8722a75d6.pdf"
@@ -945,19 +955,9 @@
    "title": "Announcement under Regulation 30 (LODR)-Demise",
    "ts": "2026-11-24T12:57:33+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ecf2ce34-af5b-4cd9-84ef-5b683cb970b5.pdf"
-  },
-  {
-   "title": "Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS",
-   "ts": "2026-11-19T17:24:20+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=c24c553c-3bcb-4b69-ac1d-04da559356e7.pdf"
-  },
-  {
-   "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
-   "ts": "2026-11-18T21:06:56+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=97de8544-23fa-4e7e-960e-96fafe0dfa0a.pdf"
   }
  ],
  "variant": "consolidated",
  "url": "https://www.screener.in/company/CHOLAFIN/consolidated/",
- "fetched_at": "2026-12-12T12:12:47+05:30"
+ "fetched_at": "2026-12-15T16:27:44+05:30"
 }

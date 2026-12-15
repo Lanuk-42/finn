@@ -3,12 +3,12 @@
  "name": "Tata Consultancy Services Ltd",
  "about": "Tata Consultancy Services is the flagship company and a part of Tata group. It is an IT services, consulting and business solutions organization that has been partnering with many of the world's largest businesses in their transformation journeys for over 50 years. TCS offers a consulting-led, cognitive powered, integrated portfolio of business, technology and engineering services and solutions. [1]",
  "ratios": {
-  "Market Cap": "₹ 9,57,563 Cr.",
-  "Current Price": "₹ 2,647",
+  "Market Cap": "₹ 9,52,263 Cr.",
+  "Current Price": "₹ 2,632",
   "High / Low": "₹ 3,350 / 1,976",
   "Stock P/E": "17.5",
   "Book Value": "₹ 329",
-  "Dividend Yield": "2.42 %",
+  "Dividend Yield": "2.44 %",
   "ROCE": "63.0 %",
   "ROE": "51.8 %",
   "Face Value": "₹ 1.00"
@@ -824,6 +824,10 @@
  },
  "concalls": [
   {
+   "period": "Dec 2026",
+   "transcript_url": null
+  },
+  {
    "period": "Oct 2026",
    "transcript_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=7dc14216-f892-46f1-bf82-5c7b387a83b9.pdf"
   },
@@ -1002,6 +1006,16 @@
  ],
  "filings": [
   {
+   "title": "Enterprise Cyber Resilience - TCS Pov",
+   "ts": "2026-12-14T18:14:41+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=db933338-2d0d-4686-9de3-8933d5a65070.pdf"
+  },
+  {
+   "title": "Press Release - TCS Launches 10Th Gemini Experience Center Globally And First In UK&I And Europe To Help Accelerate Agentic AI Transformation",
+   "ts": "2026-12-14T11:31:44+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=063b0181-a6ea-4891-ada1-20e0d812921b.pdf"
+  },
+  {
    "title": "Press Release - TCS Selected By Agfa To Support The AI-Led Transformation Of Its Global IT Operations",
    "ts": "2026-12-10T12:01:56+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=4ec238ae-8d5a-4c80-927e-2b1eb0e26717.pdf"
@@ -1015,19 +1029,9 @@
    "title": "Press Release - TCS Selected As The First Systems Integrator To Bring Mistral'S Crash Dynamics Model To Global Auto-Makers",
    "ts": "2026-12-08T11:30:39+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=6ab214f0-94d4-4eed-a1b4-4b5fa3e42579.pdf"
-  },
-  {
-   "title": "Press Release - TCS-SAP Future-Ready Skies Study: 51% Of Aerospace And Defense Companies See Manufacturing As A Leading Source Of AI Value",
-   "ts": "2026-12-04T11:35:55+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=97780c89-7987-4987-9b46-9f0df17cf8af.pdf"
-  },
-  {
-   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
-   "ts": "2026-11-30T19:27:42+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=78a7cc45-0737-4fbd-af9e-a304f0372aef.pdf"
   }
  ],
  "variant": "consolidated",
  "url": "https://www.screener.in/company/TCS/consolidated/",
- "fetched_at": "2026-12-12T12:12:09+05:30"
+ "fetched_at": "2026-12-15T16:27:00+05:30"
 }

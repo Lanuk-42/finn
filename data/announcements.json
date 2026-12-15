@@ -993,6 +993,24 @@
  ],
  "HDFCBANK": [
   {
+   "ts": "2026-12-14T20:02:53+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Change in Management",
+   "headline": "Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+   "category": "Company Update",
+   "subcategory": "Change in Management",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/84272419-aaf1-4ace-9e10-73bcf80d806d.pdf",
+   "source": "bse_api"
+  },
+  {
+   "ts": "2026-12-14T19:47:19+05:30",
+   "title": "Grant Of Stock Options And Restricted Stock Units Under ESOP/RSU Scheme",
+   "headline": "Grant of Stock Options and Restricted Stock Units under ESOP/ RSU scheme",
+   "category": "Company Update",
+   "subcategory": "General",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/15d45ee8-6e62-4da2-a3c8-b04f6634b670.pdf",
+   "source": "bse_api"
+  },
+  {
    "ts": "2026-12-10T12:05:27+05:30",
    "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
    "headline": "Newspaper publication confirming the dispatch of Postal Ballot Notice",
@@ -1876,6 +1894,24 @@
   }
  ],
  "TCS": [
+  {
+   "ts": "2026-12-14T18:14:41+05:30",
+   "title": "Enterprise Cyber Resilience - TCS Pov",
+   "headline": "Enterprise Cyber Resilience - TCS PoV",
+   "category": "Company Update",
+   "subcategory": "General",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/db933338-2d0d-4686-9de3-8933d5a65070.pdf",
+   "source": "bse_api"
+  },
+  {
+   "ts": "2026-12-14T11:31:44+05:30",
+   "title": "Press Release - TCS Launches 10Th Gemini Experience Center Globally And First In UK&I And Europe To Help Accelerate Agentic AI Transformation",
+   "headline": "Press Release - TCS launches 10th Gemini Experience Center globally and first in UK&I and Europe to help accelerate agentic AI transformation",
+   "category": "Company Update",
+   "subcategory": "General",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/063b0181-a6ea-4891-ada1-20e0d812921b.pdf",
+   "source": "bse_api"
+  },
   {
    "ts": "2026-12-10T12:01:56+05:30",
    "title": "Press Release - TCS Selected By Agfa To Support The AI-Led Transformation Of Its Global IT Operations",
@@ -3666,6 +3702,15 @@
  ],
  "ASIANPAINT": [
   {
+   "ts": "2026-12-15T14:14:21+05:30",
+   "title": "Disclosures under Reg. 31(1) and 31(2) of SEBI (SAST) Regulations, 2011.",
+   "headline": "The Exchange has received Disclosure under Regulation 31(1) and 31(2) of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011 on December 15, 2026 for Geetanjali Trading ....",
+   "category": "Insider Trading / SAST",
+   "subcategory": "Disclosures under Reg. 31(1) and 31(2) of SEBI (SAST) Regulations, 2011",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/6EEFC943_14DE_4C60_9857_74FBA27ADF3F_141404.pdf",
+   "source": "bse_api"
+  },
+  {
    "ts": "2026-12-11T15:06:18+05:30",
    "title": "Closure of Trading Window",
    "headline": "This is to inform you that the trading window for trading in the securities of the Company will be closed from Friday, 18th December 2026 until 2 (two) trading days from the date of declaration ....",
@@ -4726,6 +4771,15 @@
   }
  ],
  "DIXON": [
+  {
+   "ts": "2026-12-15T16:15:51+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
+   "headline": "Pursuant to the provisions of Regulations 30 and 46 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 read with Para A and Part A of Schedule III of the said ....",
+   "category": "Company Update",
+   "subcategory": "Analyst / Investor Meet",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/f19d15f3-fa93-4154-9a2a-695ad99ce91e.pdf",
+   "source": "bse_api"
+  },
   {
    "ts": "2026-12-09T11:38:32+05:30",
    "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
@@ -8536,6 +8590,15 @@
  ],
  "CAMPUS": [
   {
+   "ts": "2026-12-12T16:48:26+05:30",
+   "title": "Disclosure Under Regulation 30 Read With Schedule III Of SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015",
+   "headline": "The Company is organising a facility visit for non-institutional shareholders as per the attached letter.",
+   "category": "Company Update",
+   "subcategory": "General",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/908f46b7-3b08-489a-a5f5-fe78392ad6da.pdf",
+   "source": "bse_api"
+  },
+  {
    "ts": "2026-12-04T12:50:17+05:30",
    "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
    "headline": "Newspaper advertisement- Notice of Postal Ballot and E-voting information",
@@ -10597,6 +10660,24 @@
  ],
  "CHOLAFIN": [
   {
+   "ts": "2026-12-15T13:24:08+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS",
+   "headline": "Intimation on Allotment of shares on exercise of ESOP",
+   "category": "Company Update",
+   "subcategory": "Allotment of ESOP / ESPS",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/e61cea1b-01f4-44f5-a751-11f632ace869.pdf",
+   "source": "bse_api"
+  },
+  {
+   "ts": "2026-12-15T13:05:04+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Credit Rating",
+   "headline": "Intimation on release of credit rating by S&P is enclosed.",
+   "category": "Company Update",
+   "subcategory": "Credit Rating",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/5723bcaa-84be-4381-ba92-59ab02fa02b0.pdf",
+   "source": "bse_api"
+  },
+  {
    "ts": "2026-12-10T20:57:01+05:30",
    "title": "Shareholder Meeting / Postal Ballot-Scrutinizer\"s Report",
    "headline": "Enclosed the scrutinizer report and the voting results",
@@ -11201,6 +11282,15 @@
   }
  ],
  "MARUTI": [
+  {
+   "ts": "2026-12-12T22:03:22+05:30",
+   "title": "Fire Incident At One Of The Company'S Suppliers",
+   "headline": "Fire incident at one of the Company''s suppliers",
+   "category": "Company Update",
+   "subcategory": "General",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/9ec556c2-8048-443e-9441-935c95d9d6a5.pdf",
+   "source": "bse_api"
+  },
   {
    "ts": "2026-12-11T16:33:24+05:30",
    "title": "ESG Rating By SES ESG Research Private Limited",
@@ -12137,6 +12227,15 @@
  ],
  "TRENT": [
   {
+   "ts": "2026-12-15T10:43:23+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
+   "headline": "Notice of Special Window for re-lodgement of transfer requests of physical shares",
+   "category": "Company Update",
+   "subcategory": "Newspaper Publication",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/e6944f03-e5e6-498a-b098-1212ed290ba9.pdf",
+   "source": "bse_api"
+  },
+  {
    "ts": "2026-12-07T16:09:07+05:30",
    "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
    "headline": "Intimation of schedule of Analyst / Institutional Investors Meeting",
@@ -12735,6 +12834,15 @@
   }
  ],
  "JKCEMENT": [
+  {
+   "ts": "2026-12-14T20:23:11+05:30",
+   "title": "Update On The Incident At The Greenfield Project Site In Jaisalmer, Rajasthan",
+   "headline": "Please find enclosed herewith the intimation.",
+   "category": "Company Update",
+   "subcategory": "General",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/6e4a3752-4b6b-4228-bfd0-d2b339d9f312.pdf",
+   "source": "bse_api"
+  },
   {
    "ts": "2026-12-05T19:34:05+05:30",
    "title": "Incident At Greenfield Project Site In Jaisalmer, Rajasthan",
