@@ -3,12 +3,12 @@
  "name": "Polycab India Ltd",
  "about": "Polycab is India’s leading manufacturers of cables and wires and allied products such as uPVC conduits and lugs and glands. We have a range of cables and wires for practically every application. More recently Polycab has also launched a wide range of consumer electrical products like Fans, Switches, Switchgear, LED lights and Luminaries, Solar Inverters, and Pumps.",
  "ratios": {
-  "Market Cap": "₹ 1,11,979 Cr.",
-  "Current Price": "₹ 7,430",
+  "Market Cap": "₹ 1,12,565 Cr.",
+  "Current Price": "₹ 7,469",
   "High / Low": "₹ 10,129 / 6,660",
-  "Stock P/E": "35.5",
+  "Stock P/E": "35.7",
   "Book Value": "₹ 869",
-  "Dividend Yield": "0.62 %",
+  "Dividend Yield": "0.63 %",
   "ROCE": "33.2 %",
   "ROE": "23.6 %",
   "Face Value": "₹ 10.0"
@@ -1011,6 +1011,11 @@
  "filings": [
   {
    "title": "Announcement Under Regulation 30 (LODR) - Analyst(S) / Investor(S) Meet - Intimation",
+   "ts": "2026-12-15T19:38:24+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f79481d5-58fe-4e4b-95d5-aed5c93a8de7.pdf"
+  },
+  {
+   "title": "Announcement Under Regulation 30 (LODR) - Analyst(S) / Investor(S) Meet - Intimation",
    "ts": "2026-12-08T18:34:34+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=80164b8a-ef86-4ac3-b244-dc82d6085faa.pdf"
   },
@@ -1028,14 +1033,9 @@
    "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
    "ts": "2026-12-02T15:03:00+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b94f9147-0ea4-45b4-8238-b22ed836820e.pdf"
-  },
-  {
-   "title": "Announcement Under Regulation 30 (LODR) - Analyst(S) / Investor(S) Meet - Intimation",
-   "ts": "2026-11-24T10:46:31+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=1dc4b1bc-18f7-4aad-a61a-6fc2bf9dc0ec.pdf"
   }
  ],
  "variant": "consolidated",
  "url": "https://www.screener.in/company/POLYCAB/consolidated/",
- "fetched_at": "2026-12-15T16:27:15+05:30"
+ "fetched_at": "2026-12-16T12:16:29+05:30"
 }

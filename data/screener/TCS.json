@@ -3,10 +3,10 @@
  "name": "Tata Consultancy Services Ltd",
  "about": "Tata Consultancy Services is the flagship company and a part of Tata group. It is an IT services, consulting and business solutions organization that has been partnering with many of the world's largest businesses in their transformation journeys for over 50 years. TCS offers a consulting-led, cognitive powered, integrated portfolio of business, technology and engineering services and solutions. [1]",
  "ratios": {
-  "Market Cap": "₹ 9,52,263 Cr.",
-  "Current Price": "₹ 2,632",
+  "Market Cap": "₹ 9,35,420 Cr.",
+  "Current Price": "₹ 2,585",
   "High / Low": "₹ 3,350 / 1,976",
-  "Stock P/E": "17.5",
+  "Stock P/E": "17.1",
   "Book Value": "₹ 329",
   "Dividend Yield": "2.44 %",
   "ROCE": "63.0 %",
@@ -1006,6 +1006,11 @@
  ],
  "filings": [
   {
+   "title": "Press Release - TCS Study Finds 86% Of Manufacturers Using AI In Production See Margin Gains 16 Dec",
+   "ts": "2026-12-16T11:31:52+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=1634d66f-abd3-4558-9218-cbca52171e3b.pdf"
+  },
+  {
    "title": "Enterprise Cyber Resilience - TCS Pov",
    "ts": "2026-12-14T18:14:41+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=db933338-2d0d-4686-9de3-8933d5a65070.pdf"
@@ -1024,14 +1029,9 @@
    "title": "Press Release - TCS To Reimagine Bureau Of Indian Standards' Manakonline As An AI-Powered Digital Platform",
    "ts": "2026-12-09T11:31:48+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=09b51343-c9b2-4535-aa4e-054bf6fcc855.pdf"
-  },
-  {
-   "title": "Press Release - TCS Selected As The First Systems Integrator To Bring Mistral'S Crash Dynamics Model To Global Auto-Makers",
-   "ts": "2026-12-08T11:30:39+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=6ab214f0-94d4-4eed-a1b4-4b5fa3e42579.pdf"
   }
  ],
  "variant": "consolidated",
  "url": "https://www.screener.in/company/TCS/consolidated/",
- "fetched_at": "2026-12-15T16:27:00+05:30"
+ "fetched_at": "2026-12-16T12:15:35+05:30"
 }

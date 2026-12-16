@@ -993,6 +993,15 @@
  ],
  "HDFCBANK": [
   {
+   "ts": "2026-12-15T17:43:35+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Change in Directorate",
+   "headline": "Appointment of Independent Directors",
+   "category": "Company Update",
+   "subcategory": "Change in Directorate",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/cd719304-3f1f-455b-9976-63202256a92b.pdf",
+   "source": "bse_api"
+  },
+  {
    "ts": "2026-12-14T20:02:53+05:30",
    "title": "Announcement under Regulation 30 (LODR)-Change in Management",
    "headline": "Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
@@ -1894,6 +1903,15 @@
   }
  ],
  "TCS": [
+  {
+   "ts": "2026-12-16T11:31:52+05:30",
+   "title": "Press Release - TCS Study Finds 86% Of Manufacturers Using AI In Production See Margin Gains",
+   "headline": "Press Release - TCS study finds 86% of manufacturers using AI in production see margin gains",
+   "category": "Company Update",
+   "subcategory": "General",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/1634d66f-abd3-4558-9218-cbca52171e3b.pdf",
+   "source": "bse_api"
+  },
   {
    "ts": "2026-12-14T18:14:41+05:30",
    "title": "Enterprise Cyber Resilience - TCS Pov",
@@ -2841,6 +2859,15 @@
   }
  ],
  "SUNPHARMA": [
+  {
+   "ts": "2026-12-15T17:54:55+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Credit Rating",
+   "headline": "Update on International Credit Ratings",
+   "category": "Company Update",
+   "subcategory": "Credit Rating",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/5aa2dd6c-5158-4793-8af2-e91c530d03c2.pdf",
+   "source": "bse_api"
+  },
   {
    "ts": "2026-12-11T20:46:36+05:30",
    "title": "Update About Subsidiary Company",
@@ -5784,6 +5811,15 @@
   }
  ],
  "POLYCAB": [
+  {
+   "ts": "2026-12-15T19:38:24+05:30",
+   "title": "Announcement Under Regulation 30 (LODR) - Analyst(S) / Investor(S) Meet - Intimation",
+   "headline": "Intimation of Institutional Analyst(s)/Investor(s) meet",
+   "category": "Company Update",
+   "subcategory": "General",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/f79481d5-58fe-4e4b-95d5-aed5c93a8de7.pdf",
+   "source": "bse_api"
+  },
   {
    "ts": "2026-12-08T18:34:34+05:30",
    "title": "Announcement Under Regulation 30 (LODR) - Analyst(S) / Investor(S) Meet - Intimation",
@@ -11282,6 +11318,15 @@
   }
  ],
  "MARUTI": [
+  {
+   "ts": "2026-12-15T18:10:22+05:30",
+   "title": "Advance Intimation Regarding Price Increase In January 2027",
+   "headline": "Advance intimation regarding price increase in January 2027",
+   "category": "Company Update",
+   "subcategory": "General",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/b998e131-8594-426b-b0a8-d8971d8af2b4.pdf",
+   "source": "bse_api"
+  },
   {
    "ts": "2026-12-12T22:03:22+05:30",
    "title": "Fire Incident At One Of The Company'S Suppliers",
