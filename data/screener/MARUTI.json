@@ -3,12 +3,12 @@
  "name": "Maruti Suzuki India Ltd",
  "about": "The Company was established in 1981. A joint venture agreement was signed between the Government of India and Suzuki Motor Corporation (SMC), Japan in 1982. The Company became a subsidiary of SMC in 2002.It is the market leader in passenger vehicle segment in India. In terms of production volume and sales, the Company is now SMC’s largest subsidiary. SMC currently holds 56.28% of its equity stake. The principal activities of the Company are manufacturing, purchase and sale of motor vehicles, components and spare parts.",
  "ratios": {
-  "Market Cap": "₹ 4,29,128 Cr.",
-  "Current Price": "₹ 13,649",
+  "Market Cap": "₹ 4,27,588 Cr.",
+  "Current Price": "₹ 13,600",
   "High / Low": "₹ 17,372 / 10,984",
-  "Stock P/E": "31.9",
+  "Stock P/E": "31.8",
   "Book Value": "₹ 3,467",
-  "Dividend Yield": "1.02 %",
+  "Dividend Yield": "1.03 %",
   "ROCE": "18.9 %",
   "ROE": "14.3 %",
   "Face Value": "₹ 5.00"
@@ -994,6 +994,11 @@
  ],
  "filings": [
   {
+   "title": "Announcement under Regulation 30 (LODR)-Press Release / Media Release",
+   "ts": "2026-12-16T16:00:05+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=33f226db-a94b-40e6-911d-8b415df90b7c.pdf"
+  },
+  {
    "title": "Advance Intimation Regarding Price Increase In January 2027",
    "ts": "2026-12-15T18:10:22+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b998e131-8594-426b-b0a8-d8971d8af2b4.pdf"
@@ -1012,14 +1017,9 @@
    "title": "Intimation Under Regulation 30 Of The SEBI (LODR) Regulations, 2015",
    "ts": "2026-12-11T15:17:18+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=626e490b-c43c-4087-accf-47e1ca411e1d.pdf"
-  },
-  {
-   "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
-   "ts": "2026-12-11T14:59:52+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=484de70e-5b26-43c0-bd97-de2502cded57.pdf"
   }
  ],
  "variant": "consolidated",
  "url": "https://www.screener.in/company/MARUTI/consolidated/",
- "fetched_at": "2026-12-16T12:17:09+05:30"
+ "fetched_at": "2026-12-17T03:23:46+05:30"
 }

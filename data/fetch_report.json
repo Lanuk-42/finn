@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-16T12:15:02+05:30",
+ "run_at": "2026-12-17T03:22:51+05:30",
  "stocks": {
   "RELIANCE": {
    "prices": {
@@ -24,7 +24,7 @@
      {
       "source": "bse_api",
       "ok": true,
-      "n": 81
+      "n": 76
      }
     ],
     "stored_total": 112
@@ -53,10 +53,10 @@
      {
       "source": "bse_api",
       "ok": true,
-      "n": 84
+      "n": 85
      }
     ],
-    "stored_total": 104
+    "stored_total": 105
    }
   },
   "TCS": {
@@ -121,7 +121,7 @@
    "prices": {
     "ok": true,
     "source": "yfinance",
-    "n": 125,
+    "n": 126,
     "last": "2026-12-16"
    },
    "screener": {
@@ -140,10 +140,10 @@
      {
       "source": "bse_api",
       "ok": true,
-      "n": 88
+      "n": 89
      }
     ],
-    "stored_total": 122
+    "stored_total": 124
    }
   },
   "DIXON": {
@@ -169,10 +169,10 @@
      {
       "source": "bse_api",
       "ok": true,
-      "n": 93
+      "n": 94
      }
     ],
-    "stored_total": 117
+    "stored_total": 118
    }
   },
   "POLYCAB": {
@@ -198,10 +198,10 @@
      {
       "source": "bse_api",
       "ok": true,
-      "n": 71
+      "n": 72
      }
     ],
-    "stored_total": 100
+    "stored_total": 101
    }
   },
   "PERSISTENT": {
@@ -227,7 +227,7 @@
      {
       "source": "bse_api",
       "ok": true,
-      "n": 129
+      "n": 128
      }
     ],
     "stored_total": 175
@@ -237,7 +237,7 @@
    "prices": {
     "ok": true,
     "source": "yfinance",
-    "n": 125,
+    "n": 126,
     "last": "2026-12-16"
    },
    "screener": {
@@ -266,7 +266,7 @@
    "prices": {
     "ok": true,
     "source": "yfinance",
-    "n": 125,
+    "n": 126,
     "last": "2026-12-16"
    },
    "screener": {
@@ -314,7 +314,7 @@
      {
       "source": "bse_api",
       "ok": true,
-      "n": 48
+      "n": 47
      }
     ],
     "stored_total": 61
@@ -324,7 +324,7 @@
    "prices": {
     "ok": true,
     "source": "yfinance",
-    "n": 125,
+    "n": 126,
     "last": "2026-12-16"
    },
    "screener": {
@@ -343,17 +343,17 @@
      {
       "source": "bse_api",
       "ok": true,
-      "n": 78
+      "n": 80
      }
     ],
-    "stored_total": 101
+    "stored_total": 103
    }
   },
   "CHOLAFIN": {
    "prices": {
     "ok": true,
     "source": "yfinance",
-    "n": 125,
+    "n": 126,
     "last": "2026-12-16"
    },
    "screener": {
@@ -372,10 +372,10 @@
      {
       "source": "bse_api",
       "ok": true,
-      "n": 58
+      "n": 60
      }
     ],
-    "stored_total": 71
+    "stored_total": 73
    }
   },
   "MARUTI": {
@@ -404,7 +404,7 @@
       "n": 86
      }
     ],
-    "stored_total": 109
+    "stored_total": 110
    }
   },
   "TRENT": {
@@ -430,17 +430,17 @@
      {
       "source": "bse_api",
       "ok": true,
-      "n": 48
+      "n": 49
      }
     ],
-    "stored_total": 70
+    "stored_total": 72
    }
   },
   "JKCEMENT": {
    "prices": {
     "ok": true,
     "source": "yfinance",
-    "n": 125,
+    "n": 126,
     "last": "2026-12-16"
    },
    "screener": {
@@ -469,7 +469,7 @@
    "prices": {
     "ok": true,
     "source": "yfinance",
-    "n": 125,
+    "n": 126,
     "last": "2026-12-16"
    },
    "screener": {
@@ -488,17 +488,17 @@
      {
       "source": "bse_api",
       "ok": true,
-      "n": 35
+      "n": 36
      }
     ],
-    "stored_total": 49
+    "stored_total": 50
    }
   },
   "GRAVITA": {
    "prices": {
     "ok": true,
     "source": "yfinance",
-    "n": 125,
+    "n": 126,
     "last": "2026-12-16"
    },
    "screener": {
@@ -517,12 +517,12 @@
      {
       "source": "bse_api",
       "ok": true,
-      "n": 99
+      "n": 96
      }
     ],
     "stored_total": 129
    }
   }
  },
- "finished_at": "2026-12-16T12:17:36+05:30"
+ "finished_at": "2026-12-17T03:24:02+05:30"
 }

@@ -3,10 +3,10 @@
  "name": "Polycab India Ltd",
  "about": "Polycab is India’s leading manufacturers of cables and wires and allied products such as uPVC conduits and lugs and glands. We have a range of cables and wires for practically every application. More recently Polycab has also launched a wide range of consumer electrical products like Fans, Switches, Switchgear, LED lights and Luminaries, Solar Inverters, and Pumps.",
  "ratios": {
-  "Market Cap": "₹ 1,12,565 Cr.",
-  "Current Price": "₹ 7,469",
+  "Market Cap": "₹ 1,11,646 Cr.",
+  "Current Price": "₹ 7,408",
   "High / Low": "₹ 10,129 / 6,660",
-  "Stock P/E": "35.7",
+  "Stock P/E": "35.4",
   "Book Value": "₹ 869",
   "Dividend Yield": "0.63 %",
   "ROCE": "33.2 %",
@@ -1011,6 +1011,11 @@
  "filings": [
   {
    "title": "Announcement Under Regulation 30 (LODR) - Analyst(S) / Investor(S) Meet - Intimation",
+   "ts": "2026-12-16T19:13:33+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=bf186ceb-04bc-4b82-badb-76f744c1a613.pdf"
+  },
+  {
+   "title": "Announcement Under Regulation 30 (LODR) - Analyst(S) / Investor(S) Meet - Intimation",
    "ts": "2026-12-15T19:38:24+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f79481d5-58fe-4e4b-95d5-aed5c93a8de7.pdf"
   },
@@ -1028,14 +1033,9 @@
    "title": "Announcement Under Regulation 30 (LODR) - Analyst(S) / Investor(S) Meet - Intimation",
    "ts": "2026-12-05T18:23:37+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e4e93bb2-196f-45ab-843d-118787ff7080.pdf"
-  },
-  {
-   "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
-   "ts": "2026-12-02T15:03:00+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b94f9147-0ea4-45b4-8238-b22ed836820e.pdf"
   }
  ],
  "variant": "consolidated",
  "url": "https://www.screener.in/company/POLYCAB/consolidated/",
- "fetched_at": "2026-12-16T12:16:29+05:30"
+ "fetched_at": "2026-12-17T03:23:17+05:30"
 }

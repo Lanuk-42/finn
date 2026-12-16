@@ -3,10 +3,10 @@
  "name": "Dixon Technologies (India) Ltd",
  "about": "Dixon Technologies (India) Limited,  incorporated  in  1993 ,  is  a  Electronic  Manufacturing  Services  (EMS)  company  with operations in the electronic products vertical such as consumer electronics, lighting, home appliance, closed-circuit television cameras  (CCTVs), and mobile  phones. It also  undertakes reverse logistics operations.  Besides, it manufactures security surveillance equipment, wearables & audibles, AC-PCBs. Recently, it has entered a JV with Imagine Marketing Private Limited for designing and manufacturing wireless audio solutions in India. [1]",
  "ratios": {
-  "Market Cap": "₹ 77,023 Cr.",
-  "Current Price": "₹ 12,584",
+  "Market Cap": "₹ 76,553 Cr.",
+  "Current Price": "₹ 12,507",
   "High / Low": "₹ 15,098 / 9,600",
-  "Stock P/E": "49.6",
+  "Stock P/E": "49.4",
   "Book Value": "₹ 961",
   "Dividend Yield": "0.08 %",
   "ROCE": "29.2 %",
@@ -983,6 +983,11 @@
  "filings": [
   {
    "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
+   "ts": "2026-12-16T14:12:24+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=581fe59a-8b3c-4287-a084-e0130ecdbaf1.pdf"
+  },
+  {
+   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
    "ts": "2026-12-15T16:15:51+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f19d15f3-fa93-4154-9a2a-695ad99ce91e.pdf"
   },
@@ -1000,14 +1005,9 @@
    "title": "Shareholder Meeting / Postal Ballot-Notice of Postal Ballot",
    "ts": "2026-12-07T22:28:04+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e24f559f-30d0-47d9-8504-b7200192fbf1.pdf"
-  },
-  {
-   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
-   "ts": "2026-12-07T19:01:16+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e706afa7-20b7-44e7-bd10-935b0df909a3.pdf"
   }
  ],
  "variant": "consolidated",
  "url": "https://www.screener.in/company/DIXON/consolidated/",
- "fetched_at": "2026-12-16T12:16:22+05:30"
+ "fetched_at": "2026-12-17T03:23:13+05:30"
 }

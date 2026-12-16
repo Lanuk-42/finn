@@ -993,6 +993,15 @@
  ],
  "HDFCBANK": [
   {
+   "ts": "2026-12-16T16:43:54+05:30",
+   "title": "Intimation Of ESG Ratings Pursuant To Regulation 30 Of SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015",
+   "headline": "Intimation of ESG Ratings pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+   "category": "Company Update",
+   "subcategory": "General",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/0874c7e4-431d-4726-a008-28f72cb6184f.pdf",
+   "source": "bse_api"
+  },
+  {
    "ts": "2026-12-15T17:43:35+05:30",
    "title": "Announcement under Regulation 30 (LODR)-Change in Directorate",
    "headline": "Appointment of Independent Directors",
@@ -3729,6 +3738,24 @@
  ],
  "ASIANPAINT": [
   {
+   "ts": "2026-12-16T18:01:51+05:30",
+   "title": "Disclosures under Reg. 31(1) and 31(2) of SEBI (SAST) Regulations, 2011.",
+   "headline": "The Exchange has received Disclosure under Regulation 31(1) and 31(2) of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011 on December 16, 2026 for Sattva Holding and ....",
+   "category": "Insider Trading / SAST",
+   "subcategory": "Disclosures under Reg. 31(1) and 31(2) of SEBI (SAST) Regulations, 2011",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/C7444B05_8C86_452C_B5F0_7EBDBF8AB3BA_180144.pdf",
+   "source": "bse_api"
+  },
+  {
+   "ts": "2026-12-16T16:32:05+05:30",
+   "title": "Disclosures under Reg. 31(1) and 31(2) of SEBI (SAST) Regulations, 2011.",
+   "headline": "The Exchange has received Disclosure under Regulation 31(1) and 31(2) of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011 on December 16, 2026 for Geetanjali Trading ....",
+   "category": "Insider Trading / SAST",
+   "subcategory": "Disclosures under Reg. 31(1) and 31(2) of SEBI (SAST) Regulations, 2011",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/105CE758_6788_4B45_9944_5E17B35B639F_163158.pdf",
+   "source": "bse_api"
+  },
+  {
    "ts": "2026-12-15T14:14:21+05:30",
    "title": "Disclosures under Reg. 31(1) and 31(2) of SEBI (SAST) Regulations, 2011.",
    "headline": "The Exchange has received Disclosure under Regulation 31(1) and 31(2) of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011 on December 15, 2026 for Geetanjali Trading ....",
@@ -4799,6 +4826,15 @@
  ],
  "DIXON": [
   {
+   "ts": "2026-12-16T14:12:24+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
+   "headline": "Pursuant to the provisions of Regulations 30 and 46 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 read with Para A and Part A of Schedule III of the said ....",
+   "category": "Company Update",
+   "subcategory": "Analyst / Investor Meet",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/581fe59a-8b3c-4287-a084-e0130ecdbaf1.pdf",
+   "source": "bse_api"
+  },
+  {
    "ts": "2026-12-15T16:15:51+05:30",
    "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
    "headline": "Pursuant to the provisions of Regulations 30 and 46 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 read with Para A and Part A of Schedule III of the said ....",
@@ -5811,6 +5847,15 @@
   }
  ],
  "POLYCAB": [
+  {
+   "ts": "2026-12-16T19:13:33+05:30",
+   "title": "Announcement Under Regulation 30 (LODR) - Analyst(S) / Investor(S) Meet - Intimation",
+   "headline": "Intimation of Institutional Analyst(s)/Investor(s) meet",
+   "category": "Company Update",
+   "subcategory": "General",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/bf186ceb-04bc-4b82-badb-76f744c1a613.pdf",
+   "source": "bse_api"
+  },
   {
    "ts": "2026-12-15T19:38:24+05:30",
    "title": "Announcement Under Regulation 30 (LODR) - Analyst(S) / Investor(S) Meet - Intimation",
@@ -9815,6 +9860,24 @@
  ],
  "LUPIN": [
   {
+   "ts": "2026-12-16T19:22:03+05:30",
+   "title": "Shareholder Meeting / Postal Ballot-Scrutinizer\"s Report",
+   "headline": "Details of voting results of the business transacted by way of Postal Ballot along with report of the Scrutinizer.",
+   "category": "AGM/EGM",
+   "subcategory": "Postal Ballot",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/8e7a126e-7cdd-41f7-9504-720de5340692.pdf",
+   "source": "bse_api"
+  },
+  {
+   "ts": "2026-12-16T19:16:46+05:30",
+   "title": "Shareholder Meeting / Postal Ballot-Outcome of Postal_Ballot",
+   "headline": "Details of voting results of the business transacted by way of Postal Ballot along with report of the Scrutinizer.",
+   "category": "AGM/EGM",
+   "subcategory": "Postal Ballot",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/06b7eb2c-e155-4d62-a79a-5177206bbeb8.pdf",
+   "source": "bse_api"
+  },
+  {
    "ts": "2026-12-10T21:59:10+05:30",
    "title": "Announcement Under Regulation 30 - Litigation",
    "headline": "Settlement of Litigation",
@@ -10696,6 +10759,24 @@
  ],
  "CHOLAFIN": [
   {
+   "ts": "2026-12-16T18:42:31+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Allotment",
+   "headline": "Company confirms allotment of 50000 units of secured rated listed redeemable ZCB NCDs on 16th Dec 2026.",
+   "category": "Company Update",
+   "subcategory": "Allotment of Equity Shares",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/c07264d9-6b46-4efa-a5bb-e1f23d572973.pdf",
+   "source": "bse_api"
+  },
+  {
+   "ts": "2026-12-16T13:13:39+05:30",
+   "title": "Intimation Under Regulation 30 Of SEBI (LODR)",
+   "headline": "Intimation on receipt of GST Assessment Order from Office of the Joint Commissioner, GST Division, West Bengal.",
+   "category": "Company Update",
+   "subcategory": "General",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/3711b114-1683-4171-80eb-a18c000e983f.pdf",
+   "source": "bse_api"
+  },
+  {
    "ts": "2026-12-15T13:24:08+05:30",
    "title": "Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS",
    "headline": "Intimation on Allotment of shares on exercise of ESOP",
@@ -11318,6 +11399,15 @@
   }
  ],
  "MARUTI": [
+  {
+   "ts": "2026-12-16T16:00:05+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Press Release / Media Release",
+   "headline": "Maruti Suzuki partners with BPCL to deepen after-sales service network across India",
+   "category": "Company Update",
+   "subcategory": "Press Release / Media Release",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/33f226db-a94b-40e6-911d-8b415df90b7c.pdf",
+   "source": "bse_api"
+  },
   {
    "ts": "2026-12-15T18:10:22+05:30",
    "title": "Advance Intimation Regarding Price Increase In January 2027",
@@ -12271,6 +12361,24 @@
   }
  ],
  "TRENT": [
+  {
+   "ts": "2026-12-16T17:17:19+05:30",
+   "title": "Closure of Trading Window",
+   "headline": "Pursuant to the Tata Code of Conduct for Prevention of Insider Trading adopted by the Company, the trading window for dealing in the securities of the Company shall be closed from Friday, ....",
+   "category": "Insider Trading / SAST",
+   "subcategory": "Closure of Trading Window",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/fb8b1618-5487-4dc5-a908-713226f9ad8b.pdf",
+   "source": "bse_api"
+  },
+  {
+   "ts": "2026-12-16T15:08:02+05:30",
+   "title": "Shareholder Meeting / Postal Ballot-Notice of Postal Ballot",
+   "headline": "Notice of Postal Ballot",
+   "category": "AGM/EGM",
+   "subcategory": "Postal Ballot",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/5e1e8527-d788-4f95-b008-5d957e3c5a74.pdf",
+   "source": "bse_api"
+  },
   {
    "ts": "2026-12-15T10:43:23+05:30",
    "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
@@ -13637,6 +13745,15 @@
   }
  ],
  "SAFARI": [
+  {
+   "ts": "2026-12-16T17:41:17+05:30",
+   "title": "Intimation To Physical Shareholders For Furnishing/ Updating Of PAN, KYC Details And Nomination.",
+   "headline": "Please find attached copy of intimation sent to physical shareholders for furnishing/ updating KYC Details.",
+   "category": "Company Update",
+   "subcategory": "General",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/72adaa1f-9f0a-4525-8381-c21a0acbc8b5.pdf",
+   "source": "bse_api"
+  },
   {
    "ts": "2026-12-01T15:16:55+05:30",
    "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",

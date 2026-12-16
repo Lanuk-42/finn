@@ -3,8 +3,8 @@
  "name": "Safari Industries (India) Ltd",
  "about": "Safari Industries is in the business of manufacturing and trading of luggage and luggage accessories. There are two broad categories of luggage i.e hard luggage and soft luggage. Hard luggages are mainly made of PolyPropylene (PP) and Polycarbonate (PC) and manufactured in-house by Safari at its Plant located at Halol, Gujarat. Soft luggages are made of fabrics of various kinds and are mainly imported. [1]",
  "ratios": {
-  "Market Cap": "₹ 8,075 Cr.",
-  "Current Price": "₹ 1,648",
+  "Market Cap": "₹ 8,072 Cr.",
+  "Current Price": "₹ 1,647",
   "High / Low": "₹ 2,313 / 1,155",
   "Stock P/E": "52.1",
   "Book Value": "₹ 244",
@@ -825,6 +825,11 @@
  "concalls": [],
  "filings": [
   {
+   "title": "Intimation To Physical Shareholders For Furnishing/ Updating Of PAN, KYC Details And Nomination. 16 Dec",
+   "ts": "2026-12-16T17:41:17+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=72adaa1f-9f0a-4525-8381-c21a0acbc8b5.pdf"
+  },
+  {
    "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
    "ts": "2026-12-01T15:16:55+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=cf025305-71e8-4584-84f3-70d5ebd63104.pdf"
@@ -843,14 +848,9 @@
    "title": "Intimation Under Regulation 8(2) Of The SEBI (Prohibition Of Insider Trading) Regulations, 2015 - Amended Code Of Practices And Procedures For Fair Disclosure Of Unpublished Price Sensitive Information.",
    "ts": "2026-11-05T14:29:40+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=32c43414-44c7-40f5-bd7c-8db2bd94b9f8.pdf"
-  },
-  {
-   "title": "Corporate Action-Board approves Dividend 5 Nov",
-   "ts": "2026-11-05T14:25:05+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=7ebeaf7a-d79c-4cee-9572-ba27e32743ad.pdf"
   }
  ],
  "variant": "consolidated",
  "url": "https://www.screener.in/company/SAFARI/consolidated/",
- "fetched_at": "2026-12-16T12:17:25+05:30"
+ "fetched_at": "2026-12-17T03:23:56+05:30"
 }
