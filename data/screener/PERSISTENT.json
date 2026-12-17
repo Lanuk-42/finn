@@ -3,12 +3,12 @@
  "name": "Persistent Systems Ltd",
  "about": "Persistent Systems provides software engineering and strategy services to help companies implement and modernize their businesses. It has its own software and frameworks with pre-built integration and acceleration [1] . It also has partnership with providers such as Salesforce and AWS [2] .",
  "ratios": {
-  "Market Cap": "₹ 1,04,351 Cr.",
-  "Current Price": "₹ 6,292",
+  "Market Cap": "₹ 1,02,734 Cr.",
+  "Current Price": "₹ 6,195",
   "High / Low": "₹ 6,599 / 4,243",
-  "Stock P/E": "55.8",
+  "Stock P/E": "54.9",
   "Book Value": "₹ 544",
-  "Dividend Yield": "0.64 %",
+  "Dividend Yield": "0.65 %",
   "ROCE": "34.4 %",
   "ROE": "27.2 %",
   "Face Value": "₹ 5.00"
@@ -1006,6 +1006,11 @@
  ],
  "filings": [
   {
+   "title": "Intimation Of Proposed Secondary Market Purchase Of Persistent Shares By ESOP Trust Of The Company In A Scheduled Manner",
+   "ts": "2026-12-17T17:15:43+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=aa5c0ad4-df9e-46f2-9378-11ca0d762800.pdf"
+  },
+  {
    "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
    "ts": "2026-12-08T19:18:09+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=baf5fb6b-f2b5-48d7-9486-a84bf8506e57.pdf"
@@ -1024,14 +1029,9 @@
    "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
    "ts": "2026-12-03T17:42:09+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=fc176b68-de1c-4b91-9c21-e0c051328b9b.pdf"
-  },
-  {
-   "title": "Receipt Of ESG Rating That Has Been Voluntarily Issued By M/S. NSE Sustainability Ratings & Analytics Ltd.",
-   "ts": "2026-12-02T16:45:23+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=20ee1ef5-4d9e-47cc-addf-f637d3b028a2.pdf"
   }
  ],
  "variant": "consolidated",
  "url": "https://www.screener.in/company/PERSISTENT/consolidated/",
- "fetched_at": "2026-12-17T03:23:21+05:30"
+ "fetched_at": "2026-12-18T00:05:24+05:30"
 }

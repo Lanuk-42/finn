@@ -1,6 +1,15 @@
 {
  "RELIANCE": [
   {
+   "ts": "2026-12-17T08:22:39+05:30",
+   "title": "Media Release",
+   "headline": "Please find attached a media release,  titled \"Reliance in partnership with ONGC Videsh and Repsol signs agreement with PDVSA for Carabobo 1 Centre Norte Project\".",
+   "category": "Company Update",
+   "subcategory": "General",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/d0a81007-1fa1-4de0-a5ef-205d5e79194f.pdf",
+   "source": "bse_api"
+  },
+  {
    "ts": "2026-12-11T12:09:40+05:30",
    "title": "Announcement under Regulation 30 (LODR)-Press Release / Media Release",
    "headline": "Please find attached a media release by the Company, titled \"Gas Migration Dispute Settlement Agreement with RIL restores Govt. with principal and interest at current exchange rate\".",
@@ -992,6 +1001,15 @@
   }
  ],
  "HDFCBANK": [
+  {
+   "ts": "2026-12-17T14:16:58+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS",
+   "headline": "Allotment of 12,96,876 equity shares pursuant to exercise of ESOP/RSU",
+   "category": "Company Update",
+   "subcategory": "Allotment of ESOP / ESPS",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/92de06fc-76e4-4cd1-834c-4d9f5a27477d.pdf",
+   "source": "bse_api"
+  },
   {
    "ts": "2026-12-16T16:43:54+05:30",
    "title": "Intimation Of ESG Ratings Pursuant To Regulation 30 Of SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015",
@@ -4826,6 +4844,15 @@
  ],
  "DIXON": [
   {
+   "ts": "2026-12-17T13:51:30+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
+   "headline": "Pursuant to the provisions of Regulations 30 and 46 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 read with Para A and Part A of Schedule III of the said ....",
+   "category": "Company Update",
+   "subcategory": "Analyst / Investor Meet",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/7115b5a5-ae46-410f-b8c0-9d8e2dc1b7e6.pdf",
+   "source": "bse_api"
+  },
+  {
    "ts": "2026-12-16T14:12:24+05:30",
    "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
    "headline": "Pursuant to the provisions of Regulations 30 and 46 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 read with Para A and Part A of Schedule III of the said ....",
@@ -6737,6 +6764,15 @@
   }
  ],
  "PERSISTENT": [
+  {
+   "ts": "2026-12-17T17:15:43+05:30",
+   "title": "Intimation Of Proposed Secondary Market Purchase Of Persistent Shares By ESOP Trust Of The Company In A Scheduled Manner",
+   "headline": "The Intimation of proposed secondary market purchase of Persistent Shares of ESOP trust of the Company in a scheduled manner, is as enclosed.",
+   "category": "Company Update",
+   "subcategory": "General",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/aa5c0ad4-df9e-46f2-9378-11ca0d762800.pdf",
+   "source": "bse_api"
+  },
   {
    "ts": "2026-12-08T19:18:09+05:30",
    "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
@@ -9860,6 +9896,15 @@
  ],
  "LUPIN": [
   {
+   "ts": "2026-12-17T14:16:37+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Press Release / Media Release",
+   "headline": "Lupin Launches Esiflo GreenHaler, Pioneering Sustainable Respiratory Care in India.",
+   "category": "Company Update",
+   "subcategory": "Press Release / Media Release",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/44dab80d-a87d-4889-8897-8c8c96e08bbe.pdf",
+   "source": "bse_api"
+  },
+  {
    "ts": "2026-12-16T19:22:03+05:30",
    "title": "Shareholder Meeting / Postal Ballot-Scrutinizer\"s Report",
    "headline": "Details of voting results of the business transacted by way of Postal Ballot along with report of the Scrutinizer.",
@@ -12362,6 +12407,15 @@
  ],
  "TRENT": [
   {
+   "ts": "2026-12-17T11:07:38+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
+   "headline": "Newspaper Publication confirming the dispatch of Postal Ballot Notice",
+   "category": "Company Update",
+   "subcategory": "Newspaper Publication",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/5c78b9e7-fda7-4111-813f-e2f313e50f76.pdf",
+   "source": "bse_api"
+  },
+  {
    "ts": "2026-12-16T17:17:19+05:30",
    "title": "Closure of Trading Window",
    "headline": "Pursuant to the Tata Code of Conduct for Prevention of Insider Trading adopted by the Company, the trading window for dealing in the securities of the Company shall be closed from Friday, ....",
@@ -14182,6 +14236,15 @@
   }
  ],
  "GRAVITA": [
+  {
+   "ts": "2026-12-17T15:34:53+05:30",
+   "title": "Shareholder Meeting / Postal Ballot-Notice of Postal Ballot",
+   "headline": "Postal Ballot Notice dated 27th October 2026.",
+   "category": "AGM/EGM",
+   "subcategory": "Postal Ballot",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/5ec6333e-97ae-4586-95d6-b45f1d9a9b28.pdf",
+   "source": "bse_api"
+  },
   {
    "ts": "2026-12-09T18:11:20+05:30",
    "title": "Submission Of Clarification And Rectification Of Typographical Error In The LR Report Of The Consolidated Financial Results For The Quarter And Half Year Ended September 30, 2026.",
