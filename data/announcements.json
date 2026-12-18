@@ -1,6 +1,15 @@
 {
  "RELIANCE": [
   {
+   "ts": "2026-12-18T23:20:19+05:30",
+   "title": "Disclosure Under Regulation 30 Of The Securities And Exchange Board Of India (Listing Obligations And Disclosure Requirements) Regulations, 2015",
+   "headline": "Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+   "category": "Company Update",
+   "subcategory": "General",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/9e009973-3373-472d-9c1f-3fda62fea5eb.pdf",
+   "source": "bse_api"
+  },
+  {
    "ts": "2026-12-17T08:22:39+05:30",
    "title": "Media Release",
    "headline": "Please find attached a media release,  titled \"Reliance in partnership with ONGC Videsh and Repsol signs agreement with PDVSA for Carabobo 1 Centre Norte Project\".",
@@ -1931,6 +1940,15 @@
  ],
  "TCS": [
   {
+   "ts": "2026-12-18T13:03:40+05:30",
+   "title": "Press Release - MHADA And TCS To Shape Maharashtra'S Rental Housing Future With AI And Digital Technology",
+   "headline": "Press Release - MHADA and TCS to share Maharashtra''s rental housing future with AI and digital technology",
+   "category": "Company Update",
+   "subcategory": "General",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/62409f6f-a4cf-43ac-9b44-6e0fd500c52c.pdf",
+   "source": "bse_api"
+  },
+  {
    "ts": "2026-12-16T11:31:52+05:30",
    "title": "Press Release - TCS Study Finds 86% Of Manufacturers Using AI In Production See Margin Gains",
    "headline": "Press Release - TCS study finds 86% of manufacturers using AI in production see margin gains",
@@ -2886,6 +2904,15 @@
   }
  ],
  "SUNPHARMA": [
+  {
+   "ts": "2026-12-18T19:51:51+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Credit Rating",
+   "headline": "Assignment of Credit Rating to Organon & Co.",
+   "category": "Company Update",
+   "subcategory": "Credit Rating",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/3e33e115-20f6-48db-a6fb-495f71f1bd77.pdf",
+   "source": "bse_api"
+  },
   {
    "ts": "2026-12-15T17:54:55+05:30",
    "title": "Announcement under Regulation 30 (LODR)-Credit Rating",
@@ -9896,6 +9923,15 @@
  ],
  "LUPIN": [
   {
+   "ts": "2026-12-18T15:43:07+05:30",
+   "title": "Announcement Under Regulation 30 - Sale Of Step-Down Subsidiary",
+   "headline": "Sale of Step-Down Subsidiary.",
+   "category": "Company Update",
+   "subcategory": "General",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/514d4056-d263-4593-a016-36509e6a5ba9.pdf",
+   "source": "bse_api"
+  },
+  {
    "ts": "2026-12-17T14:16:37+05:30",
    "title": "Announcement under Regulation 30 (LODR)-Press Release / Media Release",
    "headline": "Lupin Launches Esiflo GreenHaler, Pioneering Sustainable Respiratory Care in India.",
@@ -14236,6 +14272,24 @@
   }
  ],
  "GRAVITA": [
+  {
+   "ts": "2026-12-18T12:19:55+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
+   "headline": "Newspaper advertisement regarding dispatch of Postal Ballot notice.",
+   "category": "Company Update",
+   "subcategory": "Newspaper Publication",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/efabe422-cccd-4015-b5f1-9675b81fccf4.pdf",
+   "source": "bse_api"
+  },
+  {
+   "ts": "2026-12-18T12:01:20+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
+   "headline": "This is further to the disclosure dated 09th December, 2026 made by the Company. We wish to inform you that Analysts/Investors visited Sarigam Plant of Rashtriya Metal Industries Limited, ....",
+   "category": "Company Update",
+   "subcategory": "Analyst / Investor Meet",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/a10ba4a4-bf38-4e61-8282-3c8d7242e168.pdf",
+   "source": "bse_api"
+  },
   {
    "ts": "2026-12-17T15:34:53+05:30",
    "title": "Shareholder Meeting / Postal Ballot-Notice of Postal Ballot",
