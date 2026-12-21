@@ -3,12 +3,12 @@
  "name": "Gravita India Ltd",
  "about": "Established in 1992, Gravita India Ltd is one of the largest lead producer in India. The company's business is organized across four specialized verticals: Lead Recycling (flagship), Aluminum recycling, Plastic recycling and Turnkey projects. The company also has expertise in the recycling of used batteries, cable scrap/other Lead scrap, Aluminum scrap, Plastic scrap, etc.",
  "ratios": {
-  "Market Cap": "₹ 10,237 Cr.",
-  "Current Price": "₹ 1,387",
+  "Market Cap": "₹ 9,999 Cr.",
+  "Current Price": "₹ 1,355",
   "High / Low": "₹ 1,914 / 1,267",
-  "Stock P/E": "25.7",
+  "Stock P/E": "25.1",
   "Book Value": "₹ 358",
-  "Dividend Yield": "0.56 %",
+  "Dividend Yield": "0.57 %",
   "ROCE": "16.2 %",
   "ROE": "15.5 %",
   "Face Value": "₹ 2.00"
@@ -1021,5 +1021,5 @@
  ],
  "variant": "consolidated",
  "url": "https://www.screener.in/company/GRAVITA/consolidated/",
- "fetched_at": "2026-12-18T23:49:41+05:30"
+ "fetched_at": "2026-12-22T03:18:37+05:30"
 }

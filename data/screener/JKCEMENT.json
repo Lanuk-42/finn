@@ -3,10 +3,10 @@
  "name": "J K Cements Ltd",
  "about": "The Company is engaged in the manufacturing and selling of Cement and Cement related products with over 4 decades of experience in cement manufacturing. It is an affiliate of the multi-disciplinary industrial conglomerate JK Organisation. [1]",
  "ratios": {
-  "Market Cap": "₹ 38,847 Cr.",
-  "Current Price": "₹ 5,028",
+  "Market Cap": "₹ 38,522 Cr.",
+  "Current Price": "₹ 4,986",
   "High / Low": "₹ 6,105 / 4,670",
-  "Stock P/E": "39.3",
+  "Stock P/E": "39.0",
   "Book Value": "₹ 951",
   "Dividend Yield": "0.40 %",
   "ROCE": "15.1 %",
@@ -926,6 +926,11 @@
  ],
  "filings": [
   {
+   "title": "Announcement under Regulation 30 (LODR)-Acquisition",
+   "ts": "2026-12-21T21:00:12+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=27e466fa-12c5-49bf-8240-f48bd00162d7.pdf"
+  },
+  {
    "title": "Update On The Incident At The Greenfield Project Site In Jaisalmer, Rajasthan",
    "ts": "2026-12-14T20:23:11+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=6e4a3752-4b6b-4228-bfd0-d2b339d9f312.pdf"
@@ -944,14 +949,9 @@
    "title": "Rumour verification - Regulation 30(11) 4 Dec",
    "ts": "2026-12-04T21:30:40+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e469b4ff-d323-4926-949c-9610f377c621.pdf"
-  },
-  {
-   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
-   "ts": "2026-12-03T12:31:25+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=38b1c0e7-d59d-40dd-be77-c874109115f9.pdf"
   }
  ],
  "variant": "consolidated",
  "url": "https://www.screener.in/company/JKCEMENT/consolidated/",
- "fetched_at": "2026-12-18T23:49:30+05:30"
+ "fetched_at": "2026-12-22T03:18:31+05:30"
 }

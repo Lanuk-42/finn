@@ -1011,6 +1011,15 @@
  ],
  "HDFCBANK": [
   {
+   "ts": "2026-12-21T16:51:28+05:30",
+   "title": "Board Meeting Intimation for Intimation Under Regulations 29 And 50 Of The SEBI (Listing Obligation & Disclosure Requirements) Regulations, 2015 And SEBI (Prohibition Of Insider Trading) Regulation, 2015",
+   "headline": "HDFC Bank Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 16/01/2027 ,inter alia, to consider and approve unaudited standalone and consolidated ....",
+   "category": "Board Meeting",
+   "subcategory": "Board Meeting",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/e0fab3ce-f364-4637-b120-8ce9ba682486.pdf",
+   "source": "bse_api"
+  },
+  {
    "ts": "2026-12-17T14:16:58+05:30",
    "title": "Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS",
    "headline": "Allotment of 12,96,876 equity shares pursuant to exercise of ESOP/RSU",
@@ -9923,6 +9932,15 @@
  ],
  "LUPIN": [
   {
+   "ts": "2026-12-21T15:56:40+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Press Release / Media Release",
+   "headline": "Lupin Receives U.S. FDA Approval for Vortioxetine Tablets in the United States.",
+   "category": "Company Update",
+   "subcategory": "Press Release / Media Release",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/708d56f9-3dd1-4a0a-b2f0-104b1aafb2f5.pdf",
+   "source": "bse_api"
+  },
+  {
    "ts": "2026-12-18T15:43:07+05:30",
    "title": "Announcement Under Regulation 30 - Sale Of Step-Down Subsidiary",
    "headline": "Sale of Step-Down Subsidiary.",
@@ -10839,6 +10857,24 @@
   }
  ],
  "CHOLAFIN": [
+  {
+   "ts": "2026-12-21T20:19:07+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Qualified Institutional Placement",
+   "headline": "Intimation regarding Qualified Institutions Placement",
+   "category": "Company Update",
+   "subcategory": "Qualified Institutional Placement",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/5832848d-dd93-4ba5-934b-9cb424b68af7.pdf",
+   "source": "bse_api"
+  },
+  {
+   "ts": "2026-12-21T20:11:23+05:30",
+   "title": "Audited Standalone And Consolidated Financial Statements For The Half Years Ended 30 September 2025 And 30 September 2026",
+   "headline": "Audited Standalone and Consolidated Financial Statements for the half years ended 30 September, 2025 and 30 September, 2026",
+   "category": "Company Update",
+   "subcategory": "General",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/5d34c1ee-e75a-4c11-8476-a4724c913581.pdf",
+   "source": "bse_api"
+  },
   {
    "ts": "2026-12-16T18:42:31+05:30",
    "title": "Announcement under Regulation 30 (LODR)-Allotment",
@@ -13077,6 +13113,15 @@
   }
  ],
  "JKCEMENT": [
+  {
+   "ts": "2026-12-21T21:00:12+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Acquisition",
+   "headline": "intimation regarding Investment in SolarEdge Energy Private Limited",
+   "category": "Company Update",
+   "subcategory": "Acquisition",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/27e466fa-12c5-49bf-8240-f48bd00162d7.pdf",
+   "source": "bse_api"
+  },
   {
    "ts": "2026-12-14T20:23:11+05:30",
    "title": "Update On The Incident At The Greenfield Project Site In Jaisalmer, Rajasthan",
