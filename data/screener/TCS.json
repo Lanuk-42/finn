@@ -3,12 +3,12 @@
  "name": "Tata Consultancy Services Ltd",
  "about": "Tata Consultancy Services is the flagship company and a part of Tata group. It is an IT services, consulting and business solutions organization that has been partnering with many of the world's largest businesses in their transformation journeys for over 50 years. TCS offers a consulting-led, cognitive powered, integrated portfolio of business, technology and engineering services and solutions. [1]",
  "ratios": {
-  "Market Cap": "₹ 9,09,479 Cr.",
-  "Current Price": "₹ 2,514",
+  "Market Cap": "₹ 9,16,462 Cr.",
+  "Current Price": "₹ 2,533",
   "High / Low": "₹ 3,350 / 1,976",
-  "Stock P/E": "16.6",
+  "Stock P/E": "16.8",
   "Book Value": "₹ 329",
-  "Dividend Yield": "2.55 %",
+  "Dividend Yield": "2.53 %",
   "ROCE": "63.0 %",
   "ROE": "51.8 %",
   "Face Value": "₹ 1.00"
@@ -1033,5 +1033,5 @@
  ],
  "variant": "consolidated",
  "url": "https://www.screener.in/company/TCS/consolidated/",
- "fetched_at": "2026-12-22T03:17:44+05:30"
+ "fetched_at": "2026-12-23T01:29:16+05:30"
 }

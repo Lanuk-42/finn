@@ -1,6 +1,15 @@
 {
  "RELIANCE": [
   {
+   "ts": "2026-12-22T21:34:48+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Credit Rating",
+   "headline": "Intimation of re-affirmation of credit rating by India Ratings and Research Private Limited is attached.",
+   "category": "Company Update",
+   "subcategory": "Credit Rating",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/840cf09e-6e9c-46ab-b680-579e9619b2a8.pdf",
+   "source": "bse_api"
+  },
+  {
    "ts": "2026-12-18T23:20:19+05:30",
    "title": "Disclosure Under Regulation 30 Of The Securities And Exchange Board Of India (Listing Obligations And Disclosure Requirements) Regulations, 2015",
    "headline": "Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
@@ -11517,6 +11526,15 @@
  ],
  "MARUTI": [
   {
+   "ts": "2026-12-22T17:49:46+05:30",
+   "title": "Fire Incident At One Of The Company'S Suppliers",
+   "headline": "Fire incident at one of the Company''s suppliers",
+   "category": "Company Update",
+   "subcategory": "General",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/1ad56702-1b5b-4ca5-98d9-11e558b411d6.pdf",
+   "source": "bse_api"
+  },
+  {
    "ts": "2026-12-16T16:00:05+05:30",
    "title": "Announcement under Regulation 30 (LODR)-Press Release / Media Release",
    "headline": "Maruti Suzuki partners with BPCL to deepen after-sales service network across India",
@@ -13113,6 +13131,15 @@
   }
  ],
  "JKCEMENT": [
+  {
+   "ts": "2026-12-22T16:15:44+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
+   "headline": "Please find herewith newspaper cutting dated 22.12.2026, publishing the notice of special window for transfer and dematerialisation of physical securities",
+   "category": "Company Update",
+   "subcategory": "Newspaper Publication",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/0fc1a22b-b8eb-4e6c-b6b5-5f2739ddd6a7.pdf",
+   "source": "bse_api"
+  },
   {
    "ts": "2026-12-21T21:00:12+05:30",
    "title": "Announcement under Regulation 30 (LODR)-Acquisition",

@@ -3,8 +3,8 @@
  "name": "Reliance Industries Ltd",
  "about": "Reliance was founded by Dhirubhai Ambani and is now promoted and managed by his elder son, Mukesh Dhirubhai Ambani. Ambani's family has about 50% shareholding in the conglomerate.",
  "ratios": {
-  "Market Cap": "₹ 16,71,945 Cr.",
-  "Current Price": "₹ 1,236",
+  "Market Cap": "₹ 16,71,268 Cr.",
+  "Current Price": "₹ 1,235",
   "High / Low": "₹ 1,612 / 1,152",
   "Stock P/E": "20.4",
   "Book Value": "₹ 698",
@@ -1014,6 +1014,11 @@
  ],
  "filings": [
   {
+   "title": "Announcement under Regulation 30 (LODR)-Credit Rating",
+   "ts": "2026-12-22T21:34:48+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=840cf09e-6e9c-46ab-b680-579e9619b2a8.pdf"
+  },
+  {
    "title": "Disclosure Under Regulation 30 Of The SEBI (LODR) Regulations, 2015",
    "ts": "2026-12-18T23:20:19+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=9e009973-3373-472d-9c1f-3fda62fea5eb.pdf"
@@ -1032,14 +1037,9 @@
    "title": "Update To Disclosure Dated March 4, 2025 On The KG D6 - Gas Migration Claims Against Reliance Industries Limited (RIL) By Government Of India (Goi)",
    "ts": "2026-12-11T11:53:39+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=6484253b-0cdd-4b16-9a52-2ae19f537b6e.pdf"
-  },
-  {
-   "title": "Disclosure Under Regulation 30 Of The SEBI (LODR) Regulations, 2015",
-   "ts": "2026-12-01T16:23:50+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=82bf33a6-11e7-4136-8c94-f66c46967e26.pdf"
   }
  ],
  "variant": "consolidated",
  "url": "https://www.screener.in/company/RELIANCE/consolidated/",
- "fetched_at": "2026-12-22T03:17:36+05:30"
+ "fetched_at": "2026-12-23T01:29:09+05:30"
 }

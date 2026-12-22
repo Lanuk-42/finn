@@ -3,10 +3,10 @@
  "name": "J K Cements Ltd",
  "about": "The Company is engaged in the manufacturing and selling of Cement and Cement related products with over 4 decades of experience in cement manufacturing. It is an affiliate of the multi-disciplinary industrial conglomerate JK Organisation. [1]",
  "ratios": {
-  "Market Cap": "₹ 38,522 Cr.",
-  "Current Price": "₹ 4,986",
+  "Market Cap": "₹ 38,441 Cr.",
+  "Current Price": "₹ 4,975",
   "High / Low": "₹ 6,105 / 4,670",
-  "Stock P/E": "39.0",
+  "Stock P/E": "38.9",
   "Book Value": "₹ 951",
   "Dividend Yield": "0.40 %",
   "ROCE": "15.1 %",
@@ -926,6 +926,11 @@
  ],
  "filings": [
   {
+   "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
+   "ts": "2026-12-22T16:15:44+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=0fc1a22b-b8eb-4e6c-b6b5-5f2739ddd6a7.pdf"
+  },
+  {
    "title": "Announcement under Regulation 30 (LODR)-Acquisition",
    "ts": "2026-12-21T21:00:12+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=27e466fa-12c5-49bf-8240-f48bd00162d7.pdf"
@@ -944,14 +949,9 @@
    "title": "Commencement Of Commercial Production At Cement Grinding Unit, Vizianagaram, Andhra Pradesh",
    "ts": "2026-12-05T16:32:32+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=d5ccd5aa-3457-49a2-b592-6861ead26e25.pdf"
-  },
-  {
-   "title": "Rumour verification - Regulation 30(11) 4 Dec",
-   "ts": "2026-12-04T21:30:40+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e469b4ff-d323-4926-949c-9610f377c621.pdf"
   }
  ],
  "variant": "consolidated",
  "url": "https://www.screener.in/company/JKCEMENT/consolidated/",
- "fetched_at": "2026-12-22T03:18:31+05:30"
+ "fetched_at": "2026-12-23T01:30:05+05:30"
 }
