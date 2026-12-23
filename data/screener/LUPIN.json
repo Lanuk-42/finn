@@ -3,10 +3,10 @@
  "name": "Lupin Ltd",
  "about": "Lupin is an innovation-led transnational pharmaceutical company headquartered in Mumbai. Lupin develops and commercializes a wide range of branded and generic formulations, biotechnology products, and APIs in over 100 markets in the U.S., India, South Africa, and across the Asia Pacific (APAC), Latin America (LATAM), Europe, and Middle East regions.",
  "ratios": {
-  "Market Cap": "₹ 98,100 Cr.",
-  "Current Price": "₹ 2,145",
+  "Market Cap": "₹ 98,480 Cr.",
+  "Current Price": "₹ 2,153",
   "High / Low": "₹ 2,530 / 1,893",
-  "Stock P/E": "17.4",
+  "Stock P/E": "17.5",
   "Book Value": "₹ 526",
   "Dividend Yield": "0.84 %",
   "ROCE": "29.9 %",
@@ -1069,5 +1069,5 @@
  ],
  "variant": "consolidated",
  "url": "https://www.screener.in/company/LUPIN/consolidated/",
- "fetched_at": "2026-12-23T01:29:50+05:30"
+ "fetched_at": "2026-12-24T01:11:40+05:30"
 }

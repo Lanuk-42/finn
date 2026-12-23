@@ -3,12 +3,12 @@
  "name": "Tata Consultancy Services Ltd",
  "about": "Tata Consultancy Services is the flagship company and a part of Tata group. It is an IT services, consulting and business solutions organization that has been partnering with many of the world's largest businesses in their transformation journeys for over 50 years. TCS offers a consulting-led, cognitive powered, integrated portfolio of business, technology and engineering services and solutions. [1]",
  "ratios": {
-  "Market Cap": "₹ 9,16,462 Cr.",
-  "Current Price": "₹ 2,533",
+  "Market Cap": "₹ 9,04,522 Cr.",
+  "Current Price": "₹ 2,500",
   "High / Low": "₹ 3,350 / 1,976",
-  "Stock P/E": "16.8",
+  "Stock P/E": "16.6",
   "Book Value": "₹ 329",
-  "Dividend Yield": "2.53 %",
+  "Dividend Yield": "2.56 %",
   "ROCE": "63.0 %",
   "ROE": "51.8 %",
   "Face Value": "₹ 1.00"
@@ -1006,6 +1006,16 @@
  ],
  "filings": [
   {
+   "title": "Corporate Action-Board to consider Dividend",
+   "ts": "2026-12-23T16:44:14+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=3eada9b3-eb29-46b5-bd72-0c50d392fb30.pdf"
+  },
+  {
+   "title": "Board Meeting Intimation for Approval Of Financial Results And Consideration Of Declaration Of Third Interim Dividend For The Quarter Ended December 31, 2026",
+   "ts": "2026-12-23T16:35:55+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=8f55819d-4f42-4c36-980f-dedbd9c8c871.pdf"
+  },
+  {
    "title": "Press Release - MHADA And TCS To Shape Maharashtra'S Rental Housing Future With AI And Digital Technology",
    "ts": "2026-12-18T13:03:40+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=62409f6f-a4cf-43ac-9b44-6e0fd500c52c.pdf"
@@ -1019,19 +1029,9 @@
    "title": "Enterprise Cyber Resilience - TCS Pov",
    "ts": "2026-12-14T18:14:41+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=db933338-2d0d-4686-9de3-8933d5a65070.pdf"
-  },
-  {
-   "title": "Press Release - TCS Launches 10Th Gemini Experience Center Globally And First In UK&I And Europe To Help Accelerate Agentic AI Transformation",
-   "ts": "2026-12-14T11:31:44+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=063b0181-a6ea-4891-ada1-20e0d812921b.pdf"
-  },
-  {
-   "title": "Press Release - TCS Selected By Agfa To Support The AI-Led Transformation Of Its Global IT Operations",
-   "ts": "2026-12-10T12:01:56+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=4ec238ae-8d5a-4c80-927e-2b1eb0e26717.pdf"
   }
  ],
  "variant": "consolidated",
  "url": "https://www.screener.in/company/TCS/consolidated/",
- "fetched_at": "2026-12-23T01:29:16+05:30"
+ "fetched_at": "2026-12-24T01:11:06+05:30"
 }

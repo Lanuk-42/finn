@@ -1,12 +1,12 @@
 {
- "run_at": "2026-12-23T01:29:07+05:30",
+ "run_at": "2026-12-24T01:10:57+05:30",
  "stocks": {
   "RELIANCE": {
    "prices": {
     "ok": true,
     "source": "yfinance",
     "n": 126,
-    "last": "2026-12-22"
+    "last": "2026-12-23"
    },
    "screener": {
     "ok": true,
@@ -24,10 +24,10 @@
      {
       "source": "bse_api",
       "ok": true,
-      "n": 77
+      "n": 78
      }
     ],
-    "stored_total": 115
+    "stored_total": 116
    }
   },
   "HDFCBANK": {
@@ -35,7 +35,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 126,
-    "last": "2026-12-22"
+    "last": "2026-12-23"
    },
    "screener": {
     "ok": true,
@@ -53,7 +53,7 @@
      {
       "source": "bse_api",
       "ok": true,
-      "n": 85
+      "n": 83
      }
     ],
     "stored_total": 107
@@ -64,7 +64,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 126,
-    "last": "2026-12-22"
+    "last": "2026-12-23"
    },
    "screener": {
     "ok": true,
@@ -82,10 +82,10 @@
      {
       "source": "bse_api",
       "ok": true,
-      "n": 81
+      "n": 83
      }
     ],
-    "stored_total": 109
+    "stored_total": 111
    }
   },
   "SUNPHARMA": {
@@ -93,7 +93,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 126,
-    "last": "2026-12-22"
+    "last": "2026-12-23"
    },
    "screener": {
     "ok": true,
@@ -111,7 +111,7 @@
      {
       "source": "bse_api",
       "ok": true,
-      "n": 72
+      "n": 71
      }
     ],
     "stored_total": 101
@@ -122,7 +122,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 126,
-    "last": "2026-12-22"
+    "last": "2026-12-23"
    },
    "screener": {
     "ok": true,
@@ -151,7 +151,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 126,
-    "last": "2026-12-22"
+    "last": "2026-12-23"
    },
    "screener": {
     "ok": true,
@@ -169,7 +169,7 @@
      {
       "source": "bse_api",
       "ok": true,
-      "n": 93
+      "n": 92
      }
     ],
     "stored_total": 119
@@ -180,7 +180,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 126,
-    "last": "2026-12-22"
+    "last": "2026-12-23"
    },
    "screener": {
     "ok": true,
@@ -198,7 +198,7 @@
      {
       "source": "bse_api",
       "ok": true,
-      "n": 69
+      "n": 68
      }
     ],
     "stored_total": 101
@@ -209,7 +209,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 126,
-    "last": "2026-12-22"
+    "last": "2026-12-23"
    },
    "screener": {
     "ok": true,
@@ -238,7 +238,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 126,
-    "last": "2026-12-22"
+    "last": "2026-12-23"
    },
    "screener": {
     "ok": true,
@@ -256,7 +256,7 @@
      {
       "source": "bse_api",
       "ok": true,
-      "n": 37
+      "n": 36
      }
     ],
     "stored_total": 45
@@ -267,7 +267,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 126,
-    "last": "2026-12-22"
+    "last": "2026-12-23"
    },
    "screener": {
     "ok": true,
@@ -296,7 +296,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 126,
-    "last": "2026-12-22"
+    "last": "2026-12-23"
    },
    "screener": {
     "ok": true,
@@ -317,7 +317,7 @@
       "n": 46
      }
     ],
-    "stored_total": 61
+    "stored_total": 62
    }
   },
   "LUPIN": {
@@ -325,7 +325,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 126,
-    "last": "2026-12-22"
+    "last": "2026-12-23"
    },
    "screener": {
     "ok": true,
@@ -343,7 +343,7 @@
      {
       "source": "bse_api",
       "ok": true,
-      "n": 82
+      "n": 80
      }
     ],
     "stored_total": 106
@@ -354,7 +354,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 126,
-    "last": "2026-12-22"
+    "last": "2026-12-23"
    },
    "screener": {
     "ok": true,
@@ -372,10 +372,10 @@
      {
       "source": "bse_api",
       "ok": true,
-      "n": 58
+      "n": 59
      }
     ],
-    "stored_total": 75
+    "stored_total": 76
    }
   },
   "MARUTI": {
@@ -383,7 +383,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 126,
-    "last": "2026-12-22"
+    "last": "2026-12-23"
    },
    "screener": {
     "ok": true,
@@ -412,7 +412,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 126,
-    "last": "2026-12-22"
+    "last": "2026-12-23"
    },
    "screener": {
     "ok": true,
@@ -441,7 +441,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 126,
-    "last": "2026-12-22"
+    "last": "2026-12-23"
    },
    "screener": {
     "ok": true,
@@ -459,7 +459,7 @@
      {
       "source": "bse_api",
       "ok": true,
-      "n": 56
+      "n": 53
      }
     ],
     "stored_total": 89
@@ -470,7 +470,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 126,
-    "last": "2026-12-22"
+    "last": "2026-12-23"
    },
    "screener": {
     "ok": true,
@@ -499,7 +499,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 126,
-    "last": "2026-12-22"
+    "last": "2026-12-23"
    },
    "screener": {
     "ok": true,
@@ -517,12 +517,12 @@
      {
       "source": "bse_api",
       "ok": true,
-      "n": 94
+      "n": 93
      }
     ],
     "stored_total": 132
    }
   }
  },
- "finished_at": "2026-12-23T01:30:14+05:30"
+ "finished_at": "2026-12-24T01:12:04+05:30"
 }

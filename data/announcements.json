@@ -1,6 +1,15 @@
 {
  "RELIANCE": [
   {
+   "ts": "2026-12-23T20:40:50+05:30",
+   "title": "Disclosure Under Regulation 30 Of The Securities And Exchange Board Of India (Listing Obligations And Disclosure Requirements) Regulations, 2015",
+   "headline": "Pursuant to the inter-se transfer of 78,55,68,919 shares amongst the promoters, Network18 Media & Investments Limited has become a direct subsidiary of the Company.",
+   "category": "Company Update",
+   "subcategory": "General",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/032487df-20a9-43e0-9931-881930d6b88f.pdf",
+   "source": "bse_api"
+  },
+  {
    "ts": "2026-12-22T21:34:48+05:30",
    "title": "Announcement under Regulation 30 (LODR)-Credit Rating",
    "headline": "Intimation of re-affirmation of credit rating by India Ratings and Research Private Limited is attached.",
@@ -1957,6 +1966,24 @@
   }
  ],
  "TCS": [
+  {
+   "ts": "2026-12-23T16:44:14+05:30",
+   "title": "Corporate Action-Board to consider Dividend",
+   "headline": "The third interim dividend, if declared, shall be paid to the equity shareholders of the Company whose names appear on the Register of Members of the Company or in the records of the Depositories ....",
+   "category": "Corp. Action",
+   "subcategory": "Dividend",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/3eada9b3-eb29-46b5-bd72-0c50d392fb30.pdf",
+   "source": "bse_api"
+  },
+  {
+   "ts": "2026-12-23T16:35:55+05:30",
+   "title": "Board Meeting Intimation for Approval Of Financial Results And Consideration Of Declaration Of Third Interim Dividend For The Quarter Ended December 31, 2026",
+   "headline": "Tata Consultancy Services Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 12/01/2027 ,inter alia, to consider and approve i. approve and take ....",
+   "category": "Board Meeting",
+   "subcategory": "Board Meeting",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/8f55819d-4f42-4c36-980f-dedbd9c8c871.pdf",
+   "source": "bse_api"
+  },
   {
    "ts": "2026-12-18T13:03:40+05:30",
    "title": "Press Release - MHADA And TCS To Shape Maharashtra'S Rental Housing Future With AI And Digital Technology",
@@ -9405,6 +9432,15 @@
  ],
  "BEL": [
   {
+   "ts": "2026-12-23T15:34:15+05:30",
+   "title": "Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s)",
+   "headline": "BEL receives orders worth Rs.1035 Crore.",
+   "category": "Others",
+   "subcategory": null,
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/08903c83-7716-4bef-b2f6-cf7b5f18c32c.pdf",
+   "source": "bse_api"
+  },
+  {
    "ts": "2026-12-10T15:15:02+05:30",
    "title": "Announcement under Regulation 30 (LODR)-Award_of_Order_Receipt_of_Order",
    "headline": "BEL receives orders worth Rs.755 Crore.",
@@ -10866,6 +10902,15 @@
   }
  ],
  "CHOLAFIN": [
+  {
+   "ts": "2026-12-23T17:57:31+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Allotment",
+   "headline": "Company confirms allotment of 100000 units of secured redeemable rated listed ncds on 23rd Dec 2026",
+   "category": "Company Update",
+   "subcategory": "Allotment of Equity Shares",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/a6da692f-8c23-4cfa-b3f9-12c4b37f9aa3.pdf",
+   "source": "bse_api"
+  },
   {
    "ts": "2026-12-21T20:19:07+05:30",
    "title": "Announcement under Regulation 30 (LODR)-Qualified Institutional Placement",

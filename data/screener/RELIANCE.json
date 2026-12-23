@@ -1014,6 +1014,11 @@
  ],
  "filings": [
   {
+   "title": "Disclosure Under Regulation 30 Of The SEBI (LODR) Regulations, 2015",
+   "ts": "2026-12-23T20:40:50+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=032487df-20a9-43e0-9931-881930d6b88f.pdf"
+  },
+  {
    "title": "Announcement under Regulation 30 (LODR)-Credit Rating",
    "ts": "2026-12-22T21:34:48+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=840cf09e-6e9c-46ab-b680-579e9619b2a8.pdf"
@@ -1032,14 +1037,9 @@
    "title": "Announcement under Regulation 30 (LODR)-Press Release / Media Release",
    "ts": "2026-12-11T12:09:40+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=78a4ca53-4d20-4132-a0dc-3bd2bcae664e.pdf"
-  },
-  {
-   "title": "Update To Disclosure Dated March 4, 2025 On The KG D6 - Gas Migration Claims Against Reliance Industries Limited (RIL) By Government Of India (Goi)",
-   "ts": "2026-12-11T11:53:39+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=6484253b-0cdd-4b16-9a52-2ae19f537b6e.pdf"
   }
  ],
  "variant": "consolidated",
  "url": "https://www.screener.in/company/RELIANCE/consolidated/",
- "fetched_at": "2026-12-23T01:29:09+05:30"
+ "fetched_at": "2026-12-24T01:10:59+05:30"
 }

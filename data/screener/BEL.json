@@ -3,10 +3,10 @@
  "name": "Bharat Electronics Ltd",
  "about": "Incorporated in 1954, Bharat Electronics Ltd manufactures and supplies electronic equipment and systems to the defence sector. Company also has a limited presence in the civilian market [1]",
  "ratios": {
-  "Market Cap": "₹ 3,11,397 Cr.",
-  "Current Price": "₹ 426",
+  "Market Cap": "₹ 3,09,898 Cr.",
+  "Current Price": "₹ 424",
   "High / Low": "₹ 473 / 355",
-  "Stock P/E": "48.7",
+  "Stock P/E": "48.4",
   "Book Value": "₹ 35.9",
   "Dividend Yield": "0.59 %",
   "ROCE": "36.4 %",
@@ -942,6 +942,11 @@
  ],
  "filings": [
   {
+   "title": "Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s)",
+   "ts": "2026-12-23T15:34:15+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=08903c83-7716-4bef-b2f6-cf7b5f18c32c.pdf"
+  },
+  {
    "title": "Announcement under Regulation 30 (LODR)-Award_of_Order_Receipt_of_Order",
    "ts": "2026-12-10T15:15:02+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ac16929c-a97d-430d-bf78-25e355b7e826.pdf"
@@ -960,14 +965,9 @@
    "title": "Announcement under Regulation 30 (LODR)-Earnings Call Transcript 6 Nov",
    "ts": "2026-11-06T15:01:38+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ae1ae7ce-d870-47a4-900c-c087a6e84e65.pdf"
-  },
-  {
-   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
-   "ts": "2026-11-03T21:54:24+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=36a2e0d5-579c-4743-a7f8-01af0e2358fc.pdf"
   }
  ],
  "variant": "consolidated",
  "url": "https://www.screener.in/company/BEL/consolidated/",
- "fetched_at": "2026-12-23T01:29:47+05:30"
+ "fetched_at": "2026-12-24T01:11:37+05:30"
 }
