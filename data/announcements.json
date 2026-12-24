@@ -1029,6 +1029,15 @@
  ],
  "HDFCBANK": [
   {
+   "ts": "2026-12-24T12:43:28+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS",
+   "headline": "Allotment of equity shares pursuant to exercise of ESOP/RSU",
+   "category": "Company Update",
+   "subcategory": "Allotment of ESOP / ESPS",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/58acdab2-06e7-47a1-ae08-5017e98a618b.pdf",
+   "source": "bse_api"
+  },
+  {
    "ts": "2026-12-21T16:51:28+05:30",
    "title": "Board Meeting Intimation for Intimation Under Regulations 29 And 50 Of The SEBI (Listing Obligation & Disclosure Requirements) Regulations, 2015 And SEBI (Prohibition Of Insider Trading) Regulation, 2015",
    "headline": "HDFC Bank Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 16/01/2027 ,inter alia, to consider and approve unaudited standalone and consolidated ....",
@@ -3827,6 +3836,15 @@
   }
  ],
  "ASIANPAINT": [
+  {
+   "ts": "2026-12-24T16:05:54+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
+   "headline": "This is to inform that SEBI vide its Circular dated 30th January 2026 has decided to open special window for a period of one year from 5th February 2026 to 4th February 2027 to facilitate ....",
+   "category": "Company Update",
+   "subcategory": "Newspaper Publication",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/5cf24fbb-d096-48f1-b528-895430504a6e.pdf",
+   "source": "bse_api"
+  },
   {
    "ts": "2026-12-16T18:01:51+05:30",
    "title": "Disclosures under Reg. 31(1) and 31(2) of SEBI (SAST) Regulations, 2011.",
@@ -6836,6 +6854,15 @@
   }
  ],
  "PERSISTENT": [
+  {
+   "ts": "2026-12-24T22:13:28+05:30",
+   "title": "Closure of Trading Window",
+   "headline": "The intimation of the closure of the trading window is as enclosed.",
+   "category": "Insider Trading / SAST",
+   "subcategory": "Closure of Trading Window",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/ca161476-b68d-4e86-b665-e065bf39728e.pdf",
+   "source": "bse_api"
+  },
   {
    "ts": "2026-12-17T17:15:43+05:30",
    "title": "Intimation Of Proposed Secondary Market Purchase Of Persistent Shares By ESOP Trust Of The Company In A Scheduled Manner",
@@ -9977,6 +10004,15 @@
  ],
  "LUPIN": [
   {
+   "ts": "2026-12-24T09:57:45+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Press Release / Media Release",
+   "headline": "Lupin Receives Approval for Denosumab Biosimilar in Japan.",
+   "category": "Company Update",
+   "subcategory": "Press Release / Media Release",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/aa7a8bb2-0fc4-4c60-bfbe-3b50cf477161.pdf",
+   "source": "bse_api"
+  },
+  {
    "ts": "2026-12-21T15:56:40+05:30",
    "title": "Announcement under Regulation 30 (LODR)-Press Release / Media Release",
    "headline": "Lupin Receives U.S. FDA Approval for Vortioxetine Tablets in the United States.",
@@ -10903,6 +10939,15 @@
  ],
  "CHOLAFIN": [
   {
+   "ts": "2026-12-24T22:19:12+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Qualified Institutional Placement",
+   "headline": "Intimation on Qualified Institutions Placement - Issue closure, issue price and approval of Placement Document",
+   "category": "Company Update",
+   "subcategory": "Qualified Institutional Placement",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/97c40afd-b765-4f58-9ea7-2b4ad78d9e27.pdf",
+   "source": "bse_api"
+  },
+  {
    "ts": "2026-12-23T17:57:31+05:30",
    "title": "Announcement under Regulation 30 (LODR)-Allotment",
    "headline": "Company confirms allotment of 100000 units of secured redeemable rated listed ncds on 23rd Dec 2026",
@@ -11570,6 +11615,15 @@
   }
  ],
  "MARUTI": [
+  {
+   "ts": "2026-12-24T17:17:56+05:30",
+   "title": "Closure of Trading Window",
+   "headline": "Closure of Trading Window",
+   "category": "Insider Trading / SAST",
+   "subcategory": "Closure of Trading Window",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/00c48bd6-f537-41b9-9618-69ee8ae0613e.pdf",
+   "source": "bse_api"
+  },
   {
    "ts": "2026-12-22T17:49:46+05:30",
    "title": "Fire Incident At One Of The Company'S Suppliers",
@@ -14389,6 +14443,15 @@
   }
  ],
  "GRAVITA": [
+  {
+   "ts": "2026-12-24T15:19:47+05:30",
+   "title": "Closure of Trading Window",
+   "headline": "We wish to inform that in terms of code of conduct to regulate, monitor and report trading by designated persons framed pursuant to SEBI(Prohibition of insider trading) Regulation, 2015.",
+   "category": "Insider Trading / SAST",
+   "subcategory": "Closure of Trading Window",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/d193f173-5788-4bc6-a266-0870adc9bc83.pdf",
+   "source": "bse_api"
+  },
   {
    "ts": "2026-12-18T12:19:55+05:30",
    "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",

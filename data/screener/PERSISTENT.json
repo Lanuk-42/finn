@@ -3,12 +3,12 @@
  "name": "Persistent Systems Ltd",
  "about": "Persistent Systems provides software engineering and strategy services to help companies implement and modernize their businesses. It has its own software and frameworks with pre-built integration and acceleration [1] . It also has partnership with providers such as Salesforce and AWS [2] .",
  "ratios": {
-  "Market Cap": "₹ 1,03,315 Cr.",
-  "Current Price": "₹ 6,230",
+  "Market Cap": "₹ 1,00,081 Cr.",
+  "Current Price": "₹ 6,035",
   "High / Low": "₹ 6,598 / 4,243",
-  "Stock P/E": "55.2",
+  "Stock P/E": "53.5",
   "Book Value": "₹ 544",
-  "Dividend Yield": "0.64 %",
+  "Dividend Yield": "0.66 %",
   "ROCE": "34.4 %",
   "ROE": "27.2 %",
   "Face Value": "₹ 5.00"
@@ -1006,6 +1006,11 @@
  ],
  "filings": [
   {
+   "title": "Closure of Trading Window 24 Dec",
+   "ts": "2026-12-24T22:13:28+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ca161476-b68d-4e86-b665-e065bf39728e.pdf"
+  },
+  {
    "title": "Intimation Of Proposed Secondary Market Purchase Of Persistent Shares By ESOP Trust Of The Company In A Scheduled Manner",
    "ts": "2026-12-17T17:15:43+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=aa5c0ad4-df9e-46f2-9378-11ca0d762800.pdf"
@@ -1024,14 +1029,9 @@
    "title": "Intimation Of Proposed Secondary Market Purchase Of Persistent Shares By ESOP Trust Of The Company In A Scheduled Manner",
    "ts": "2026-12-04T17:02:54+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=c7b69a8e-e1cb-4d62-8f23-fce13e9375cf.pdf"
-  },
-  {
-   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
-   "ts": "2026-12-03T17:42:09+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=fc176b68-de1c-4b91-9c21-e0c051328b9b.pdf"
   }
  ],
  "variant": "consolidated",
  "url": "https://www.screener.in/company/PERSISTENT/consolidated/",
- "fetched_at": "2026-12-24T01:11:25+05:30"
+ "fetched_at": "2026-12-25T01:08:33+05:30"
 }

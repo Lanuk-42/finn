@@ -3,12 +3,12 @@
  "name": "Cholamandalam Investment & Finance Company Ltd",
  "about": "Cholamandalam Investment & Finance Company is one of the premier diversified non-banking finance companies in India, engaged in providing vehicle finance, home loans and Loan against property. [1]",
  "ratios": {
-  "Market Cap": "₹ 1,48,732 Cr.",
-  "Current Price": "₹ 1,734",
+  "Market Cap": "₹ 1,49,513 Cr.",
+  "Current Price": "₹ 1,743",
   "High / Low": "₹ 1,952 / 1,299",
-  "Stock P/E": "23.9",
+  "Stock P/E": "24.0",
   "Book Value": "₹ 403",
-  "Dividend Yield": "0.12 %",
+  "Dividend Yield": "0.11 %",
   "ROCE": "9.71 %",
   "ROE": "19.4 %",
   "Face Value": "₹ 2.00"
@@ -932,6 +932,11 @@
  ],
  "filings": [
   {
+   "title": "Announcement under Regulation 30 (LODR)-Qualified Institutional Placement",
+   "ts": "2026-12-24T22:19:12+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=97c40afd-b765-4f58-9ea7-2b4ad78d9e27.pdf"
+  },
+  {
    "title": "Announcement under Regulation 30 (LODR)-Allotment",
    "ts": "2026-12-23T17:57:31+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=a6da692f-8c23-4cfa-b3f9-12c4b37f9aa3.pdf"
@@ -950,14 +955,9 @@
    "title": "Announcement under Regulation 30 (LODR)-Allotment",
    "ts": "2026-12-16T18:42:31+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=c07264d9-6b46-4efa-a5bb-e1f23d572973.pdf"
-  },
-  {
-   "title": "Intimation Under Regulation 30 Of SEBI (LODR)",
-   "ts": "2026-12-16T13:13:39+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=3711b114-1683-4171-80eb-a18c000e983f.pdf"
   }
  ],
  "variant": "consolidated",
  "url": "https://www.screener.in/company/CHOLAFIN/consolidated/",
- "fetched_at": "2026-12-24T01:11:44+05:30"
+ "fetched_at": "2026-12-25T01:08:52+05:30"
 }

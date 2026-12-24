@@ -3,12 +3,12 @@
  "name": "Asian Paints Ltd",
  "about": "Asian Paints is the largest home decor company in India. The 80+yr old company has major brands like Asian Paints, Apco, etc under its umbrella. The co. is into wall paints, wall coverings, waterproofing, texture painting, wall stickers, mechanized tools, adhesives, modular kitchens, sanitaryware, lightings, soft furnishings, and uPVC windows.",
  "ratios": {
-  "Market Cap": "₹ 2,41,238 Cr.",
-  "Current Price": "₹ 2,515",
+  "Market Cap": "₹ 2,36,922 Cr.",
+  "Current Price": "₹ 2,470",
   "High / Low": "₹ 2,914 / 2,115",
-  "Stock P/E": "48.7",
+  "Stock P/E": "47.8",
   "Book Value": "₹ 227",
-  "Dividend Yield": "1.09 %",
+  "Dividend Yield": "1.11 %",
   "ROCE": "26.3 %",
   "ROE": "21.8 %",
   "Face Value": "₹ 1.00"
@@ -1002,6 +1002,11 @@
  ],
  "filings": [
   {
+   "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
+   "ts": "2026-12-24T16:05:54+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5cf24fbb-d096-48f1-b528-895430504a6e.pdf"
+  },
+  {
    "title": "Disclosures under Reg. 31(1) and 31(2) of SEBI (SAST) Regulations, 2011. 16 Dec",
    "ts": "2026-12-16T18:01:51+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=C7444B05_8C86_452C_B5F0_7EBDBF8AB3BA_180144.pdf"
@@ -1020,14 +1025,9 @@
    "title": "Closure of Trading Window 11 Dec",
    "ts": "2026-12-11T15:06:18+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=83568ee6-4222-44b1-bad4-00277abf1e58.pdf"
-  },
-  {
-   "title": "ESG Rating",
-   "ts": "2026-12-10T13:59:39+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=327959b6-1c78-4eac-aaac-a64c8a71ef84.pdf"
   }
  ],
  "variant": "consolidated",
  "url": "https://www.screener.in/company/ASIANPAINT/consolidated/",
- "fetched_at": "2026-12-24T01:11:13+05:30"
+ "fetched_at": "2026-12-25T01:08:22+05:30"
 }

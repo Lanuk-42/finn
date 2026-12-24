@@ -3,12 +3,12 @@
  "name": "HDFC Bank Ltd",
  "about": "HDFC Bank Limited (also known as HDFC) is an Indian banking and financial services company headquartered in Mumbai. It is India's largest private sector bank by assets and the world's tenth-largest bank by market capitalization as of May 2024. As of April 2024, HDFC Bank has a market capitalization of $145 billion, making it the third-largest company on the Indian stock exchanges. [1]",
  "ratios": {
-  "Market Cap": "₹ 13,35,241 Cr.",
-  "Current Price": "₹ 865",
+  "Market Cap": "₹ 13,27,214 Cr.",
+  "Current Price": "₹ 860",
   "High / Low": "₹ 1,006 / 669",
-  "Stock P/E": "16.7",
+  "Stock P/E": "16.6",
   "Book Value": "₹ 391",
-  "Dividend Yield": "1.50 %",
+  "Dividend Yield": "1.51 %",
   "ROCE": "7.02 %",
   "ROE": "13.6 %",
   "Face Value": "₹ 1.00"
@@ -899,6 +899,11 @@
  ],
  "filings": [
   {
+   "title": "Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS",
+   "ts": "2026-12-24T12:43:28+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=58acdab2-06e7-47a1-ae08-5017e98a618b.pdf"
+  },
+  {
    "title": "Board Meeting Intimation for Intimation Under Regulations 29 And 50 Of The SEBI (Listing Obligation & Disclosure Requirements) Regulations, 2015 And SEBI (Prohibition Of Insider Trading) Regulation, 2015",
    "ts": "2026-12-21T16:51:28+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e0fab3ce-f364-4637-b120-8ce9ba682486.pdf"
@@ -917,14 +922,9 @@
    "title": "Announcement under Regulation 30 (LODR)-Change in Directorate",
    "ts": "2026-12-15T17:43:35+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=cd719304-3f1f-455b-9976-63202256a92b.pdf"
-  },
-  {
-   "title": "Announcement under Regulation 30 (LODR)-Change in Management",
-   "ts": "2026-12-14T20:02:53+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=84272419-aaf1-4ace-9e10-73bcf80d806d.pdf"
   }
  ],
  "variant": "consolidated",
  "url": "https://www.screener.in/company/HDFCBANK/consolidated/",
- "fetched_at": "2026-12-24T01:11:02+05:30"
+ "fetched_at": "2026-12-25T01:08:11+05:30"
 }
