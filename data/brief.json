@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-25T01:09:11+05:30",
- "data_as_of": "2026-12-25T01:09:10+05:30",
+ "generated_at": "2026-12-26T00:56:29+05:30",
+ "data_as_of": "2026-12-26T00:56:28+05:30",
  "latest_trading_day": "2026-12-24",
  "fetch": {
   "RELIANCE": {
@@ -127,9 +127,9 @@
     "pat_yoy": 33.8
    },
    "metrics_quarter": "Sep 2026",
-   "close": NaN,
+   "close": 1228.8,
    "date": "2026-12-24",
-   "day_pct": NaN,
+   "day_pct": -0.5,
    "screener_variant": "consolidated"
   },
   {
@@ -155,9 +155,9 @@
     "pat_yoy": 5.8
    },
    "metrics_quarter": "Sep 2026",
-   "close": NaN,
+   "close": 859.8,
    "date": "2026-12-24",
-   "day_pct": NaN,
+   "day_pct": -0.6,
    "screener_variant": "consolidated"
   },
   {
@@ -183,9 +183,9 @@
     "pat_yoy": 14.9
    },
    "metrics_quarter": "Sep 2026",
-   "close": NaN,
+   "close": 2474.9,
    "date": "2026-12-24",
-   "day_pct": NaN,
+   "day_pct": -1.0,
    "screener_variant": "consolidated"
   },
   {
@@ -211,9 +211,9 @@
     "pat_yoy": -36.2
    },
    "metrics_quarter": "Sep 2026",
-   "close": NaN,
+   "close": 2130.5,
    "date": "2026-12-24",
-   "day_pct": NaN,
+   "day_pct": -1.09,
    "screener_variant": "consolidated"
   },
   {
@@ -239,9 +239,9 @@
     "pat_yoy": 6.6
    },
    "metrics_quarter": "Sep 2026",
-   "close": NaN,
+   "close": 2470.0,
    "date": "2026-12-24",
-   "day_pct": NaN,
+   "day_pct": -1.79,
    "screener_variant": "consolidated"
   },
   {
@@ -267,9 +267,9 @@
     "pat_yoy": -44.9
    },
    "metrics_quarter": "Sep 2026",
-   "close": NaN,
+   "close": 12384.0,
    "date": "2026-12-24",
-   "day_pct": NaN,
+   "day_pct": -0.29,
    "screener_variant": "consolidated"
   },
   {
@@ -295,9 +295,9 @@
     "pat_yoy": 42.9
    },
    "metrics_quarter": "Sep 2026",
-   "close": NaN,
+   "close": 7085.0,
    "date": "2026-12-24",
-   "day_pct": NaN,
+   "day_pct": -0.84,
    "screener_variant": "consolidated"
   },
   {
@@ -323,9 +323,9 @@
     "pat_yoy": -25.3
    },
    "metrics_quarter": "Sep 2026",
-   "close": NaN,
+   "close": 6035.0,
    "date": "2026-12-24",
-   "day_pct": NaN,
+   "day_pct": -3.13,
    "screener_variant": "consolidated"
   },
   {
@@ -351,9 +351,9 @@
     "pat_yoy": 234.5
    },
    "metrics_quarter": "Sep 2026",
-   "close": NaN,
+   "close": 1570.1,
    "date": "2026-12-24",
-   "day_pct": NaN,
+   "day_pct": -2.16,
    "screener_variant": "consolidated"
   },
   {
@@ -379,9 +379,9 @@
     "pat_yoy": 20.0
    },
    "metrics_quarter": "Sep 2026",
-   "close": NaN,
+   "close": 220.17,
    "date": "2026-12-24",
-   "day_pct": NaN,
+   "day_pct": 0.96,
    "screener_variant": "standalone"
   },
   {
@@ -407,9 +407,9 @@
     "pat_yoy": 19.7
    },
    "metrics_quarter": "Sep 2026",
-   "close": NaN,
+   "close": 412.4,
    "date": "2026-12-24",
-   "day_pct": NaN,
+   "day_pct": -2.72,
    "screener_variant": "consolidated"
   },
   {
@@ -435,9 +435,9 @@
     "pat_yoy": -22.2
    },
    "metrics_quarter": "Sep 2026",
-   "close": NaN,
+   "close": 2122.8,
    "date": "2026-12-24",
-   "day_pct": NaN,
+   "day_pct": -1.42,
    "screener_variant": "consolidated"
   },
   {
@@ -463,9 +463,9 @@
     "pat_yoy": 40.5
    },
    "metrics_quarter": "Sep 2026",
-   "close": NaN,
+   "close": 1743.1,
    "date": "2026-12-24",
-   "day_pct": NaN,
+   "day_pct": 0.52,
    "screener_variant": "consolidated"
   },
   {
@@ -491,9 +491,9 @@
     "pat_yoy": -26.4
    },
    "metrics_quarter": "Sep 2026",
-   "close": NaN,
+   "close": 13231.0,
    "date": "2026-12-24",
-   "day_pct": NaN,
+   "day_pct": -1.63,
    "screener_variant": "consolidated"
   },
   {
@@ -519,9 +519,9 @@
     "pat_yoy": 25.5
    },
    "metrics_quarter": "Sep 2026",
-   "close": NaN,
+   "close": 3211.0,
    "date": "2026-12-24",
-   "day_pct": NaN,
+   "day_pct": 0.23,
    "screener_variant": "consolidated"
   },
   {
@@ -547,9 +547,9 @@
     "pat_yoy": 6.3
    },
    "metrics_quarter": "Sep 2026",
-   "close": NaN,
+   "close": 4989.5,
    "date": "2026-12-24",
-   "day_pct": NaN,
+   "day_pct": -0.48,
    "screener_variant": "consolidated"
   },
   {
@@ -575,9 +575,9 @@
     "pat_yoy": -21.3
    },
    "metrics_quarter": "Sep 2026",
-   "close": NaN,
+   "close": 1688.9,
    "date": "2026-12-24",
-   "day_pct": NaN,
+   "day_pct": 2.31,
    "screener_variant": "consolidated"
   },
   {
@@ -603,13 +603,26 @@
     "pat_yoy": 6.2
    },
    "metrics_quarter": "Sep 2026",
-   "close": NaN,
+   "close": 1376.2,
    "date": "2026-12-24",
-   "day_pct": NaN,
+   "day_pct": 1.5,
    "screener_variant": "consolidated"
   }
  ],
  "filings": [
+  {
+   "id": "ef5d64e73ab6",
+   "symbol": "ASIANPAINT",
+   "ts": "2026-12-25T15:29:34+05:30",
+   "title": "Intimation Under Regulation 30 Of SEBI (Listing Obligations And Disclosure    Requirements) Regulations, 2015 ('Listing Regulation') - Imposition Of Fines &  Penalty",
+   "headline": "An order has been passed under Section 73 and 122 of the Central Goods & Services Tax Act, 2017 and Integrated Goods & Services Tax Act, 2017, imposing penalty.",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/96301986-76ee-422f-97d2-3967094a5508.pdf",
+   "source": "bse_api",
+   "category": "litigation",
+   "tier": "Act",
+   "rule": "litigation",
+   "basis": "title"
+  },
   {
    "id": "ab794a54da66",
    "symbol": "CHOLAFIN",
@@ -27613,9 +27626,9 @@
    },
    {
     "date": "2026-12-24",
-    "close": NaN,
-    "pct": NaN,
-    "volx": 0.57,
+    "close": 1228.8,
+    "pct": -0.5,
+    "volx": 0.56,
     "filings": [
      "66a165298f24"
     ],
@@ -28529,9 +28542,9 @@
    },
    {
     "date": "2026-12-24",
-    "close": NaN,
-    "pct": NaN,
-    "volx": 0.58,
+    "close": 859.8,
+    "pct": -0.6,
+    "volx": 0.56,
     "filings": [
      "700e9eb8d228"
     ],
@@ -29429,9 +29442,9 @@
    },
    {
     "date": "2026-12-24",
-    "close": NaN,
-    "pct": NaN,
-    "volx": 0.56,
+    "close": 2474.9,
+    "pct": -1.0,
+    "volx": 0.55,
     "filings": [
      "cbbbe3f04bb1",
      "0d242fcaf6f1"
@@ -30319,9 +30332,9 @@
    },
    {
     "date": "2026-12-24",
-    "close": NaN,
-    "pct": NaN,
-    "volx": 0.42,
+    "close": 2130.5,
+    "pct": -1.09,
+    "volx": 0.41,
     "filings": [],
     "explained": false
    }
@@ -31214,8 +31227,8 @@
    },
    {
     "date": "2026-12-24",
-    "close": NaN,
-    "pct": NaN,
+    "close": 2470.0,
+    "pct": -1.79,
     "volx": 0.32,
     "filings": [
      "cf037c2227b9"
@@ -32162,9 +32175,9 @@
    },
    {
     "date": "2026-12-24",
-    "close": NaN,
-    "pct": NaN,
-    "volx": 0.9,
+    "close": 12384.0,
+    "pct": -0.29,
+    "volx": 0.89,
     "filings": [],
     "explained": false
    }
@@ -33043,8 +33056,8 @@
    },
    {
     "date": "2026-12-24",
-    "close": NaN,
-    "pct": NaN,
+    "close": 7085.0,
+    "pct": -0.84,
     "volx": 0.68,
     "filings": [],
     "explained": false
@@ -34011,9 +34024,9 @@
    },
    {
     "date": "2026-12-24",
-    "close": NaN,
-    "pct": NaN,
-    "volx": 0.69,
+    "close": 6035.0,
+    "pct": -3.13,
+    "volx": 0.68,
     "filings": [
      "bf877ff32ce5"
     ],
@@ -34804,8 +34817,8 @@
    },
    {
     "date": "2026-12-24",
-    "close": NaN,
-    "pct": NaN,
+    "close": 1570.1,
+    "pct": -2.16,
     "volx": 0.65,
     "filings": [],
     "explained": false
@@ -35639,8 +35652,8 @@
    },
    {
     "date": "2026-12-24",
-    "close": NaN,
-    "pct": NaN,
+    "close": 220.17,
+    "pct": 0.96,
     "volx": 0.88,
     "filings": [],
     "explained": false
@@ -36459,9 +36472,9 @@
    },
    {
     "date": "2026-12-24",
-    "close": NaN,
-    "pct": NaN,
-    "volx": 1.51,
+    "close": 412.4,
+    "pct": -2.72,
+    "volx": 1.5,
     "filings": [
      "d5f182807095"
     ],
@@ -37356,9 +37369,9 @@
    },
    {
     "date": "2026-12-24",
-    "close": NaN,
-    "pct": NaN,
-    "volx": 1.07,
+    "close": 2122.8,
+    "pct": -1.42,
+    "volx": 1.06,
     "filings": [
      "553eb9ec8f72"
     ],
@@ -38199,8 +38212,8 @@
    },
    {
     "date": "2026-12-24",
-    "close": NaN,
-    "pct": NaN,
+    "close": 1743.1,
+    "pct": 0.52,
     "volx": 0.98,
     "filings": [
      "ab794a54da66",
@@ -39094,9 +39107,9 @@
    },
    {
     "date": "2026-12-24",
-    "close": NaN,
-    "pct": NaN,
-    "volx": 0.7,
+    "close": 13231.0,
+    "pct": -1.63,
+    "volx": 0.69,
     "filings": [
      "0cc90ec3fd99"
     ],
@@ -39938,9 +39951,9 @@
    },
    {
     "date": "2026-12-24",
-    "close": NaN,
-    "pct": NaN,
-    "volx": 0.47,
+    "close": 3211.0,
+    "pct": 0.23,
+    "volx": 0.46,
     "filings": [],
     "explained": false
    }
@@ -40763,8 +40776,8 @@
    },
    {
     "date": "2026-12-24",
-    "close": NaN,
-    "pct": NaN,
+    "close": 4989.5,
+    "pct": -0.48,
     "volx": 0.52,
     "filings": [],
     "explained": false
@@ -41553,8 +41566,8 @@
    },
    {
     "date": "2026-12-24",
-    "close": NaN,
-    "pct": NaN,
+    "close": 1688.9,
+    "pct": 2.31,
     "volx": 0.44,
     "filings": [],
     "explained": false
@@ -42498,8 +42511,8 @@
    },
    {
     "date": "2026-12-24",
-    "close": NaN,
-    "pct": NaN,
+    "close": 1376.2,
+    "pct": 1.5,
     "volx": 0.98,
     "filings": [
      "300c7b76a743"

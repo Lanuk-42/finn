@@ -1002,6 +1002,11 @@
  ],
  "filings": [
   {
+   "title": "Intimation Under Regulation 30 Of SEBI (Listing Obligations And Disclosure    Requirements) Regulations, 2015 ('Listing Regulation') - Imposition Of Fines &  Penalty",
+   "ts": "2026-12-25T15:29:34+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=96301986-76ee-422f-97d2-3967094a5508.pdf"
+  },
+  {
    "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
    "ts": "2026-12-24T16:05:54+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5cf24fbb-d096-48f1-b528-895430504a6e.pdf"
@@ -1020,14 +1025,9 @@
    "title": "Disclosures under Reg. 31(1) and 31(2) of SEBI (SAST) Regulations, 2011.",
    "ts": "2026-12-15T14:14:21+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=6EEFC943_14DE_4C60_9857_74FBA27ADF3F_141404.pdf"
-  },
-  {
-   "title": "Closure of Trading Window 11 Dec",
-   "ts": "2026-12-11T15:06:18+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=83568ee6-4222-44b1-bad4-00277abf1e58.pdf"
   }
  ],
  "variant": "consolidated",
  "url": "https://www.screener.in/company/ASIANPAINT/consolidated/",
- "fetched_at": "2026-12-25T01:08:22+05:30"
+ "fetched_at": "2026-12-26T00:55:39+05:30"
 }

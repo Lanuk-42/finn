@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-25T01:08:06+05:30",
+ "run_at": "2026-12-26T00:55:23+05:30",
  "stocks": {
   "RELIANCE": {
    "prices": {
@@ -140,10 +140,10 @@
      {
       "source": "bse_api",
       "ok": true,
-      "n": 88
+      "n": 89
      }
     ],
-    "stored_total": 125
+    "stored_total": 126
    }
   },
   "DIXON": {
@@ -227,7 +227,7 @@
      {
       "source": "bse_api",
       "ok": true,
-      "n": 121
+      "n": 120
      }
     ],
     "stored_total": 177
@@ -459,7 +459,7 @@
      {
       "source": "bse_api",
       "ok": true,
-      "n": 53
+      "n": 52
      }
     ],
     "stored_total": 89
@@ -524,5 +524,5 @@
    }
   }
  },
- "finished_at": "2026-12-25T01:09:10+05:30"
+ "finished_at": "2026-12-26T00:56:28+05:30"
 }
