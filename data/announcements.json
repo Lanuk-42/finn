@@ -2959,6 +2959,15 @@
  ],
  "SUNPHARMA": [
   {
+   "ts": "2026-12-26T20:28:26+05:30",
+   "title": "Closure of Trading Window",
+   "headline": "Closure of Trading Window",
+   "category": "Insider Trading / SAST",
+   "subcategory": "Closure of Trading Window",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/27fed3bf-a7f1-4c6c-885e-f2c0abc7e7ab.pdf",
+   "source": "bse_api"
+  },
+  {
    "ts": "2026-12-18T19:51:51+05:30",
    "title": "Announcement under Regulation 30 (LODR)-Credit Rating",
    "headline": "Assignment of Credit Rating to Organon & Co.",
@@ -5974,6 +5983,15 @@
  ],
  "POLYCAB": [
   {
+   "ts": "2026-12-28T16:14:07+05:30",
+   "title": "Closure of Trading Window",
+   "headline": "Intimation of closure of Trading Window pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+   "category": "Insider Trading / SAST",
+   "subcategory": "Closure of Trading Window",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/4bb728e6-be38-4a1e-8749-c4b540909cef.pdf",
+   "source": "bse_api"
+  },
+  {
    "ts": "2026-12-16T19:13:33+05:30",
    "title": "Announcement Under Regulation 30 (LODR) - Analyst(S) / Investor(S) Meet - Intimation",
    "headline": "Intimation of Institutional Analyst(s)/Investor(s) meet",
@@ -6863,6 +6881,15 @@
   }
  ],
  "PERSISTENT": [
+  {
+   "ts": "2026-12-28T13:29:20+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Change in Directorate",
+   "headline": "The intimation of the reappointment of Ms. Avani Davda as an Independent Director of the Company for the term of 5 (five) consecutive year effective from December 28, 2026, is as enclosed.",
+   "category": "Company Update",
+   "subcategory": "Change in Directorate",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/8265b6e5-7c10-465a-b217-c3863c428b70.pdf",
+   "source": "bse_api"
+  },
   {
    "ts": "2026-12-24T22:13:28+05:30",
    "title": "Closure of Trading Window",
@@ -8423,6 +8450,15 @@
  ],
  "DEEPAKNTR": [
   {
+   "ts": "2026-12-28T16:12:19+05:30",
+   "title": "Closure of Trading Window",
+   "headline": "Closure of Trading Window",
+   "category": "Insider Trading / SAST",
+   "subcategory": "Closure of Trading Window",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/49d0d4e3-bf12-478a-8c24-51f26f1924bc.pdf",
+   "source": "bse_api"
+  },
+  {
    "ts": "2026-12-04T16:25:00+05:30",
    "title": "Disclosure Under Regulation 30 Of SEBI LODR Regulations, 2015",
    "headline": "Disclosure under Regulation 30 of SEBI LODR Regulations, 2015",
@@ -8814,6 +8850,15 @@
   }
  ],
  "CAMPUS": [
+  {
+   "ts": "2026-12-28T17:06:38+05:30",
+   "title": "Closure of Trading Window",
+   "headline": "Closure of Trading Window for the Un-audited Financial Results for the quarter and nine months ended 31st December 2026",
+   "category": "Insider Trading / SAST",
+   "subcategory": "Closure of Trading Window",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/5c462186-dd9a-4373-a825-e4f87692dd57.pdf",
+   "source": "bse_api"
+  },
   {
    "ts": "2026-12-12T16:48:26+05:30",
    "title": "Disclosure Under Regulation 30 Read With Schedule III Of SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015",
@@ -10013,6 +10058,15 @@
  ],
  "LUPIN": [
   {
+   "ts": "2026-12-28T15:40:36+05:30",
+   "title": "Closure of Trading Window",
+   "headline": "Intimation of Closure of Trading Window.",
+   "category": "Insider Trading / SAST",
+   "subcategory": "Closure of Trading Window",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/0318df27-8ca8-4206-a224-159cad53a5e0.pdf",
+   "source": "bse_api"
+  },
+  {
    "ts": "2026-12-24T09:57:45+05:30",
    "title": "Announcement under Regulation 30 (LODR)-Press Release / Media Release",
    "headline": "Lupin Receives Approval for Denosumab Biosimilar in Japan.",
@@ -10947,6 +11001,15 @@
   }
  ],
  "CHOLAFIN": [
+  {
+   "ts": "2026-12-26T12:25:45+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Allotment",
+   "headline": "Intimation on allotment of equity shares and compulsorily convertible debentures.",
+   "category": "Company Update",
+   "subcategory": "Allotment of Equity Shares",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/1422a5f7-9eab-41d7-8a5b-e33e91551332.pdf",
+   "source": "bse_api"
+  },
   {
    "ts": "2026-12-24T22:19:12+05:30",
    "title": "Announcement under Regulation 30 (LODR)-Qualified Institutional Placement",
@@ -13240,6 +13303,15 @@
  ],
  "JKCEMENT": [
   {
+   "ts": "2026-12-26T15:10:18+05:30",
+   "title": "General Update",
+   "headline": "Intimation regarding declared as preferred bidder in the e-auction of mining lease for New Umrangso Limestone Block31Ha, Umrangso, Assam.",
+   "category": "Company Update",
+   "subcategory": "General",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/47d04db7-f3a7-4fa9-9473-8f9ddabd3afb.pdf",
+   "source": "bse_api"
+  },
+  {
    "ts": "2026-12-22T16:15:44+05:30",
    "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
    "headline": "Please find herewith newspaper cutting dated 22.12.2026, publishing the notice of special window for transfer and dematerialisation of physical securities",
@@ -14015,6 +14087,15 @@
   }
  ],
  "SAFARI": [
+  {
+   "ts": "2026-12-28T17:33:54+05:30",
+   "title": "Closure of Trading Window",
+   "headline": "Please find attached the intimation for closure of trading window.",
+   "category": "Insider Trading / SAST",
+   "subcategory": "Closure of Trading Window",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/849c3b74-d640-415b-8486-4fcd7b99ccf5.pdf",
+   "source": "bse_api"
+  },
   {
    "ts": "2026-12-16T17:41:17+05:30",
    "title": "Intimation To Physical Shareholders For Furnishing/ Updating Of PAN, KYC Details And Nomination.",

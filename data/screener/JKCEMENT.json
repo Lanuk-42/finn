@@ -3,7 +3,7 @@
  "name": "J K Cements Ltd",
  "about": "The Company is engaged in the manufacturing and selling of Cement and Cement related products with over 4 decades of experience in cement manufacturing. It is an affiliate of the multi-disciplinary industrial conglomerate JK Organisation. [1]",
  "ratios": {
-  "Market Cap": "₹ 38,553 Cr.",
+  "Market Cap": "₹ 38,557 Cr.",
   "Current Price": "₹ 4,990",
   "High / Low": "₹ 6,105 / 4,670",
   "Stock P/E": "39.0",
@@ -926,6 +926,11 @@
  ],
  "filings": [
   {
+   "title": "General Update",
+   "ts": "2026-12-26T15:10:18+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=47d04db7-f3a7-4fa9-9473-8f9ddabd3afb.pdf"
+  },
+  {
    "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
    "ts": "2026-12-22T16:15:44+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=0fc1a22b-b8eb-4e6c-b6b5-5f2739ddd6a7.pdf"
@@ -944,14 +949,9 @@
    "title": "Incident At Greenfield Project Site In Jaisalmer, Rajasthan",
    "ts": "2026-12-05T19:34:05+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=07d7f16c-fa63-47f0-b5b7-c67ef8a81947.pdf"
-  },
-  {
-   "title": "Commencement Of Commercial Production At Cement Grinding Unit, Vizianagaram, Andhra Pradesh",
-   "ts": "2026-12-05T16:32:32+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=d5ccd5aa-3457-49a2-b592-6861ead26e25.pdf"
   }
  ],
  "variant": "consolidated",
  "url": "https://www.screener.in/company/JKCEMENT/consolidated/",
- "fetched_at": "2026-12-26T00:56:19+05:30"
+ "fetched_at": "2026-12-29T04:59:55+05:30"
 }
