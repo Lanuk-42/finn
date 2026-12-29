@@ -3,10 +3,10 @@
  "name": "Dixon Technologies (India) Ltd",
  "about": "Dixon Technologies (India) Limited,  incorporated  in  1993 ,  is  a  Electronic  Manufacturing  Services  (EMS)  company  with operations in the electronic products vertical such as consumer electronics, lighting, home appliance, closed-circuit television cameras  (CCTVs), and mobile  phones. It also  undertakes reverse logistics operations.  Besides, it manufactures security surveillance equipment, wearables & audibles, AC-PCBs. Recently, it has entered a JV with Imagine Marketing Private Limited for designing and manufacturing wireless audio solutions in India. [1]",
  "ratios": {
-  "Market Cap": "₹ 75,439 Cr.",
-  "Current Price": "₹ 12,325",
+  "Market Cap": "₹ 74,184 Cr.",
+  "Current Price": "₹ 12,120",
   "High / Low": "₹ 15,098 / 9,600",
-  "Stock P/E": "48.6",
+  "Stock P/E": "47.8",
   "Book Value": "₹ 961",
   "Dividend Yield": "0.08 %",
   "ROCE": "29.2 %",
@@ -982,6 +982,11 @@
  ],
  "filings": [
   {
+   "title": "Announcement Under Regulation 30 Of SEBI LODR- Updates 29 Dec",
+   "ts": "2026-12-29T19:16:51+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=9329d63f-0cb1-4a46-96c2-fd40ae506977.pdf"
+  },
+  {
    "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
    "ts": "2026-12-17T13:51:30+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=7115b5a5-ae46-410f-b8c0-9d8e2dc1b7e6.pdf"
@@ -1000,14 +1005,9 @@
    "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
    "ts": "2026-12-09T11:38:32+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ff815bc0-0a20-498c-9c50-1388824b94f1.pdf"
-  },
-  {
-   "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
-   "ts": "2026-12-08T15:01:47+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ceba5b64-c264-4276-940f-10495ddb18d0.pdf"
   }
  ],
  "variant": "consolidated",
  "url": "https://www.screener.in/company/DIXON/consolidated/",
- "fetched_at": "2026-12-29T04:59:19+05:30"
+ "fetched_at": "2026-12-30T02:25:44+05:30"
 }

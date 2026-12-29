@@ -3,12 +3,12 @@
  "name": "Tata Consultancy Services Ltd",
  "about": "Tata Consultancy Services is the flagship company and a part of Tata group. It is an IT services, consulting and business solutions organization that has been partnering with many of the world's largest businesses in their transformation journeys for over 50 years. TCS offers a consulting-led, cognitive powered, integrated portfolio of business, technology and engineering services and solutions. [1]",
  "ratios": {
-  "Market Cap": "₹ 9,01,772 Cr.",
-  "Current Price": "₹ 2,492",
+  "Market Cap": "₹ 8,93,921 Cr.",
+  "Current Price": "₹ 2,471",
   "High / Low": "₹ 3,350 / 1,976",
-  "Stock P/E": "16.5",
+  "Stock P/E": "16.4",
   "Book Value": "₹ 329",
-  "Dividend Yield": "2.57 %",
+  "Dividend Yield": "2.59 %",
   "ROCE": "63.0 %",
   "ROE": "51.8 %",
   "Face Value": "₹ 1.00"
@@ -1006,6 +1006,11 @@
  ],
  "filings": [
   {
+   "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
+   "ts": "2026-12-29T18:48:06+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=04582a7d-00ac-4e59-9b9b-ab5a49c55b7d.pdf"
+  },
+  {
    "title": "Corporate Action-Board to consider Dividend",
    "ts": "2026-12-23T16:44:14+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=3eada9b3-eb29-46b5-bd72-0c50d392fb30.pdf"
@@ -1024,14 +1029,9 @@
    "title": "Press Release - TCS Study Finds 86% Of Manufacturers Using AI In Production See Margin Gains",
    "ts": "2026-12-16T11:31:52+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=1634d66f-abd3-4558-9218-cbca52171e3b.pdf"
-  },
-  {
-   "title": "Enterprise Cyber Resilience - TCS Pov",
-   "ts": "2026-12-14T18:14:41+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=db933338-2d0d-4686-9de3-8933d5a65070.pdf"
   }
  ],
  "variant": "consolidated",
  "url": "https://www.screener.in/company/TCS/consolidated/",
- "fetched_at": "2026-12-29T04:59:07+05:30"
+ "fetched_at": "2026-12-30T02:25:32+05:30"
 }

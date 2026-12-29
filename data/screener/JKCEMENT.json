@@ -3,12 +3,12 @@
  "name": "J K Cements Ltd",
  "about": "The Company is engaged in the manufacturing and selling of Cement and Cement related products with over 4 decades of experience in cement manufacturing. It is an affiliate of the multi-disciplinary industrial conglomerate JK Organisation. [1]",
  "ratios": {
-  "Market Cap": "₹ 38,557 Cr.",
-  "Current Price": "₹ 4,990",
+  "Market Cap": "₹ 39,333 Cr.",
+  "Current Price": "₹ 5,090",
   "High / Low": "₹ 6,105 / 4,670",
-  "Stock P/E": "39.0",
+  "Stock P/E": "39.8",
   "Book Value": "₹ 951",
-  "Dividend Yield": "0.40 %",
+  "Dividend Yield": "0.39 %",
   "ROCE": "15.1 %",
   "ROE": "15.6 %",
   "Face Value": "₹ 10.0"
@@ -926,32 +926,32 @@
  ],
  "filings": [
   {
+   "title": "Closure of Trading Window",
+   "ts": "2026-12-29T20:58:12+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=75d94922-ba72-4af7-9744-f662e4811aaa.pdf"
+  },
+  {
+   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
+   "ts": "2026-12-29T21:09:00+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=8da97c4b-656e-415e-96cc-77aec6d4119e.pdf"
+  },
+  {
+   "title": "Board Meeting Intimation for Consider And Approve The Unaudited Financial Results Of The Company For 3Rd Quarter And Nine Months Ending December 31, 2026",
+   "ts": "2026-12-29T20:36:46+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=54c6f2c5-039e-4219-919c-59847cbbc791.pdf"
+  },
+  {
+   "title": "General Update",
+   "ts": "2026-12-29T19:51:21+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=0db8bc6b-fc10-40e9-b169-f77f5699f843.pdf"
+  },
+  {
    "title": "General Update",
    "ts": "2026-12-26T15:10:18+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=47d04db7-f3a7-4fa9-9473-8f9ddabd3afb.pdf"
-  },
-  {
-   "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
-   "ts": "2026-12-22T16:15:44+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=0fc1a22b-b8eb-4e6c-b6b5-5f2739ddd6a7.pdf"
-  },
-  {
-   "title": "Announcement under Regulation 30 (LODR)-Acquisition",
-   "ts": "2026-12-21T21:00:12+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=27e466fa-12c5-49bf-8240-f48bd00162d7.pdf"
-  },
-  {
-   "title": "Update On The Incident At The Greenfield Project Site In Jaisalmer, Rajasthan",
-   "ts": "2026-12-14T20:23:11+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=6e4a3752-4b6b-4228-bfd0-d2b339d9f312.pdf"
-  },
-  {
-   "title": "Incident At Greenfield Project Site In Jaisalmer, Rajasthan",
-   "ts": "2026-12-05T19:34:05+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=07d7f16c-fa63-47f0-b5b7-c67ef8a81947.pdf"
   }
  ],
  "variant": "consolidated",
  "url": "https://www.screener.in/company/JKCEMENT/consolidated/",
- "fetched_at": "2026-12-29T04:59:55+05:30"
+ "fetched_at": "2026-12-30T02:26:21+05:30"
 }

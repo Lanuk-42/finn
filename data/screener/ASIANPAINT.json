@@ -3,12 +3,12 @@
  "name": "Asian Paints Ltd",
  "about": "Asian Paints is the largest home decor company in India. The 80+yr old company has major brands like Asian Paints, Apco, etc under its umbrella. The co. is into wall paints, wall coverings, waterproofing, texture painting, wall stickers, mechanized tools, adhesives, modular kitchens, sanitaryware, lightings, soft furnishings, and uPVC windows.",
  "ratios": {
-  "Market Cap": "₹ 2,37,680 Cr.",
-  "Current Price": "₹ 2,478",
+  "Market Cap": "₹ 2,35,003 Cr.",
+  "Current Price": "₹ 2,450",
   "High / Low": "₹ 2,914 / 2,115",
-  "Stock P/E": "48.0",
+  "Stock P/E": "47.5",
   "Book Value": "₹ 227",
-  "Dividend Yield": "1.11 %",
+  "Dividend Yield": "1.12 %",
   "ROCE": "26.3 %",
   "ROE": "21.8 %",
   "Face Value": "₹ 1.00"
@@ -1002,6 +1002,11 @@
  ],
  "filings": [
   {
+   "title": "Imposition Of Fines & Penalty",
+   "ts": "2026-12-29T13:37:23+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=2cb2cbe4-e814-428c-a846-161a88322ce6.pdf"
+  },
+  {
    "title": "Intimation Under Regulation 30 Of SEBI (Listing Obligations And Disclosure    Requirements) Regulations, 2015 ('Listing Regulation') - Imposition Of Fines &  Penalty",
    "ts": "2026-12-25T15:29:34+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=96301986-76ee-422f-97d2-3967094a5508.pdf"
@@ -1020,14 +1025,9 @@
    "title": "Disclosures under Reg. 31(1) and 31(2) of SEBI (SAST) Regulations, 2011.",
    "ts": "2026-12-16T16:32:05+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=105CE758_6788_4B45_9944_5E17B35B639F_163158.pdf"
-  },
-  {
-   "title": "Disclosures under Reg. 31(1) and 31(2) of SEBI (SAST) Regulations, 2011.",
-   "ts": "2026-12-15T14:14:21+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=6EEFC943_14DE_4C60_9857_74FBA27ADF3F_141404.pdf"
   }
  ],
  "variant": "consolidated",
  "url": "https://www.screener.in/company/ASIANPAINT/consolidated/",
- "fetched_at": "2026-12-29T04:59:15+05:30"
+ "fetched_at": "2026-12-30T02:25:39+05:30"
 }

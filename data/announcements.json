@@ -1,6 +1,15 @@
 {
  "RELIANCE": [
   {
+   "ts": "2026-12-29T17:16:40+05:30",
+   "title": "Newspaper Clippings - Special Window For Transfer And Dematerialisation (Demat) Of Physical Shares",
+   "headline": "The newspaper clippings of the advertisement on the caption subject published today i.e., December 29, 2026 in the newspapers viz., The Indian Express (English), Financial Express (English), ....",
+   "category": "Company Update",
+   "subcategory": "General",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/e1bb078f-9419-4987-8e11-1aa528699d59.pdf",
+   "source": "bse_api"
+  },
+  {
    "ts": "2026-12-23T20:40:50+05:30",
    "title": "Disclosure Under Regulation 30 Of The Securities And Exchange Board Of India (Listing Obligations And Disclosure Requirements) Regulations, 2015",
    "headline": "Pursuant to the inter-se transfer of 78,55,68,919 shares amongst the promoters, Network18 Media & Investments Limited has become a direct subsidiary of the Company.",
@@ -1976,6 +1985,15 @@
  ],
  "TCS": [
   {
+   "ts": "2026-12-29T18:48:06+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
+   "headline": "Newspaper Advertisement - Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+   "category": "Company Update",
+   "subcategory": "Newspaper Publication",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/04582a7d-00ac-4e59-9b9b-ab5a49c55b7d.pdf",
+   "source": "bse_api"
+  },
+  {
    "ts": "2026-12-23T16:44:14+05:30",
    "title": "Corporate Action-Board to consider Dividend",
    "headline": "The third interim dividend, if declared, shall be paid to the equity shareholders of the Company whose names appear on the Register of Members of the Company or in the records of the Depositories ....",
@@ -3846,6 +3864,15 @@
  ],
  "ASIANPAINT": [
   {
+   "ts": "2026-12-29T13:37:23+05:30",
+   "title": "Imposition Of Fines & Penalty",
+   "headline": "An order has been passed under section 73 of the Central Goods and Services Act 2017 and Integrated Goods and Services Act, 2017, imposing penalty",
+   "category": "Company Update",
+   "subcategory": "General",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/2cb2cbe4-e814-428c-a846-161a88322ce6.pdf",
+   "source": "bse_api"
+  },
+  {
    "ts": "2026-12-25T15:29:34+05:30",
    "title": "Intimation Under Regulation 30 Of SEBI (Listing Obligations And Disclosure    Requirements) Regulations, 2015 ('Listing Regulation') - Imposition Of Fines &  Penalty",
    "headline": "An order has been passed under Section 73 and 122 of the Central Goods & Services Tax Act, 2017 and Integrated Goods & Services Tax Act, 2017, imposing penalty.",
@@ -4951,6 +4978,15 @@
   }
  ],
  "DIXON": [
+  {
+   "ts": "2026-12-29T19:16:51+05:30",
+   "title": "Announcement Under Regulation 30 Of SEBI LODR- Updates",
+   "headline": "Announcement under Regulation 30 of SEBI LODR- Updates",
+   "category": "Company Update",
+   "subcategory": "General",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/9329d63f-0cb1-4a46-96c2-fd40ae506977.pdf",
+   "source": "bse_api"
+  },
   {
    "ts": "2026-12-17T13:51:30+05:30",
    "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
@@ -13302,6 +13338,42 @@
   }
  ],
  "JKCEMENT": [
+  {
+   "ts": "2026-12-29T21:09:00+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
+   "headline": "Intimation regarding Earnings Call to discuss the Company''s unaudited financial results for the 3rd quarter and nine months ending December 31, 2026.",
+   "category": "Company Update",
+   "subcategory": "Analyst / Investor Meet",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/8da97c4b-656e-415e-96cc-77aec6d4119e.pdf",
+   "source": "bse_api"
+  },
+  {
+   "ts": "2026-12-29T20:58:12+05:30",
+   "title": "Closure of Trading Window",
+   "headline": "In Compliance with SEBI (PIT) Regulations, 2015 and the Internal Code of Conduct to Regulate , Monitor and Report trading by Designated Persons (as amended from time to time), the Trading ....",
+   "category": "Insider Trading / SAST",
+   "subcategory": "Closure of Trading Window",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/75d94922-ba72-4af7-9744-f662e4811aaa.pdf",
+   "source": "bse_api"
+  },
+  {
+   "ts": "2026-12-29T20:36:46+05:30",
+   "title": "Board Meeting Intimation for Consider And Approve The Unaudited Financial Results Of The Company For 3Rd Quarter And Nine Months Ending December 31, 2026",
+   "headline": "JK Cement Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 16/01/2027 ,inter alia, to consider and approve the Unaudited Financial Results (consolidated ....",
+   "category": "Board Meeting",
+   "subcategory": "Board Meeting",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/54c6f2c5-039e-4219-919c-59847cbbc791.pdf",
+   "source": "bse_api"
+  },
+  {
+   "ts": "2026-12-29T19:51:21+05:30",
+   "title": "General Update",
+   "headline": "Intimation regarding declaration as preferred bidder in the e-Auction of mining lease for New Umrangsho Limestone Block 30HA, Umrangsho, Assam (spreads over an area of 30 Hectares)",
+   "category": "Company Update",
+   "subcategory": "General",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/0db8bc6b-fc10-40e9-b169-f77f5699f843.pdf",
+   "source": "bse_api"
+  },
   {
    "ts": "2026-12-26T15:10:18+05:30",
    "title": "General Update",

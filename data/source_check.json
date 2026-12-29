@@ -1,41 +1,41 @@
 {
- "checked_at": "2026-12-29T04:58:58+05:30",
+ "checked_at": "2026-12-30T02:25:23+05:30",
  "results": [
   {
    "source": "NSE API",
    "ok": false,
    "detail": "homepage HTTP 403",
-   "ms": 106
+   "ms": 114
   },
   {
    "source": "NSE RSS",
    "ok": true,
-   "detail": "HTTP 200, 3 items",
-   "ms": 100
+   "detail": "HTTP 200, 8 items",
+   "ms": 431
   },
   {
    "source": "BSE API",
    "ok": true,
-   "detail": "HTTP 200, 8 filings for RELIANCE",
-   "ms": 474
+   "detail": "HTTP 200, 9 filings for RELIANCE",
+   "ms": 605
   },
   {
    "source": "Yahoo Finance",
    "ok": true,
    "detail": "5 rows",
-   "ms": 938
+   "ms": 904
   },
   {
    "source": "screener.in",
    "ok": true,
    "detail": "HTTP 200",
-   "ms": 906
+   "ms": 948
   },
   {
    "source": "Gemini key",
    "ok": true,
    "detail": "models list HTTP 200",
-   "ms": 103
+   "ms": 129
   }
  ]
 }
