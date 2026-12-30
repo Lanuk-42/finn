@@ -3,12 +3,12 @@
  "name": "Deepak Nitrite Ltd",
  "about": "Incorporated in 1970, Deepak Nitrite Ltd manufactures Basic Intermediates, Fine & Speciality Chemicals, Performance Products, and Phenolics [1]",
  "ratios": {
-  "Market Cap": "₹ 21,580 Cr.",
-  "Current Price": "₹ 1,582",
+  "Market Cap": "₹ 21,275 Cr.",
+  "Current Price": "₹ 1,560",
   "High / Low": "₹ 1,898 / 1,280",
-  "Stock P/E": "20.2",
+  "Stock P/E": "19.9",
   "Book Value": "₹ 475",
-  "Dividend Yield": "0.47 %",
+  "Dividend Yield": "0.48 %",
   "ROCE": "11.4 %",
   "ROE": "9.82 %",
   "Face Value": "₹ 2.00"
@@ -990,6 +990,11 @@
  ],
  "filings": [
   {
+   "title": "Disclosure Under Regulation 30 Of SEBI (LODR) Regulations, 2015",
+   "ts": "2026-12-30T18:08:03+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=d9eadce1-249d-4fb7-b9a3-9077d4923d46.pdf"
+  },
+  {
    "title": "Closure of Trading Window 28 Dec",
    "ts": "2026-12-28T16:12:19+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=49d0d4e3-bf12-478a-8c24-51f26f1924bc.pdf"
@@ -1008,14 +1013,9 @@
    "title": "Announcement under Regulation 30 (LODR)-Investor Presentation",
    "ts": "2026-12-02T21:30:08+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e922fe84-872b-4a4a-b337-574c6014e573.pdf"
-  },
-  {
-   "title": "Disclosure Under Regulation 30 Of SEBI LODR Regulations, 2015",
-   "ts": "2026-11-20T16:27:28+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=6ca90438-38d5-48c4-b328-a1a9ab5af663.pdf"
   }
  ],
  "variant": "consolidated",
  "url": "https://www.screener.in/company/DEEPAKNTR/consolidated/",
- "fetched_at": "2026-12-30T02:25:56+05:30"
+ "fetched_at": "2026-12-31T01:54:01+05:30"
 }

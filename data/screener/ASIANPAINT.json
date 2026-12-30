@@ -3,12 +3,12 @@
  "name": "Asian Paints Ltd",
  "about": "Asian Paints is the largest home decor company in India. The 80+yr old company has major brands like Asian Paints, Apco, etc under its umbrella. The co. is into wall paints, wall coverings, waterproofing, texture painting, wall stickers, mechanized tools, adhesives, modular kitchens, sanitaryware, lightings, soft furnishings, and uPVC windows.",
  "ratios": {
-  "Market Cap": "₹ 2,35,003 Cr.",
-  "Current Price": "₹ 2,450",
+  "Market Cap": "₹ 2,32,116 Cr.",
+  "Current Price": "₹ 2,420",
   "High / Low": "₹ 2,914 / 2,115",
-  "Stock P/E": "47.5",
+  "Stock P/E": "46.9",
   "Book Value": "₹ 227",
-  "Dividend Yield": "1.12 %",
+  "Dividend Yield": "1.14 %",
   "ROCE": "26.3 %",
   "ROE": "21.8 %",
   "Face Value": "₹ 1.00"
@@ -1002,6 +1002,16 @@
  ],
  "filings": [
   {
+   "title": "Regulation 30 - Imposition Of Fines & Penalty",
+   "ts": "2026-12-30T17:12:49+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=693460a1-6ed2-4eee-913f-4f8615867676.pdf"
+  },
+  {
+   "title": "Imposition Of Fines And Penalty",
+   "ts": "2026-12-30T16:00:47+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=fd22de15-a3dd-47f7-b6da-fc4085090c7f.pdf"
+  },
+  {
    "title": "Imposition Of Fines & Penalty",
    "ts": "2026-12-29T13:37:23+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=2cb2cbe4-e814-428c-a846-161a88322ce6.pdf"
@@ -1015,19 +1025,9 @@
    "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
    "ts": "2026-12-24T16:05:54+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5cf24fbb-d096-48f1-b528-895430504a6e.pdf"
-  },
-  {
-   "title": "Disclosures under Reg. 31(1) and 31(2) of SEBI (SAST) Regulations, 2011. 16 Dec",
-   "ts": "2026-12-16T18:01:51+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=C7444B05_8C86_452C_B5F0_7EBDBF8AB3BA_180144.pdf"
-  },
-  {
-   "title": "Disclosures under Reg. 31(1) and 31(2) of SEBI (SAST) Regulations, 2011.",
-   "ts": "2026-12-16T16:32:05+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=105CE758_6788_4B45_9944_5E17B35B639F_163158.pdf"
   }
  ],
  "variant": "consolidated",
  "url": "https://www.screener.in/company/ASIANPAINT/consolidated/",
- "fetched_at": "2026-12-30T02:25:39+05:30"
+ "fetched_at": "2026-12-31T01:53:52+05:30"
 }
