@@ -3,7 +3,7 @@
  "name": "Gravita India Ltd",
  "about": "Established in 1992, Gravita India Ltd is one of the largest lead producer in India. The company's business is organized across four specialized verticals: Lead Recycling (flagship), Aluminum recycling, Plastic recycling and Turnkey projects. The company also has expertise in the recycling of used batteries, cable scrap/other Lead scrap, Aluminum scrap, Plastic scrap, etc.",
  "ratios": {
-  "Market Cap": "₹ 9,956 Cr.",
+  "Market Cap": "₹ 9,955 Cr.",
   "Current Price": "₹ 1,349",
   "High / Low": "₹ 1,880 / 1,267",
   "Stock P/E": "25.0",
@@ -994,6 +994,11 @@
  ],
  "filings": [
   {
+   "title": "Intimation Under Regulation 30 Of The SEBI (LODR)",
+   "ts": "2026-12-31T16:14:05+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b1cae807-6e13-444d-9c2d-aafc410d01be.pdf"
+  },
+  {
    "title": "Closure of Trading Window 24 Dec",
    "ts": "2026-12-24T15:19:47+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=d193f173-5788-4bc6-a266-0870adc9bc83.pdf"
@@ -1012,14 +1017,9 @@
    "title": "Shareholder Meeting / Postal Ballot-Notice of Postal Ballot",
    "ts": "2026-12-17T15:34:53+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5ec6333e-97ae-4586-95d6-b45f1d9a9b28.pdf"
-  },
-  {
-   "title": "Submission Of Clarification And Rectification Of Typographical Error In The LR Report Of The Consolidated Financial Results For The Quarter And Half Year Ended September 30, 2026. 9 Dec",
-   "ts": "2026-12-09T18:08:43+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=28058a53-4ff6-41ca-a0ef-54451027ed30.pdf"
   }
  ],
  "variant": "consolidated",
  "url": "https://www.screener.in/company/GRAVITA/consolidated/",
- "fetched_at": "2026-12-31T01:54:24+05:30"
+ "fetched_at": "2027-01-01T02:10:35+05:30"
 }

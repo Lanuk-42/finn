@@ -3,12 +3,12 @@
  "name": "Asian Paints Ltd",
  "about": "Asian Paints is the largest home decor company in India. The 80+yr old company has major brands like Asian Paints, Apco, etc under its umbrella. The co. is into wall paints, wall coverings, waterproofing, texture painting, wall stickers, mechanized tools, adhesives, modular kitchens, sanitaryware, lightings, soft furnishings, and uPVC windows.",
  "ratios": {
-  "Market Cap": "₹ 2,32,116 Cr.",
-  "Current Price": "₹ 2,420",
+  "Market Cap": "₹ 2,35,109 Cr.",
+  "Current Price": "₹ 2,451",
   "High / Low": "₹ 2,914 / 2,115",
-  "Stock P/E": "46.9",
+  "Stock P/E": "47.5",
   "Book Value": "₹ 227",
-  "Dividend Yield": "1.14 %",
+  "Dividend Yield": "1.12 %",
   "ROCE": "26.3 %",
   "ROE": "21.8 %",
   "Face Value": "₹ 1.00"
@@ -1002,6 +1002,21 @@
  ],
  "filings": [
   {
+   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
+   "ts": "2026-12-31T17:42:51+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=44abe0bc-fb2e-4292-98f9-d3a87168e910.pdf"
+  },
+  {
+   "title": "Board Meeting Intimation for Board Meeting Intimation For Consideration Of Audited Standalone And Unaudited Consolidated Financial Results Of The Company For The Quarter And Nine Months Period Ending 31St December 2026",
+   "ts": "2026-12-31T17:04:11+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=33c893f6-e1fc-4864-aa71-ffbf8f419fa7.pdf"
+  },
+  {
+   "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
+   "ts": "2026-12-31T16:17:47+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=cb97ccef-1ba9-4183-aa96-b2c511155cee.pdf"
+  },
+  {
    "title": "Regulation 30 - Imposition Of Fines & Penalty",
    "ts": "2026-12-30T17:12:49+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=693460a1-6ed2-4eee-913f-4f8615867676.pdf"
@@ -1010,24 +1025,9 @@
    "title": "Imposition Of Fines And Penalty",
    "ts": "2026-12-30T16:00:47+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=fd22de15-a3dd-47f7-b6da-fc4085090c7f.pdf"
-  },
-  {
-   "title": "Imposition Of Fines & Penalty",
-   "ts": "2026-12-29T13:37:23+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=2cb2cbe4-e814-428c-a846-161a88322ce6.pdf"
-  },
-  {
-   "title": "Intimation Under Regulation 30 Of SEBI (Listing Obligations And Disclosure    Requirements) Regulations, 2015 ('Listing Regulation') - Imposition Of Fines &  Penalty",
-   "ts": "2026-12-25T15:29:34+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=96301986-76ee-422f-97d2-3967094a5508.pdf"
-  },
-  {
-   "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
-   "ts": "2026-12-24T16:05:54+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5cf24fbb-d096-48f1-b528-895430504a6e.pdf"
   }
  ],
  "variant": "consolidated",
  "url": "https://www.screener.in/company/ASIANPAINT/consolidated/",
- "fetched_at": "2026-12-31T01:53:52+05:30"
+ "fetched_at": "2027-01-01T02:09:25+05:30"
 }

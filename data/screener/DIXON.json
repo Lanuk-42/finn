@@ -3,10 +3,10 @@
  "name": "Dixon Technologies (India) Ltd",
  "about": "Dixon Technologies (India) Limited,  incorporated  in  1993 ,  is  a  Electronic  Manufacturing  Services  (EMS)  company  with operations in the electronic products vertical such as consumer electronics, lighting, home appliance, closed-circuit television cameras  (CCTVs), and mobile  phones. It also  undertakes reverse logistics operations.  Besides, it manufactures security surveillance equipment, wearables & audibles, AC-PCBs. Recently, it has entered a JV with Imagine Marketing Private Limited for designing and manufacturing wireless audio solutions in India. [1]",
  "ratios": {
-  "Market Cap": "₹ 69,778 Cr.",
-  "Current Price": "₹ 11,400",
+  "Market Cap": "₹ 71,608 Cr.",
+  "Current Price": "₹ 11,699",
   "High / Low": "₹ 15,098 / 9,600",
-  "Stock P/E": "45.0",
+  "Stock P/E": "46.2",
   "Book Value": "₹ 961",
   "Dividend Yield": "0.09 %",
   "ROCE": "29.2 %",
@@ -982,6 +982,11 @@
  ],
  "filings": [
   {
+   "title": "Announcement Under Regulation 30 Of SEBI LODR- ESG Rating",
+   "ts": "2026-12-31T12:41:26+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=a0df8158-360d-4aca-bf2f-5e18874d2902.pdf"
+  },
+  {
    "title": "Closure of Trading Window 30 Dec",
    "ts": "2026-12-30T18:02:57+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=d053db33-5ddd-4acb-aff4-0b9d10d932c4.pdf"
@@ -1000,14 +1005,9 @@
    "title": "Announcement Under Regulation 30 Of SEBI LODR- Updates",
    "ts": "2026-12-29T19:16:51+05:30",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=9329d63f-0cb1-4a46-96c2-fd40ae506977.pdf"
-  },
-  {
-   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
-   "ts": "2026-12-17T13:51:30+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=7115b5a5-ae46-410f-b8c0-9d8e2dc1b7e6.pdf"
   }
  ],
  "variant": "consolidated",
  "url": "https://www.screener.in/company/DIXON/consolidated/",
- "fetched_at": "2026-12-31T01:53:55+05:30"
+ "fetched_at": "2027-01-01T02:09:29+05:30"
 }
