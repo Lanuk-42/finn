@@ -1,7 +1,7 @@
 {
- "generated_at": "2027-01-01T02:10:39+05:30",
- "data_as_of": "2027-01-01T02:10:38+05:30",
- "latest_trading_day": "2026-12-31",
+ "generated_at": "2027-01-02T02:29:29+05:30",
+ "data_as_of": "2027-01-02T02:29:28+05:30",
+ "latest_trading_day": "2027-01-01",
  "fetch": {
   "RELIANCE": {
    "announcements": "bse_api",
@@ -128,7 +128,7 @@
    },
    "metrics_quarter": "Sep 2026",
    "close": NaN,
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "day_pct": NaN,
    "screener_variant": "consolidated"
   },
@@ -156,7 +156,7 @@
    },
    "metrics_quarter": "Sep 2026",
    "close": NaN,
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "day_pct": NaN,
    "screener_variant": "consolidated"
   },
@@ -184,7 +184,7 @@
    },
    "metrics_quarter": "Sep 2026",
    "close": NaN,
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "day_pct": NaN,
    "screener_variant": "consolidated"
   },
@@ -212,7 +212,7 @@
    },
    "metrics_quarter": "Sep 2026",
    "close": NaN,
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "day_pct": NaN,
    "screener_variant": "consolidated"
   },
@@ -240,7 +240,7 @@
    },
    "metrics_quarter": "Sep 2026",
    "close": NaN,
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "day_pct": NaN,
    "screener_variant": "consolidated"
   },
@@ -268,7 +268,7 @@
    },
    "metrics_quarter": "Sep 2026",
    "close": NaN,
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "day_pct": NaN,
    "screener_variant": "consolidated"
   },
@@ -296,7 +296,7 @@
    },
    "metrics_quarter": "Sep 2026",
    "close": NaN,
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "day_pct": NaN,
    "screener_variant": "consolidated"
   },
@@ -324,7 +324,7 @@
    },
    "metrics_quarter": "Sep 2026",
    "close": NaN,
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "day_pct": NaN,
    "screener_variant": "consolidated"
   },
@@ -352,7 +352,7 @@
    },
    "metrics_quarter": "Sep 2026",
    "close": NaN,
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "day_pct": NaN,
    "screener_variant": "consolidated"
   },
@@ -380,7 +380,7 @@
    },
    "metrics_quarter": "Sep 2026",
    "close": NaN,
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "day_pct": NaN,
    "screener_variant": "standalone"
   },
@@ -408,7 +408,7 @@
    },
    "metrics_quarter": "Sep 2026",
    "close": NaN,
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "day_pct": NaN,
    "screener_variant": "consolidated"
   },
@@ -436,7 +436,7 @@
    },
    "metrics_quarter": "Sep 2026",
    "close": NaN,
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "day_pct": NaN,
    "screener_variant": "consolidated"
   },
@@ -464,7 +464,7 @@
    },
    "metrics_quarter": "Sep 2026",
    "close": NaN,
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "day_pct": NaN,
    "screener_variant": "consolidated"
   },
@@ -492,7 +492,7 @@
    },
    "metrics_quarter": "Sep 2026",
    "close": NaN,
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "day_pct": NaN,
    "screener_variant": "consolidated"
   },
@@ -520,7 +520,7 @@
    },
    "metrics_quarter": "Sep 2026",
    "close": NaN,
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "day_pct": NaN,
    "screener_variant": "consolidated"
   },
@@ -548,7 +548,7 @@
    },
    "metrics_quarter": "Sep 2026",
    "close": NaN,
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "day_pct": NaN,
    "screener_variant": "consolidated"
   },
@@ -576,7 +576,7 @@
    },
    "metrics_quarter": "Sep 2026",
    "close": NaN,
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "day_pct": NaN,
    "screener_variant": "consolidated"
   },
@@ -604,12 +604,76 @@
    },
    "metrics_quarter": "Sep 2026",
    "close": NaN,
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "day_pct": NaN,
    "screener_variant": "consolidated"
   }
  ],
  "filings": [
+  {
+   "id": "a85b7c522e61",
+   "symbol": "MARUTI",
+   "ts": "2027-01-01T16:32:15+05:30",
+   "title": "Maruti Suzuki Production Volume: December 2026",
+   "headline": "Maruti Suzuki Production Volume: December 2026",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/1b6b0732-e3ff-45f2-b33b-8c7cc3253f95.pdf",
+   "source": "bse_api",
+   "category": "unclassified",
+   "tier": "Routine",
+   "rule": "no_material_keyword",
+   "basis": "none"
+  },
+  {
+   "id": "262afe4a6c4a",
+   "symbol": "MARUTI",
+   "ts": "2027-01-01T13:33:45+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Press Release / Media Release",
+   "headline": "Maruti Suzuki sales in December 2026",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/108595ad-b357-4e35-ad82-3e33402b4e77.pdf",
+   "source": "bse_api",
+   "category": "press_release",
+   "tier": "Routine",
+   "rule": "press_release",
+   "basis": "title"
+  },
+  {
+   "id": "b4c5df479473",
+   "symbol": "BEL",
+   "ts": "2027-01-01T11:48:28+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Change in Directorate",
+   "headline": "Intimation of Change in Director(s).",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/d881b47a-8e7d-43f8-b5d2-7e7a6c764603.pdf",
+   "source": "bse_api",
+   "category": "management_change",
+   "tier": "Act",
+   "rule": "mgmt_other",
+   "basis": "title",
+   "card": {
+    "type": "management",
+    "people": [
+     {
+      "name": "Shri Damodar Bhattad S",
+      "role": "Director (Finance) & CFO",
+      "change": "left",
+      "effective_date": "1st January, 2027",
+      "evidence": "Shri Damodar Bhattad S (DIN: 09780732) ceased to be Director (Finance) & CFO of the Company w. e. f 1 st January, 2027.",
+      "tenure": null,
+      "bio": null,
+      "tenure_years": null
+     },
+     {
+      "name": "Shri. Kamesh Kasana",
+      "role": "Director (Finance)",
+      "change": "joined",
+      "effective_date": "1st January, 2027",
+      "evidence": "Ministry of Defence vide its letter no . DDP - E 0032 / 5 / 2026 - D ( BEL ) dated 29 th December , 2026 has assigned additional charge for the post of Director ( Finance ) of the Company to Shri . Kamesh Kasana ( DIN : 11194293 ) , Director ( Other Units ) for an initial period of three ( 3 ) months w . e . f 1 st January , 2027 till 31 st March , 2027 or till a regular incumbent is appointed or till further order , whichever is earlier .",
+      "tenure": "an initial period of three ( 3 ) months w . e . f 1 st January , 2027 till 31 st March , 2027 or till a regular incumbent is appointed or till further order , whichever is earlier .",
+      "bio": null
+     }
+    ],
+    "dropped": 0
+   }
+  },
   {
    "id": "62f714554b20",
    "symbol": "CHOLAFIN",
@@ -28389,14 +28453,6 @@
  "moves": {
   "RELIANCE": [
    {
-    "date": "2026-08-20",
-    "close": 1313.2,
-    "pct": 0.17,
-    "volx": 0.51,
-    "filings": [],
-    "explained": false
-   },
-   {
     "date": "2026-08-21",
     "close": 1316.0,
     "pct": 0.21,
@@ -29289,9 +29345,19 @@
    },
    {
     "date": "2026-12-31",
+    "close": 1231.0,
+    "pct": 0.84,
+    "volx": 0.49,
+    "filings": [
+     "9f529db75f50"
+    ],
+    "explained": false
+   },
+   {
+    "date": "2027-01-01",
     "close": NaN,
     "pct": NaN,
-    "volx": 0.55,
+    "volx": 0.43,
     "filings": [
      "9f529db75f50"
     ],
@@ -29299,19 +29365,6 @@
    }
   ],
   "HDFCBANK": [
-   {
-    "date": "2026-08-20",
-    "close": 725.05,
-    "pct": 0.7,
-    "volx": 0.64,
-    "filings": [
-     "9ffd41f76c98",
-     "6bf8768596de",
-     "7e55ea7d0328",
-     "851f7552dabd"
-    ],
-    "explained": true
-   },
    {
     "date": "2026-08-21",
     "close": 726.95,
@@ -30210,9 +30263,20 @@
    },
    {
     "date": "2026-12-31",
+    "close": 847.9,
+    "pct": 1.94,
+    "volx": 0.68,
+    "filings": [
+     "64a8fcad203d",
+     "e33041869a55"
+    ],
+    "explained": true
+   },
+   {
+    "date": "2027-01-01",
     "close": NaN,
     "pct": NaN,
-    "volx": 0.73,
+    "volx": 0.29,
     "filings": [
      "64a8fcad203d",
      "e33041869a55"
@@ -30221,14 +30285,6 @@
    }
   ],
   "TCS": [
-   {
-    "date": "2026-08-20",
-    "close": 2298.0,
-    "pct": 0.39,
-    "volx": 0.56,
-    "filings": [],
-    "explained": false
-   },
    {
     "date": "2026-08-21",
     "close": 2302.0,
@@ -31120,25 +31176,25 @@
    },
    {
     "date": "2026-12-31",
-    "close": NaN,
-    "pct": NaN,
-    "volx": 0.65,
+    "close": 2518.9,
+    "pct": 3.56,
+    "volx": 0.61,
     "filings": [
      "75a637bbb7b6",
      "1425f0f0fd81"
     ],
     "explained": false
+   },
+   {
+    "date": "2027-01-01",
+    "close": NaN,
+    "pct": NaN,
+    "volx": 0.43,
+    "filings": [],
+    "explained": false
    }
   ],
   "SUNPHARMA": [
-   {
-    "date": "2026-08-20",
-    "close": 1904.0,
-    "pct": 0.21,
-    "volx": 0.37,
-    "filings": [],
-    "explained": false
-   },
    {
     "date": "2026-08-21",
     "close": 1902.4,
@@ -32017,24 +32073,22 @@
    },
    {
     "date": "2026-12-31",
+    "close": 2136.0,
+    "pct": -3.18,
+    "volx": 0.9,
+    "filings": [],
+    "explained": false
+   },
+   {
+    "date": "2027-01-01",
     "close": NaN,
     "pct": NaN,
-    "volx": 0.95,
+    "volx": 0.49,
     "filings": [],
     "explained": false
    }
   ],
   "ASIANPAINT": [
-   {
-    "date": "2026-08-20",
-    "close": 2625.2,
-    "pct": -0.21,
-    "volx": 0.46,
-    "filings": [
-     "e82970fdc454"
-    ],
-    "explained": true
-   },
    {
     "date": "2026-08-21",
     "close": 2640.0,
@@ -32926,8 +32980,8 @@
    },
    {
     "date": "2026-12-31",
-    "close": NaN,
-    "pct": NaN,
+    "close": 2451.1,
+    "pct": 1.29,
     "volx": 0.74,
     "filings": [
      "70fa8411d64b",
@@ -32939,20 +32993,21 @@
      "f27e56d66472"
     ],
     "explained": true
+   },
+   {
+    "date": "2027-01-01",
+    "close": NaN,
+    "pct": NaN,
+    "volx": 0.3,
+    "filings": [
+     "3f88597923dd",
+     "3cfff2793a30",
+     "f27e56d66472"
+    ],
+    "explained": false
    }
   ],
   "DIXON": [
-   {
-    "date": "2026-08-20",
-    "close": 14850.0,
-    "pct": 2.68,
-    "volx": 1.92,
-    "filings": [
-     "ebbdcb97ccfb",
-     "a724d7a27528"
-    ],
-    "explained": false
-   },
    {
     "date": "2026-08-21",
     "close": 14850.0,
@@ -33888,9 +33943,9 @@
    },
    {
     "date": "2026-12-31",
-    "close": NaN,
-    "pct": NaN,
-    "volx": 1.08,
+    "close": 11699.0,
+    "pct": 2.62,
+    "volx": 1.07,
     "filings": [
      "dbd19363b0f0",
      "8b59f24ae9e6",
@@ -33901,20 +33956,19 @@
      "f44174f40d53"
     ],
     "explained": false
+   },
+   {
+    "date": "2027-01-01",
+    "close": NaN,
+    "pct": NaN,
+    "volx": 0.33,
+    "filings": [
+     "f44174f40d53"
+    ],
+    "explained": false
    }
   ],
   "POLYCAB": [
-   {
-    "date": "2026-08-20",
-    "close": 9125.0,
-    "pct": -0.16,
-    "volx": 1.04,
-    "filings": [
-     "5ea183435b32",
-     "d295d90b20cb"
-    ],
-    "explained": true
-   },
    {
     "date": "2026-08-21",
     "close": 8966.0,
@@ -34786,24 +34840,22 @@
    },
    {
     "date": "2026-12-31",
+    "close": 7300.0,
+    "pct": 8.16,
+    "volx": 9.2,
+    "filings": [],
+    "explained": false
+   },
+   {
+    "date": "2027-01-01",
     "close": NaN,
     "pct": NaN,
-    "volx": 9.23,
+    "volx": 0.48,
     "filings": [],
     "explained": false
    }
   ],
   "PERSISTENT": [
-   {
-    "date": "2026-08-20",
-    "close": 5674.0,
-    "pct": 2.98,
-    "volx": 1.15,
-    "filings": [
-     "8730a174ceb3"
-    ],
-    "explained": false
-   },
    {
     "date": "2026-08-21",
     "close": 5667.5,
@@ -35759,22 +35811,22 @@
    },
    {
     "date": "2026-12-31",
+    "close": 6136.0,
+    "pct": -0.05,
+    "volx": 0.53,
+    "filings": [],
+    "explained": false
+   },
+   {
+    "date": "2027-01-01",
     "close": NaN,
     "pct": NaN,
-    "volx": 0.55,
+    "volx": 0.59,
     "filings": [],
     "explained": false
    }
   ],
   "DEEPAKNTR": [
-   {
-    "date": "2026-08-20",
-    "close": 1750.4,
-    "pct": -1.01,
-    "volx": 0.25,
-    "filings": [],
-    "explained": false
-   },
    {
     "date": "2026-08-21",
     "close": 1747.1,
@@ -36565,27 +36617,25 @@
    },
    {
     "date": "2026-12-31",
-    "close": NaN,
-    "pct": NaN,
+    "close": 1597.5,
+    "pct": 2.42,
     "volx": 0.87,
     "filings": [
      "908ceb70590d",
      "7f233d85a56c"
     ],
     "explained": true
+   },
+   {
+    "date": "2027-01-01",
+    "close": NaN,
+    "pct": NaN,
+    "volx": 0.73,
+    "filings": [],
+    "explained": false
    }
   ],
   "CAMPUS": [
-   {
-    "date": "2026-08-20",
-    "close": 223.11,
-    "pct": 0.26,
-    "volx": 0.5,
-    "filings": [
-     "01d157d12bbb"
-    ],
-    "explained": false
-   },
    {
     "date": "2026-08-21",
     "close": 228.15,
@@ -37409,27 +37459,25 @@
    },
    {
     "date": "2026-12-31",
-    "close": NaN,
-    "pct": NaN,
+    "close": 225.59,
+    "pct": 1.62,
     "volx": 0.49,
     "filings": [
      "f8c621227c31",
      "2523592df847"
     ],
     "explained": false
+   },
+   {
+    "date": "2027-01-01",
+    "close": NaN,
+    "pct": NaN,
+    "volx": 0.48,
+    "filings": [],
+    "explained": false
    }
   ],
   "BEL": [
-   {
-    "date": "2026-08-20",
-    "close": 409.4,
-    "pct": 0.05,
-    "volx": 0.53,
-    "filings": [
-     "074ec98f9a54"
-    ],
-    "explained": false
-   },
    {
     "date": "2026-08-21",
     "close": 414.0,
@@ -38232,27 +38280,27 @@
    },
    {
     "date": "2026-12-31",
-    "close": NaN,
-    "pct": NaN,
-    "volx": 0.69,
+    "close": 406.3,
+    "pct": 1.27,
+    "volx": 0.65,
     "filings": [
      "df2c15a470b4",
      "38cb31662453"
     ],
     "explained": false
+   },
+   {
+    "date": "2027-01-01",
+    "close": NaN,
+    "pct": NaN,
+    "volx": 0.3,
+    "filings": [
+     "b4c5df479473"
+    ],
+    "explained": true
    }
   ],
   "LUPIN": [
-   {
-    "date": "2026-08-20",
-    "close": 2201.5,
-    "pct": -1.06,
-    "volx": 0.46,
-    "filings": [
-     "64b11f7fb10b"
-    ],
-    "explained": false
-   },
    {
     "date": "2026-08-21",
     "close": 2201.8,
@@ -39140,9 +39188,19 @@
    },
    {
     "date": "2026-12-31",
+    "close": 2114.2,
+    "pct": -1.99,
+    "volx": 0.92,
+    "filings": [
+     "e80369fdcf4a"
+    ],
+    "explained": false
+   },
+   {
+    "date": "2027-01-01",
     "close": NaN,
     "pct": NaN,
-    "volx": 0.95,
+    "volx": 0.55,
     "filings": [
      "e80369fdcf4a"
     ],
@@ -39150,14 +39208,6 @@
    }
   ],
   "CHOLAFIN": [
-   {
-    "date": "2026-08-20",
-    "close": 1888.9,
-    "pct": 0.82,
-    "volx": 0.4,
-    "filings": [],
-    "explained": false
-   },
    {
     "date": "2026-08-21",
     "close": 1862.9,
@@ -39996,9 +40046,19 @@
    },
    {
     "date": "2026-12-31",
+    "close": 1732.0,
+    "pct": 1.17,
+    "volx": 0.57,
+    "filings": [
+     "62f714554b20"
+    ],
+    "explained": true
+   },
+   {
+    "date": "2027-01-01",
     "close": NaN,
     "pct": NaN,
-    "volx": 0.57,
+    "volx": 0.28,
     "filings": [
      "62f714554b20"
     ],
@@ -40006,14 +40066,6 @@
    }
   ],
   "MARUTI": [
-   {
-    "date": "2026-08-20",
-    "close": 13809.0,
-    "pct": 0.87,
-    "volx": 0.49,
-    "filings": [],
-    "explained": false
-   },
    {
     "date": "2026-08-21",
     "close": 13565.0,
@@ -40899,22 +40951,25 @@
    },
    {
     "date": "2026-12-31",
-    "close": NaN,
-    "pct": NaN,
+    "close": 12878.0,
+    "pct": 0.59,
     "volx": 0.55,
     "filings": [],
+    "explained": false
+   },
+   {
+    "date": "2027-01-01",
+    "close": NaN,
+    "pct": NaN,
+    "volx": 1.38,
+    "filings": [
+     "262afe4a6c4a",
+     "a85b7c522e61"
+    ],
     "explained": false
    }
   ],
   "TRENT": [
-   {
-    "date": "2026-08-20",
-    "close": 2970.0,
-    "pct": 0.58,
-    "volx": 0.3,
-    "filings": [],
-    "explained": false
-   },
    {
     "date": "2026-08-21",
     "close": 2924.0,
@@ -41751,22 +41806,22 @@
    },
    {
     "date": "2026-12-31",
+    "close": 3378.0,
+    "pct": 2.07,
+    "volx": 0.67,
+    "filings": [],
+    "explained": false
+   },
+   {
+    "date": "2027-01-01",
     "close": NaN,
     "pct": NaN,
-    "volx": 0.7,
+    "volx": 0.85,
     "filings": [],
     "explained": false
    }
   ],
   "JKCEMENT": [
-   {
-    "date": "2026-08-20",
-    "close": 5266.0,
-    "pct": -0.19,
-    "volx": 0.55,
-    "filings": [],
-    "explained": false
-   },
    {
     "date": "2026-08-21",
     "close": 5250.0,
@@ -42593,22 +42648,22 @@
    },
    {
     "date": "2026-12-31",
+    "close": 5021.5,
+    "pct": 0.1,
+    "volx": 1.21,
+    "filings": [],
+    "explained": false
+   },
+   {
+    "date": "2027-01-01",
     "close": NaN,
     "pct": NaN,
-    "volx": 1.21,
+    "volx": 0.75,
     "filings": [],
     "explained": false
    }
   ],
   "SAFARI": [
-   {
-    "date": "2026-08-20",
-    "close": 1490.2,
-    "pct": 0.49,
-    "volx": 0.39,
-    "filings": [],
-    "explained": false
-   },
    {
     "date": "2026-08-21",
     "close": 1496.8,
@@ -43393,9 +43448,19 @@
    },
    {
     "date": "2026-12-31",
+    "close": 1602.4,
+    "pct": -0.34,
+    "volx": 0.4,
+    "filings": [
+     "1b59b2d22b28"
+    ],
+    "explained": true
+   },
+   {
+    "date": "2027-01-01",
     "close": NaN,
     "pct": NaN,
-    "volx": 0.4,
+    "volx": 0.27,
     "filings": [
      "1b59b2d22b28"
     ],
@@ -43403,18 +43468,6 @@
    }
   ],
   "GRAVITA": [
-   {
-    "date": "2026-08-20",
-    "close": 1792.8,
-    "pct": -0.02,
-    "volx": 0.7,
-    "filings": [
-     "466d3c95caa6",
-     "7f2f7a5b0593",
-     "450989fc3a6e"
-    ],
-    "explained": false
-   },
    {
     "date": "2026-08-21",
     "close": 1821.7,
@@ -44345,9 +44398,19 @@
    },
    {
     "date": "2026-12-31",
+    "close": 1348.8,
+    "pct": -0.01,
+    "volx": 0.82,
+    "filings": [
+     "b6d9fb58752f"
+    ],
+    "explained": true
+   },
+   {
+    "date": "2027-01-01",
     "close": NaN,
     "pct": NaN,
-    "volx": 0.82,
+    "volx": 0.23,
     "filings": [
      "b6d9fb58752f"
     ],
@@ -44467,12 +44530,12 @@
   }
  ],
  "llm_usage": {
-  "calls": 3,
-  "cached": 48,
-  "prompt_tokens": 3156,
-  "completion_tokens": 544,
+  "calls": 1,
+  "cached": 51,
+  "prompt_tokens": 3507,
+  "completion_tokens": 419,
   "by_model": {
-   "gemini-3.5-flash-lite": 3
+   "gemini-3.5-flash-lite": 1
   },
   "paused": null
  }

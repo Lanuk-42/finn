@@ -9978,6 +9978,15 @@
  ],
  "BEL": [
   {
+   "ts": "2027-01-01T11:48:28+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Change in Directorate",
+   "headline": "Intimation of Change in Director(s).",
+   "category": "Company Update",
+   "subcategory": "Change in Directorate",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/d881b47a-8e7d-43f8-b5d2-7e7a6c764603.pdf",
+   "source": "bse_api"
+  },
+  {
    "ts": "2026-12-30T16:40:12+05:30",
    "title": "Closure of Trading Window",
    "headline": "Intimation of Closure of Trading Window.",
@@ -12257,6 +12266,24 @@
   }
  ],
  "MARUTI": [
+  {
+   "ts": "2027-01-01T16:32:15+05:30",
+   "title": "Maruti Suzuki Production Volume: December 2026",
+   "headline": "Maruti Suzuki Production Volume: December 2026",
+   "category": "Company Update",
+   "subcategory": "General",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/1b6b0732-e3ff-45f2-b33b-8c7cc3253f95.pdf",
+   "source": "bse_api"
+  },
+  {
+   "ts": "2027-01-01T13:33:45+05:30",
+   "title": "Announcement under Regulation 30 (LODR)-Press Release / Media Release",
+   "headline": "Maruti Suzuki sales in December 2026",
+   "category": "Company Update",
+   "subcategory": "Press Release / Media Release",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/108595ad-b357-4e35-ad82-3e33402b4e77.pdf",
+   "source": "bse_api"
+  },
   {
    "ts": "2026-12-24T17:17:56+05:30",
    "title": "Closure of Trading Window",

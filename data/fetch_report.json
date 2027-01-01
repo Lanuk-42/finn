@@ -1,12 +1,12 @@
 {
- "run_at": "2027-01-01T02:08:59+05:30",
+ "run_at": "2027-01-02T02:28:19+05:30",
  "stocks": {
   "RELIANCE": {
    "prices": {
     "ok": true,
     "source": "yfinance",
     "n": 127,
-    "last": "2026-12-31"
+    "last": "2027-01-01"
    },
    "screener": {
     "ok": true,
@@ -35,7 +35,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 127,
-    "last": "2026-12-31"
+    "last": "2027-01-01"
    },
    "screener": {
     "ok": true,
@@ -64,7 +64,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 127,
-    "last": "2026-12-31"
+    "last": "2027-01-01"
    },
    "screener": {
     "ok": true,
@@ -93,7 +93,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 127,
-    "last": "2026-12-31"
+    "last": "2027-01-01"
    },
    "screener": {
     "ok": true,
@@ -122,7 +122,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 127,
-    "last": "2026-12-31"
+    "last": "2027-01-01"
    },
    "screener": {
     "ok": true,
@@ -151,7 +151,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 127,
-    "last": "2026-12-31"
+    "last": "2027-01-01"
    },
    "screener": {
     "ok": true,
@@ -180,7 +180,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 127,
-    "last": "2026-12-31"
+    "last": "2027-01-01"
    },
    "screener": {
     "ok": true,
@@ -209,7 +209,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 127,
-    "last": "2026-12-31"
+    "last": "2027-01-01"
    },
    "screener": {
     "ok": true,
@@ -238,7 +238,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 127,
-    "last": "2026-12-31"
+    "last": "2027-01-01"
    },
    "screener": {
     "ok": true,
@@ -267,7 +267,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 127,
-    "last": "2026-12-31"
+    "last": "2027-01-01"
    },
    "screener": {
     "ok": true,
@@ -296,7 +296,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 127,
-    "last": "2026-12-31"
+    "last": "2027-01-01"
    },
    "screener": {
     "ok": true,
@@ -314,10 +314,10 @@
      {
       "source": "bse_api",
       "ok": true,
-      "n": 44
+      "n": 45
      }
     ],
-    "stored_total": 66
+    "stored_total": 67
    }
   },
   "LUPIN": {
@@ -325,7 +325,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 127,
-    "last": "2026-12-31"
+    "last": "2027-01-01"
    },
    "screener": {
     "ok": true,
@@ -354,7 +354,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 127,
-    "last": "2026-12-31"
+    "last": "2027-01-01"
    },
    "screener": {
     "ok": true,
@@ -383,7 +383,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 127,
-    "last": "2026-12-31"
+    "last": "2027-01-01"
    },
    "screener": {
     "ok": true,
@@ -401,10 +401,10 @@
      {
       "source": "bse_api",
       "ok": true,
-      "n": 81
+      "n": 83
      }
     ],
-    "stored_total": 117
+    "stored_total": 119
    }
   },
   "TRENT": {
@@ -412,7 +412,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 127,
-    "last": "2026-12-31"
+    "last": "2027-01-01"
    },
    "screener": {
     "ok": true,
@@ -441,7 +441,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 127,
-    "last": "2026-12-31"
+    "last": "2027-01-01"
    },
    "screener": {
     "ok": true,
@@ -470,7 +470,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 127,
-    "last": "2026-12-31"
+    "last": "2027-01-01"
    },
    "screener": {
     "ok": true,
@@ -499,7 +499,7 @@
     "ok": true,
     "source": "yfinance",
     "n": 127,
-    "last": "2026-12-31"
+    "last": "2027-01-01"
    },
    "screener": {
     "ok": true,
@@ -524,5 +524,5 @@
    }
   }
  },
- "finished_at": "2027-01-01T02:10:38+05:30"
+ "finished_at": "2027-01-02T02:29:28+05:30"
 }
